@@ -55,10 +55,10 @@ export function AttendanceAnalyticsView({
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             {dataset.label} · Presence Telemetry &amp; Intervention Thresholds
           </div>
-          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#F8FAFC]">
+          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#0F172A]">
             Institutional Attendance Analytics
           </h2>
         </div>
@@ -67,7 +67,7 @@ export function AttendanceAnalyticsView({
           value={selectedDepartment}
           onChange={(e) => onChangeDepartment(e.target.value)}
           aria-label="Filter attendance analytics by department"
-          className="h-9 rounded-xl border border-white/[0.08] bg-[#141519]/90 px-3 text-xs font-medium text-[#F8FAFC] focus:border-[#3B82F6] focus:outline-none"
+          className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#0F172A] focus:border-[#2563EB] focus:outline-none"
         >
           <option value="All">All Departments (6)</option>
           {DEPARTMENTS.map((dept) => (
@@ -128,10 +128,10 @@ export function AttendanceAnalyticsView({
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-5">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Attendance Tier Distribution
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Cohort share across 4 attendance bands
             </p>
           </div>
@@ -143,10 +143,10 @@ export function AttendanceAnalyticsView({
 
         <div className="glass-card p-6 xl:col-span-7">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Department Attendance Comparison
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Departmental presence rates alongside mean academic score
             </p>
           </div>
@@ -155,27 +155,27 @@ export function AttendanceAnalyticsView({
             {dataset.departments.map((dept) => (
               <div
                 key={dept.name}
-                className="rounded-xl bg-white/[0.02] px-4 py-3 border border-white/[0.04]"
+                className="rounded-xl bg-slate-50/90 px-4 py-3 border border-slate-200/75"
               >
                 <div className="flex items-center justify-between gap-3 mb-2 text-xs">
                   <div>
-                    <span className="font-medium text-[#F8FAFC]">{dept.name}</span>
+                    <span className="font-medium text-[#0F172A]">{dept.name}</span>
                     <span className="ml-2 text-[#64748B] tabular-nums">
                       ({dept.enrolledStudents} students)
                     </span>
                   </div>
                   <div className="tabular-nums">
-                    <span className="text-[#94A3B8] mr-3">
+                    <span className="text-[#475569] mr-3">
                       Score {dept.averageScore.toFixed(1)}%
                     </span>
-                    <span className="font-semibold text-[#22D3EE]">
+                    <span className="font-semibold text-[#0891B2]">
                       {dept.attendanceRate.toFixed(1)}% Att.
                     </span>
                   </div>
                 </div>
-                <div className="h-2 w-full rounded-full bg-white/[0.06] overflow-hidden">
+                <div className="h-2 w-full rounded-full bg-slate-200/80 overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-[#22D3EE] transition-all duration-300"
+                    className="h-full rounded-full bg-[#0891B2] transition-all duration-300"
                     style={{ width: `${dept.attendanceRate}%` }}
                   />
                 </div>
@@ -188,10 +188,10 @@ export function AttendanceAnalyticsView({
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-5">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Monthly Attendance &amp; Score Velocity
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Co-movement over the 6-month observation window
             </p>
           </div>
@@ -201,14 +201,14 @@ export function AttendanceAnalyticsView({
         <div className="glass-card p-6 xl:col-span-7">
           <div className="flex items-start justify-between gap-3 mb-4">
             <div>
-              <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
                 Attendance Intervention Watchlist
               </h3>
-              <p className="mt-0.5 text-xs text-[#94A3B8]">
+              <p className="mt-0.5 text-xs text-[#475569]">
                 Students near or below the {settings.attendanceWarningThreshold}% attendance threshold
               </p>
             </div>
-            <span className="text-xs font-medium text-[#F59E0B] tabular-nums shrink-0">
+            <span className="text-xs font-semibold text-[#D97706] tabular-nums shrink-0">
               {watchlistStudents.length} flagged
             </span>
           </div>
@@ -221,7 +221,7 @@ export function AttendanceAnalyticsView({
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-white/[0.07] text-xs font-medium text-[#64748B]">
+                  <tr className="border-b border-slate-200 text-xs font-medium text-[#64748B]">
                     <th className="py-2 pr-3">Student</th>
                     <th className="py-2 px-3">Department</th>
                     <th className="py-2 px-3 text-right">Attendance</th>
@@ -229,7 +229,7 @@ export function AttendanceAnalyticsView({
                     <th className="py-2 pl-3 text-right">Standing</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-white/[0.05] text-xs">
+                <tbody className="divide-y divide-slate-100 text-xs">
                   {watchlistStudents.map((student) => {
                     const standing = computeStanding(
                       student,
@@ -244,32 +244,32 @@ export function AttendanceAnalyticsView({
                       <tr
                         key={student.id}
                         onClick={() => onSelectStudent(student)}
-                        className="cursor-pointer hover:bg-white/[0.04] transition-colors"
+                        className="cursor-pointer hover:bg-slate-50 transition-colors"
                       >
                         <td className="py-2.5 pr-3">
-                          <div className="font-medium text-[#F8FAFC]">{student.name}</div>
+                          <div className="font-medium text-[#0F172A]">{student.name}</div>
                           <div className="text-[11px] text-[#64748B] tabular-nums">
                             {student.id}
                           </div>
                         </td>
-                        <td className="py-2.5 px-3 text-[#94A3B8]">{student.department}</td>
+                        <td className="py-2.5 px-3 text-[#475569]">{student.department}</td>
                         <td
                           className={`py-2.5 px-3 text-right font-semibold tabular-nums ${
-                            isCritical ? 'text-[#F87171]' : 'text-[#F59E0B]'
+                            isCritical ? 'text-[#DC2626]' : 'text-[#D97706]'
                           }`}
                         >
                           {student.attendanceRate.toFixed(1)}%
                         </td>
-                        <td className="py-2.5 px-3 text-right text-[#F8FAFC] tabular-nums">
+                        <td className="py-2.5 px-3 text-right text-[#0F172A] tabular-nums">
                           {student.averageScore.toFixed(1)}%
                         </td>
                         <td
                           className={`py-2.5 pl-3 text-right font-medium ${
                             standing === 'Probation'
-                              ? 'text-[#F87171]'
+                              ? 'text-[#DC2626]'
                               : standing === 'At-Risk'
-                              ? 'text-[#F59E0B]'
-                              : 'text-[#34D399]'
+                              ? 'text-[#D97706]'
+                              : 'text-[#059669]'
                           }`}
                         >
                           {standing}

@@ -174,10 +174,10 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             {dataset.label} · Institutional Data Exports
           </div>
-          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#F8FAFC]">
+          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#0F172A]">
             Reports &amp; CSV / JSON Export
           </h2>
         </div>
@@ -186,7 +186,7 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
           <button
             type="button"
             onClick={() => triggerDownload('csv')}
-            className="inline-flex items-center gap-2 rounded-xl bg-[#3B82F6] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#2563EB] transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#2563EB] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#1D4ED8] transition-colors whitespace-nowrap"
           >
             {exportedFormat === 'csv' ? (
               <Check className="h-4 w-4" />
@@ -199,12 +199,12 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
           <button
             type="button"
             onClick={() => triggerDownload('json')}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/[0.1] bg-[#1C1E24] px-4 py-2.5 text-xs font-semibold text-[#F8FAFC] hover:border-white/[0.2] transition-colors whitespace-nowrap"
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-[#0F172A] hover:border-slate-300 hover:bg-slate-50 transition-colors whitespace-nowrap"
           >
             {exportedFormat === 'json' ? (
-              <Check className="h-4 w-4 text-[#34D399]" />
+              <Check className="h-4 w-4 text-[#059669]" />
             ) : (
-              <FileCode2 className="h-4 w-4 text-[#22D3EE]" />
+              <FileCode2 className="h-4 w-4 text-[#0891B2]" />
             )}
             {exportedFormat === 'json' ? 'JSON Downloaded' : 'Export JSON'}
           </button>
@@ -222,24 +222,24 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
               onClick={() => setReportType(opt.id)}
               className={`glass-card p-5 text-left transition-all ${
                 active
-                  ? 'border-[#3B82F6]/60 bg-[#1C1E24]/90'
-                  : 'hover:border-white/[0.14]'
+                  ? 'border-[#2563EB]/60 bg-blue-50/40 shadow-sm'
+                  : 'hover:border-slate-300'
               }`}
             >
               <div className="flex items-center justify-between gap-2 mb-2">
                 <FileSpreadsheet
-                  className={`h-4 w-4 ${active ? 'text-[#3B82F6]' : 'text-[#64748B]'}`}
+                  className={`h-4 w-4 ${active ? 'text-[#2563EB]' : 'text-[#64748B]'}`}
                 />
                 {active && (
-                  <span className="text-[11px] font-semibold text-[#3B82F6]">
+                  <span className="text-[11px] font-semibold text-[#2563EB]">
                     Selected
                   </span>
                 )}
               </div>
-              <div className="font-heading text-sm font-bold text-[#F8FAFC]">
+              <div className="font-heading text-sm font-bold text-[#0F172A]">
                 {opt.title}
               </div>
-              <p className="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
+              <p className="mt-1.5 text-xs text-[#475569] leading-relaxed">
                 {opt.desc}
               </p>
             </button>
@@ -251,10 +251,10 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
       <div className="glass-card p-6">
         <div className="flex items-center justify-between gap-4 mb-4">
           <div>
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               {reportData.title} — Live Preview
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8] tabular-nums">
+            <p className="mt-0.5 text-xs text-[#475569] tabular-nums">
               {reportData.rows.length} rows ready for export · {dataset.label}
             </p>
           </div>
@@ -268,7 +268,7 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
-                <tr className="border-b border-white/[0.08] text-xs font-medium text-[#64748B]">
+                <tr className="border-b border-slate-200 text-xs font-medium text-[#64748B]">
                   {reportData.headers.map((h) => (
                     <th key={h} className="py-2.5 px-3 first:pl-0 last:pr-0 whitespace-nowrap">
                       {h}
@@ -276,14 +276,14 @@ export function ReportsExportView({ dataset, settings }: ReportsExportViewProps)
                   ))}
                 </tr>
               </thead>
-              <tbody className="divide-y divide-white/[0.05] text-xs">
+              <tbody className="divide-y divide-slate-100 text-xs">
                 {reportData.rows.slice(0, 15).map((row, idx) => (
-                  <tr key={idx} className="hover:bg-white/[0.03]">
+                  <tr key={idx} className="hover:bg-slate-50">
                     {row.map((cell, cIdx) => (
                       <td
                         key={cIdx}
                         className={`py-2.5 px-3 first:pl-0 last:pr-0 tabular-nums ${
-                          cIdx === 0 || cIdx === 1 ? 'text-[#F8FAFC] font-medium' : 'text-[#94A3B8]'
+                          cIdx === 0 || cIdx === 1 ? 'text-[#0F172A] font-medium' : 'text-[#475569]'
                         }`}
                       >
                         {cell}

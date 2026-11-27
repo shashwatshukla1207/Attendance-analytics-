@@ -33,15 +33,14 @@ const CAMERA_PRESETS: Record<
 };
 
 const DEPT_COLORS = [
-  0x3b82f6, // Computer Science
-  0x22d3ee, // Data Science
-  0xa78bfa, // Electrical Engineering
-  0x34d399, // Mathematics
-  0xf59e0b, // Business Analytics
-  0x60a5fa, // Biomedical Sciences
+  0x2563eb, // Computer Science
+  0x0891b2, // Data Science
+  0x7c3aed, // Electrical Engineering
+  0x059669, // Mathematics
+  0xd97706, // Business Analytics
+  0x3b82f6, // Biomedical Sciences
 ];
 
-// Pre-allocated scratch helpers (zero per-frame allocations)
 const _vec3A = new THREE.Vector3();
 const _vec3B = new THREE.Vector3();
 const _mat4 = new THREE.Matrix4();
@@ -69,20 +68,18 @@ function createFloorGridTexture(maxAnisotropy: number): THREE.CanvasTexture {
   canvas.height = size;
   const ctx = canvas.getContext('2d')!;
 
-  ctx.fillStyle = '#0c0d11';
+  ctx.fillStyle = '#f8fafc';
   ctx.fillRect(0, 0, size, size);
 
-  // Subtle brushed surface noise
-  for (let i = 0; i < 2400; i++) {
+  for (let i = 0; i < 2000; i++) {
     const x = (i * 73) % size;
     const y = (i * 137) % size;
-    const alpha = (i % 5) * 0.008;
-    ctx.fillStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
+    const alpha = (i % 4) * 0.008;
+    ctx.fillStyle = `rgba(15,23,42,${alpha.toFixed(3)})`;
     ctx.fillRect(x, y, 2, 1);
   }
 
-  // Architectural subdivisions
-  ctx.strokeStyle = 'rgba(255,255,255,0.045)';
+  ctx.strokeStyle = 'rgba(15,23,42,0.06)';
   ctx.lineWidth = 1;
   const step = size / 8;
   for (let i = 0; i <= 8; i++) {
@@ -98,7 +95,7 @@ function createFloorGridTexture(maxAnisotropy: number): THREE.CanvasTexture {
     ctx.stroke();
   }
 
-  ctx.strokeStyle = 'rgba(59,130,246,0.12)';
+  ctx.strokeStyle = 'rgba(37,99,235,0.14)';
   ctx.lineWidth = 1.5;
   ctx.strokeRect(1, 1, size - 2, size - 2);
 
@@ -118,12 +115,12 @@ function createBrushedMetalTexture(maxAnisotropy: number): THREE.CanvasTexture {
   canvas.height = size;
   const ctx = canvas.getContext('2d')!;
 
-  ctx.fillStyle = '#242730';
+  ctx.fillStyle = '#cbd5e1';
   ctx.fillRect(0, 0, size, size);
 
   for (let y = 0; y < size; y += 2) {
-    const shade = 28 + ((y * 17) % 16);
-    ctx.fillStyle = `rgb(${shade},${shade + 2},${shade + 6})`;
+    const shade = 205 + ((y * 13) % 24);
+    ctx.fillStyle = `rgb(${shade},${shade + 4},${shade + 10})`;
     ctx.fillRect(0, y, size, 1);
   }
 
@@ -149,9 +146,9 @@ function createContactShadowTexture(): THREE.CanvasTexture {
     size / 2,
     size * 0.5
   );
-  grad.addColorStop(0, 'rgba(0,0,0,0.68)');
-  grad.addColorStop(0.55, 'rgba(0,0,0,0.3)');
-  grad.addColorStop(1, 'rgba(0,0,0,0)');
+  grad.addColorStop(0, 'rgba(15,23,42,0.34)');
+  grad.addColorStop(0.55, 'rgba(15,23,42,0.12)');
+  grad.addColorStop(1, 'rgba(15,23,42,0)');
   ctx.fillStyle = grad;
   ctx.fillRect(0, 0, size, size);
   const tex = new THREE.CanvasTexture(canvas);
@@ -210,7 +207,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
   const [hoveredDeptName, setHoveredDeptName] = useState<string | null>(null);
   const [activePreset, setActivePreset] = useState<CameraPresetId>('overview');
 
-  // Mutable refs read inside animation loop so React updates never rebuild the WebGL context
   const metricRef = useRef<ObservatoryMetric>(metric);
   metricRef.current = metric;
 
@@ -240,7 +236,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     );
   }, [dataset.departments, selectedDeptName]);
 
-  // Update target tower heights whenever dataset or metric changes
   const towersRef = useRef<TowerRig[]>([]);
   useEffect(() => {
     const metricVal = (dept: DepartmentMetric) => {
@@ -254,13 +249,11 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       if (fresh) {
         rig.department = fresh;
         const val = metricVal(fresh);
-        // Map 55%..100% into 1.8m..6.0m architectural height
         rig.targetHeight = THREE.MathUtils.clamp(((val - 55) / 45) * 4.2 + 1.8, 1.5, 6.2);
       }
     }
   }, [dataset, metric]);
 
-  // Keyboard shortcut 'H' to toggle bottom control dock
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (
@@ -286,7 +279,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
 
-  // Dedicated empty mount div + single useEffect(..., []) for WebGL lifecycle
   useEffect(() => {
     const mount = canvasMountRef.current;
     if (!mount) return;
@@ -304,7 +296,7 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     renderer.setSize(width, height);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.04;
+    renderer.toneMappingExposure = 1.02;
     renderer.shadowMap.enabled = !isSoftwareGl;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     renderer.domElement.style.display = 'block';
@@ -313,15 +305,14 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     mount.appendChild(renderer.domElement);
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x09090b);
-    scene.fog = new THREE.FogExp2(0x09090b, 0.02);
+    scene.background = new THREE.Color(0xf1f5f9);
+    scene.fog = new THREE.FogExp2(0xf1f5f9, 0.015);
 
-    // Studio IBL on every device
     const pmrem = new THREE.PMREMGenerator(renderer);
     const roomEnv = new RoomEnvironment();
     const envTarget = pmrem.fromScene(roomEnv, 0.04);
     scene.environment = envTarget.texture;
-    scene.environmentIntensity = 0.85;
+    scene.environmentIntensity = 0.78;
     roomEnv.dispose();
 
     const camera = new THREE.PerspectiveCamera(44, width / height, 0.1, 120);
@@ -341,11 +332,10 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     };
     controls.addEventListener('start', onControlStart);
 
-    // Three-point studio lighting + hemisphere sky/ground bounce
-    const hemiLight = new THREE.HemisphereLight(0xa3bce2, 0x16171d, 0.48);
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 0.7);
     scene.add(hemiLight);
 
-    const keyLight = new THREE.DirectionalLight(0xfff1dc, 2.15);
+    const keyLight = new THREE.DirectionalLight(0xfff6ea, 1.9);
     keyLight.position.set(11, 16, 9);
     keyLight.castShadow = !isSoftwareGl;
     keyLight.shadow.mapSize.set(1024, 1024);
@@ -359,42 +349,40 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     keyLight.shadow.normalBias = 0.02;
     scene.add(keyLight);
 
-    const rimLight = new THREE.DirectionalLight(0x6da6ff, 0.82);
+    const rimLight = new THREE.DirectionalLight(0xbfdbfe, 0.75);
     rimLight.position.set(-12, 9, -11);
     scene.add(rimLight);
 
-    const spireCoreLight = new THREE.PointLight(0x3b82f6, 2.4, 14, 1.5);
+    const spireCoreLight = new THREE.PointLight(0x2563eb, 1.6, 12, 1.5);
     spireCoreLight.position.set(0, 3.1, 0);
     scene.add(spireCoreLight);
 
-    // Procedural Textures
     const maxAniso = renderer.capabilities.getMaxAnisotropy();
     const floorTex = createFloorGridTexture(maxAniso);
     const metalTex = createBrushedMetalTexture(maxAniso);
     const shadowTex = createContactShadowTexture();
 
-    // Shared Materials (distinct roughness/metalness variation >= 0.25)
     const floorMat = new THREE.MeshStandardMaterial({
       map: floorTex,
-      roughness: 0.72,
-      metalness: 0.18,
+      roughness: 0.8,
+      metalness: 0.08,
     });
-    const darkSlateMat = new THREE.MeshStandardMaterial({
-      color: 0x181a20,
+    const architecturalSlateMat = new THREE.MeshStandardMaterial({
+      color: 0x334155,
       roughness: 0.62,
       metalness: 0.18,
     });
-    const brushedMetalMat = new THREE.MeshStandardMaterial({
+    const brushedAluminumMat = new THREE.MeshStandardMaterial({
       map: metalTex,
-      color: 0xb8c2d1,
+      color: 0xe2e8f0,
       roughness: 0.24,
-      metalness: 0.86,
+      metalness: 0.85,
     });
     const glassDomeMat = new THREE.MeshPhysicalMaterial({
-      color: 0xdbeafe,
-      roughness: 0.1,
-      metalness: 0.04,
-      transmission: 0.42,
+      color: 0xe0f2fe,
+      roughness: 0.08,
+      metalness: 0.02,
+      transmission: 0.45,
       transparent: true,
       opacity: 0.78,
       ior: 1.48,
@@ -408,7 +396,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       polygonOffsetFactor: -1,
     });
 
-    // Observatory Floor Deck
     const deckGeo = new THREE.CylinderGeometry(16, 16.5, 0.3, 64);
     const deckMesh = new THREE.Mesh(deckGeo, floorMat);
     deckMesh.position.y = -0.15;
@@ -417,18 +404,17 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
 
     const perimeterRingGeo = new THREE.TorusGeometry(9.6, 0.04, 12, 96);
     const perimeterRingMat = new THREE.MeshStandardMaterial({
-      color: 0x3b82f6,
+      color: 0x2563eb,
       emissive: 0x1d4ed8,
-      emissiveIntensity: 0.45,
-      roughness: 0.35,
-      metalness: 0.75,
+      emissiveIntensity: 0.25,
+      roughness: 0.32,
+      metalness: 0.72,
     });
     const perimeterRing = new THREE.Mesh(perimeterRingGeo, perimeterRingMat);
     perimeterRing.rotation.x = Math.PI / 2;
     perimeterRing.position.y = 0.03;
     scene.add(perimeterRing);
 
-    // 1) Central Meridian Spire (7-part composite THREE.Group pivoted at y = 0)
     const spireGroup = new THREE.Group();
     spireGroup.position.set(0, 0, 0);
 
@@ -446,18 +432,17 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       bevelSegments: 2,
     });
     plinthGeo.rotateX(-Math.PI / 2);
-    const plinthMesh = new THREE.Mesh(plinthGeo, darkSlateMat);
+    const plinthMesh = new THREE.Mesh(plinthGeo, architecturalSlateMat);
     plinthMesh.castShadow = !isSoftwareGl;
     plinthMesh.receiveShadow = !isSoftwareGl;
     spireGroup.add(plinthMesh);
 
     const columnGeo = new THREE.CylinderGeometry(0.68, 0.92, 1.8, 16);
-    const columnMesh = new THREE.Mesh(columnGeo, brushedMetalMat);
+    const columnMesh = new THREE.Mesh(columnGeo, brushedAluminumMat);
     columnMesh.position.y = 1.3;
     columnMesh.castShadow = !isSoftwareGl;
     spireGroup.add(columnMesh);
 
-    // Lathe parabolic collector collar
     const lathePts = [
       new THREE.Vector2(0.42, 0),
       new THREE.Vector2(0.85, 0.14),
@@ -465,14 +450,14 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       new THREE.Vector2(1.52, 0.56),
     ];
     const dishGeo = new THREE.LatheGeometry(lathePts, 32);
-    const dishMesh = new THREE.Mesh(dishGeo, darkSlateMat);
+    const dishMesh = new THREE.Mesh(dishGeo, architecturalSlateMat);
     dishMesh.position.y = 2.08;
     dishMesh.castShadow = !isSoftwareGl;
     spireGroup.add(dishMesh);
 
     const collarTorus = new THREE.Mesh(
       new THREE.TorusGeometry(1.5, 0.055, 14, 48),
-      brushedMetalMat
+      brushedAluminumMat
     );
     collarTorus.rotation.x = Math.PI / 2;
     collarTorus.position.y = 2.64;
@@ -480,11 +465,11 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
 
     const coreGeo = new THREE.OctahedronGeometry(0.56, 0);
     const coreMat = new THREE.MeshStandardMaterial({
-      color: 0x60a5fa,
-      emissive: 0x3b82f6,
-      emissiveIntensity: 1.25,
-      roughness: 0.18,
-      metalness: 0.8,
+      color: 0x2563eb,
+      emissive: 0x2563eb,
+      emissiveIntensity: 0.55,
+      roughness: 0.2,
+      metalness: 0.78,
     });
     const coreMesh = new THREE.Mesh(coreGeo, coreMat);
     coreMesh.position.y = 3.18;
@@ -497,7 +482,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     domeMesh.position.y = 2.64;
     spireGroup.add(domeMesh);
 
-    // Twin TubeGeometry orbital rings
     const orbitPtsA: THREE.Vector3[] = [];
     const orbitPtsB: THREE.Vector3[] = [];
     for (let i = 0; i < 24; i++) {
@@ -509,7 +493,7 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     const curveB = new THREE.CatmullRomCurve3(orbitPtsB, true);
     const orbitRingA = new THREE.Mesh(
       new THREE.TubeGeometry(curveA, 64, 0.032, 8, true),
-      brushedMetalMat
+      brushedAluminumMat
     );
     orbitRingA.position.y = 3.18;
     spireGroup.add(orbitRingA);
@@ -523,7 +507,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
 
     scene.add(spireGroup);
 
-    // 2) Six Composite Department Towers arranged radially
     const towerRigs: TowerRig[] = [];
     const padShape = createRoundedHexShape(1.12);
     const padGeo = new THREE.ExtrudeGeometry(padShape, {
@@ -536,7 +519,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     padGeo.rotateX(-Math.PI / 2);
 
     const shaftGeo = new THREE.CylinderGeometry(0.62, 0.72, 1, 6);
-    // Shift geometry origin so y=0 sits cleanly on base pad
     shaftGeo.translate(0, 0.5, 0);
 
     const ribGeo = new THREE.BoxGeometry(0.08, 1, 0.14);
@@ -554,25 +536,22 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       group.position.set(x, 0, z);
       group.lookAt(0, 0, 0);
 
-      // Contact shadow disc
       const shadowDisc = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 3.2), shadowMat);
       shadowDisc.rotation.x = -Math.PI / 2;
       shadowDisc.position.y = 0.012;
       group.add(shadowDisc);
 
-      // Beveled hex base pad
-      const padMesh = new THREE.Mesh(padGeo, darkSlateMat);
+      const padMesh = new THREE.Mesh(padGeo, architecturalSlateMat);
       padMesh.castShadow = !isSoftwareGl;
       padMesh.receiveShadow = !isSoftwareGl;
       padMesh.layers.enable(1);
       padMesh.userData.departmentName = dept.name;
       group.add(padMesh);
 
-      // Main architectural shaft
       const shaftMat = new THREE.MeshStandardMaterial({
-        color: 0x20232b,
-        roughness: 0.55,
-        metalness: 0.24,
+        color: 0xffffff,
+        roughness: 0.42,
+        metalness: 0.16,
       });
       const shaft = new THREE.Mesh(shaftGeo, shaftMat);
       shaft.position.y = 0.26;
@@ -582,11 +561,10 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       shaft.userData.departmentName = dept.name;
       group.add(shaft);
 
-      // 4 metallic tension ribs
       const ribs: THREE.Mesh[] = [];
       for (let r = 0; r < 4; r++) {
         const ra = (r / 4) * Math.PI * 2 + Math.PI / 4;
-        const rib = new THREE.Mesh(ribGeo, brushedMetalMat);
+        const rib = new THREE.Mesh(ribGeo, brushedAluminumMat);
         rib.position.set(Math.cos(ra) * 0.68, 0.26, Math.sin(ra) * 0.68);
         rib.rotation.y = -ra;
         rib.castShadow = !isSoftwareGl;
@@ -596,19 +574,18 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
         ribs.push(rib);
       }
 
-      // Luminous department crown group
       const crown = new THREE.Group();
       const crownMat = new THREE.MeshStandardMaterial({
         color: accentHex,
         emissive: accentHex,
-        emissiveIntensity: 0.65,
+        emissiveIntensity: 0.35,
         roughness: 0.22,
-        metalness: 0.78,
+        metalness: 0.72,
       });
 
       const crownCap = new THREE.Mesh(
         new THREE.CylinderGeometry(0.56, 0.68, 0.22, 6),
-        brushedMetalMat
+        architecturalSlateMat
       );
       crownCap.layers.enable(1);
       crownCap.userData.departmentName = dept.name;
@@ -654,15 +631,14 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     });
     towersRef.current = towerRigs;
 
-    // 3) InstancedMesh Metric Constellation Ring (48 orbiting beacon nodes)
     const BEACON_COUNT = 48;
     const beaconGeo = new THREE.OctahedronGeometry(0.11, 0);
     const beaconMat = new THREE.MeshStandardMaterial({
-      color: 0x93c5fd,
-      emissive: 0x2563eb,
-      emissiveIntensity: 0.7,
-      roughness: 0.25,
-      metalness: 0.82,
+      color: 0x2563eb,
+      emissive: 0x1d4ed8,
+      emissiveIntensity: 0.28,
+      roughness: 0.28,
+      metalness: 0.78,
     });
     const instancedBeacons = new THREE.InstancedMesh(
       beaconGeo,
@@ -681,7 +657,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     instancedBeacons.computeBoundingSphere();
     scene.add(instancedBeacons);
 
-    // Raycasting setup on layer 1
     const raycaster = new THREE.Raycaster();
     raycaster.layers.set(1);
     const pointer = new THREE.Vector2();
@@ -723,7 +698,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     renderer.domElement.addEventListener('pointermove', onPointerMove);
     renderer.domElement.addEventListener('pointerup', onPointerUp);
 
-    // ResizeObserver for crisp layout transitions (e.g. sidebar collapse / fullscreen)
     const resizeObserver = new ResizeObserver((entries) => {
       const entry = entries[0];
       if (!entry) return;
@@ -735,7 +709,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
     });
     resizeObserver.observe(mount);
 
-    // Animation Loop (software-WebGL paced vs hardware rAF)
     let rafId = 0;
     let swTimeoutId: ReturnType<typeof setTimeout> | null = null;
     let disposed = false;
@@ -758,14 +731,12 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       prevTime = now;
       elapsed += dt;
 
-      // Animate central meridian spire
       coreMesh.rotation.y += dt * 0.75;
       coreMesh.position.y = 3.18 + Math.sin(elapsed * 1.8) * 0.09;
       orbitRingA.rotation.y += dt * 0.42;
       orbitRingB.rotation.y -= dt * 0.34;
       orbitRingB.rotation.z = Math.sin(elapsed * 0.6) * 0.12;
 
-      // Smoothly damp department towers and selection glow
       for (const rig of towerRigs) {
         rig.currentHeight = THREE.MathUtils.damp(
           rig.currentHeight,
@@ -781,7 +752,7 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
         rig.crown.rotation.y += dt * 0.45;
 
         const isSelected = selectedDeptRef.current === rig.department.name;
-        const targetEmissive = isSelected ? 1.45 : 0.55;
+        const targetEmissive = isSelected ? 0.95 : 0.28;
         rig.crownMat.emissiveIntensity = THREE.MathUtils.damp(
           rig.crownMat.emissiveIntensity,
           targetEmissive,
@@ -790,7 +761,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
         );
       }
 
-      // Gently undulate instanced constellation beacons without allocating memory
       for (let i = 0; i < BEACON_COUNT; i++) {
         const a = (i / BEACON_COUNT) * Math.PI * 2 + elapsed * 0.08;
         const y = 0.52 + Math.sin(elapsed * 1.6 + i * 0.55) * 0.18;
@@ -802,7 +772,6 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
       }
       instancedBeacons.instanceMatrix.needsUpdate = true;
 
-      // Camera preset damping or gentle auto-orbit
       if (cameraTransitionRef.current.active) {
         camera.position.x = THREE.MathUtils.damp(
           camera.position.x,
@@ -943,9 +912,9 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
   return (
     <div
       ref={containerRef}
-      className="relative w-full min-h-[580px] h-[calc(100vh-132px)] overflow-hidden rounded-2xl border border-white/[0.08] bg-[#09090B]"
+      className="relative w-full min-h-[580px] h-[calc(100vh-132px)] overflow-hidden rounded-2xl border border-slate-200 bg-[#F1F5F9]"
     >
-      {/* Dedicated empty Three.js WebGL mount (zero React children) */}
+      {/* Dedicated empty Three.js WebGL mount */}
       <div
         ref={canvasMountRef}
         className="absolute inset-0 h-full w-full"
@@ -954,43 +923,43 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
 
       {/* Top-Left Compact Telemetry Card (NO backdrop-filter over WebGL) */}
       {selectedDepartment && (
-        <div className="pointer-events-auto absolute left-4 top-4 z-10 w-72 rounded-xl border border-white/[0.1] bg-[#141519]/95 p-4 shadow-xl">
+        <div className="pointer-events-auto absolute left-4 top-4 z-10 w-72 rounded-xl border border-slate-200 bg-white/95 p-4 shadow-lg">
           <div className="flex items-start justify-between gap-2">
             <div>
-              <div className="text-[11px] font-medium text-[#71717A]">
+              <div className="text-[11px] font-medium text-[#64748B]">
                 {hoveredDeptName ? `Hovering: ${hoveredDeptName}` : 'Selected Department Tower'}
               </div>
-              <h2 className="mt-0.5 font-heading text-base font-bold text-[#F8FAFC]">
+              <h2 className="mt-0.5 font-heading text-base font-bold text-[#0F172A]">
                 {selectedDepartment.name}
               </h2>
             </div>
-            <span className="font-mono-num text-sm font-bold text-[#3B82F6]">
+            <span className="font-mono-num text-sm font-bold text-[#2563EB]">
               {activeMetricValue}
             </span>
           </div>
 
-          <div className="mt-3 grid grid-cols-3 gap-2 border-t border-white/[0.07] pt-3 text-xs">
+          <div className="mt-3 grid grid-cols-3 gap-2 border-t border-slate-200 pt-3 text-xs">
             <div>
-              <div className="text-[10px] text-[#71717A]">Mean Score</div>
-              <div className="mt-0.5 font-semibold text-[#F8FAFC] tabular-nums">
+              <div className="text-[10px] text-[#64748B]">Mean Score</div>
+              <div className="mt-0.5 font-semibold text-[#0F172A] tabular-nums">
                 {selectedDepartment.averageScore.toFixed(1)}%
               </div>
             </div>
             <div>
-              <div className="text-[10px] text-[#71717A]">Pass Rate</div>
-              <div className="mt-0.5 font-semibold text-[#34D399] tabular-nums">
+              <div className="text-[10px] text-[#64748B]">Pass Rate</div>
+              <div className="mt-0.5 font-semibold text-[#059669] tabular-nums">
                 {selectedDepartment.passRate.toFixed(1)}%
               </div>
             </div>
             <div>
-              <div className="text-[10px] text-[#71717A]">Attendance</div>
-              <div className="mt-0.5 font-semibold text-[#22D3EE] tabular-nums">
+              <div className="text-[10px] text-[#64748B]">Attendance</div>
+              <div className="mt-0.5 font-semibold text-[#0891B2] tabular-nums">
                 {selectedDepartment.attendanceRate.toFixed(1)}%
               </div>
             </div>
           </div>
 
-          <div className="mt-2.5 flex items-center justify-between text-[11px] text-[#A1A1AA] tabular-nums">
+          <div className="mt-2.5 flex items-center justify-between text-[11px] text-[#475569] tabular-nums">
             <span>{selectedDepartment.enrolledStudents} students</span>
             <span>{selectedDepartment.honorsCount} honors · {selectedDepartment.atRiskCount} at-risk</span>
           </div>
@@ -1002,15 +971,15 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
         <button
           type="button"
           onClick={() => setControlsVisible((prev) => !prev)}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-white/[0.1] bg-[#141519]/95 px-3 py-2 text-xs font-medium text-[#E4E4E7] hover:border-white/[0.2] hover:text-white transition-colors"
+          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white/95 px-3 py-2 text-xs font-medium text-[#0F172A] shadow-sm hover:border-slate-300 transition-colors"
           title="Toggle bottom controls (H)"
         >
           {controlsVisible ? <EyeOff className="h-3.5 w-3.5" /> : <Eye className="h-3.5 w-3.5" />}
           <span>{controlsVisible ? 'Hide Controls' : 'Show Controls'}</span>
           {controlsVisible ? (
-            <ChevronDown className="h-3.5 w-3.5 text-[#71717A]" />
+            <ChevronDown className="h-3.5 w-3.5 text-[#64748B]" />
           ) : (
-            <ChevronUp className="h-3.5 w-3.5 text-[#71717A]" />
+            <ChevronUp className="h-3.5 w-3.5 text-[#64748B]" />
           )}
         </button>
 
@@ -1018,18 +987,18 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
           type="button"
           onClick={toggleFullscreen}
           aria-label={isFullscreen ? 'Exit fullscreen' : 'Enter fullscreen'}
-          className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/[0.1] bg-[#141519]/95 text-[#A1A1AA] hover:border-white/[0.2] hover:text-white transition-colors"
+          className="flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 bg-white/95 text-[#475569] shadow-sm hover:border-slate-300 hover:text-[#0F172A] transition-colors"
         >
           {isFullscreen ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}
         </button>
       </div>
 
-      {/* Collapsible Bottom Control Dock (solid dark obsidian, zero backdrop-filter) */}
+      {/* Collapsible Bottom Control Dock (solid white, zero backdrop-filter) */}
       {controlsVisible && (
-        <div className="absolute bottom-4 left-1/2 z-10 flex w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2 flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.1] bg-[#141519]/95 px-4 py-3 shadow-2xl">
+        <div className="absolute bottom-4 left-1/2 z-10 flex w-[calc(100%-2rem)] max-w-4xl -translate-x-1/2 flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white/95 px-4 py-3 shadow-xl">
           {/* Metric Height Mode */}
           <div className="flex items-center gap-1.5">
-            <span className="mr-1 text-[11px] font-medium text-[#71717A]">
+            <span className="mr-1 text-[11px] font-medium text-[#64748B]">
               Height:
             </span>
             {(
@@ -1045,8 +1014,8 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
                 onClick={() => setMetric(opt.id)}
                 className={`rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap ${
                   metric === opt.id
-                    ? 'bg-[#3B82F6] text-white'
-                    : 'bg-[#1C1E24] text-[#A1A1AA] hover:text-white'
+                    ? 'bg-[#2563EB] text-white'
+                    : 'bg-slate-100 text-[#475569] hover:text-[#0F172A]'
                 }`}
               >
                 {opt.label}
@@ -1056,7 +1025,7 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
 
           {/* Camera Presets */}
           <div className="flex items-center gap-1.5">
-            <Camera className="mr-0.5 h-3.5 w-3.5 text-[#71717A]" />
+            <Camera className="mr-0.5 h-3.5 w-3.5 text-[#64748B]" />
             {(Object.keys(CAMERA_PRESETS) as CameraPresetId[]).map((presetKey) => (
               <button
                 key={presetKey}
@@ -1064,8 +1033,8 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
                 onClick={() => applyCameraPreset(presetKey)}
                 className={`rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap ${
                   activePreset === presetKey
-                    ? 'bg-[#27272A] text-white border border-white/[0.15]'
-                    : 'bg-[#1C1E24] text-[#A1A1AA] hover:text-white'
+                    ? 'bg-[#0F172A] text-white'
+                    : 'bg-slate-100 text-[#475569] hover:text-[#0F172A]'
                 }`}
               >
                 {CAMERA_PRESETS[presetKey].label}
@@ -1080,8 +1049,8 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
               onClick={() => setAutoOrbit((prev) => !prev)}
               className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium transition-colors ${
                 autoOrbit
-                  ? 'bg-[#22D3EE]/15 text-[#22D3EE] border border-[#22D3EE]/30'
-                  : 'bg-[#1C1E24] text-[#A1A1AA] hover:text-white'
+                  ? 'bg-cyan-50 text-[#0891B2] border border-cyan-200'
+                  : 'bg-slate-100 text-[#475569] hover:text-[#0F172A]'
               }`}
             >
               <Orbit className="h-3.5 w-3.5" />
@@ -1091,7 +1060,7 @@ export function ThreeObservatoryView({ dataset }: ThreeObservatoryViewProps) {
             <button
               type="button"
               onClick={() => applyCameraPreset('overview')}
-              className="inline-flex items-center gap-1 rounded-lg bg-[#1C1E24] px-2.5 py-1.5 text-xs font-medium text-[#A1A1AA] hover:text-white transition-colors"
+              className="inline-flex items-center gap-1 rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-[#475569] hover:text-[#0F172A] transition-colors"
               title={`Reset camera (${activeMetricLabel})`}
             >
               <RotateCcw className="h-3.5 w-3.5" />

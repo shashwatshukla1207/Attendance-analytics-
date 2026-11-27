@@ -61,10 +61,10 @@ export function AcademicPerformanceView({
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             {dataset.label} · Curriculum &amp; Grade Telemetry
           </div>
-          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#F8FAFC]">
+          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#0F172A]">
             Subject Benchmarks &amp; Grade Spectrum
           </h2>
         </div>
@@ -73,7 +73,7 @@ export function AcademicPerformanceView({
           value={selectedDepartment}
           onChange={(e) => onChangeDepartment(e.target.value)}
           aria-label="Filter academic performance by department"
-          className="h-9 rounded-xl border border-white/[0.08] bg-[#141519]/90 px-3 text-xs font-medium text-[#F8FAFC] focus:border-[#3B82F6] focus:outline-none"
+          className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#0F172A] focus:border-[#2563EB] focus:outline-none"
         >
           <option value="All">All Departments (6)</option>
           {DEPARTMENTS.map((dept) => (
@@ -141,10 +141,10 @@ export function AcademicPerformanceView({
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-7">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Performance vs. Attendance Trajectory
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               6-month correlation between session attendance and assessment averages
             </p>
           </div>
@@ -153,10 +153,10 @@ export function AcademicPerformanceView({
 
         <div className="glass-card p-6 xl:col-span-5">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Cohort Grade Distribution
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Full institution grade bracket breakdown ({dataset.label})
             </p>
           </div>
@@ -166,10 +166,10 @@ export function AcademicPerformanceView({
 
       <div className="glass-card p-6">
         <div className="mb-4">
-          <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+          <h3 className="font-heading text-base font-bold text-[#0F172A]">
             Subject-wise Assessment Chart
           </h3>
-          <p className="mt-0.5 text-xs text-[#94A3B8]">
+          <p className="mt-0.5 text-xs text-[#475569]">
             Select any subject bar to highlight course benchmark alignment
           </p>
         </div>
@@ -182,10 +182,10 @@ export function AcademicPerformanceView({
 
       <div className="glass-card p-6">
         <div className="mb-4">
-          <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+          <h3 className="font-heading text-base font-bold text-[#0F172A]">
             Subject Performance Matrix
           </h3>
-          <p className="mt-0.5 text-xs text-[#94A3B8]">
+          <p className="mt-0.5 text-xs text-[#475569]">
             Click column headers to sort by score, pass rate, enrollment, or term delta
           </p>
         </div>
@@ -193,14 +193,14 @@ export function AcademicPerformanceView({
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse">
             <thead>
-              <tr className="border-b border-white/[0.08] text-xs font-medium text-[#64748B]">
+              <tr className="border-b border-slate-200 text-xs font-medium text-[#64748B]">
                 <th className="py-2.5 pr-3">Course</th>
                 <th className="py-2.5 px-3">Department</th>
                 <th className="py-2.5 px-3 text-right">
                   <button
                     type="button"
                     onClick={() => handleSort('enrolledCount')}
-                    className="inline-flex items-center gap-1 hover:text-[#F8FAFC]"
+                    className="inline-flex items-center gap-1 hover:text-[#0F172A]"
                   >
                     Enrolled
                     <ArrowUpDown className="h-3 w-3" />
@@ -210,7 +210,7 @@ export function AcademicPerformanceView({
                   <button
                     type="button"
                     onClick={() => handleSort('averageScore')}
-                    className="inline-flex items-center gap-1 hover:text-[#F8FAFC]"
+                    className="inline-flex items-center gap-1 hover:text-[#0F172A]"
                   >
                     Mean Score
                     <ArrowUpDown className="h-3 w-3" />
@@ -221,7 +221,7 @@ export function AcademicPerformanceView({
                   <button
                     type="button"
                     onClick={() => handleSort('passRate')}
-                    className="inline-flex items-center gap-1 hover:text-[#F8FAFC]"
+                    className="inline-flex items-center gap-1 hover:text-[#0F172A]"
                   >
                     Pass Rate
                     <ArrowUpDown className="h-3 w-3" />
@@ -231,7 +231,7 @@ export function AcademicPerformanceView({
                   <button
                     type="button"
                     onClick={() => handleSort('deltaVsPrevTerm')}
-                    className="inline-flex items-center gap-1 hover:text-[#F8FAFC]"
+                    className="inline-flex items-center gap-1 hover:text-[#0F172A]"
                   >
                     Term Delta
                     <ArrowUpDown className="h-3 w-3" />
@@ -239,26 +239,26 @@ export function AcademicPerformanceView({
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-white/[0.05] text-[13px]">
+            <tbody className="divide-y divide-slate-100 text-[13px]">
               {subjects.map((subj) => {
                 const rowPad = settings.tableDensity === 'compact' ? 'py-2' : 'py-3';
                 const meetsTarget = subj.averageScore >= subj.targetBenchmark;
                 return (
                   <tr
                     key={subj.code}
-                    className="hover:bg-white/[0.03] transition-colors"
+                    className="hover:bg-slate-50 transition-colors"
                   >
                     <td className={`${rowPad} pr-3`}>
-                      <div className="font-medium text-[#F8FAFC]">{subj.name}</div>
+                      <div className="font-medium text-[#0F172A]">{subj.name}</div>
                       <div className="text-xs text-[#64748B] tabular-nums">{subj.code}</div>
                     </td>
-                    <td className={`${rowPad} px-3 text-[#94A3B8]`}>{subj.department}</td>
-                    <td className={`${rowPad} px-3 text-right text-[#F8FAFC] tabular-nums`}>
+                    <td className={`${rowPad} px-3 text-[#475569]`}>{subj.department}</td>
+                    <td className={`${rowPad} px-3 text-right text-[#0F172A] tabular-nums`}>
                       {subj.enrolledCount}
                     </td>
                     <td
                       className={`${rowPad} px-3 text-right font-semibold tabular-nums ${
-                        meetsTarget ? 'text-[#3B82F6]' : 'text-[#F59E0B]'
+                        meetsTarget ? 'text-[#2563EB]' : 'text-[#D97706]'
                       }`}
                     >
                       {subj.averageScore.toFixed(1)}%
@@ -266,12 +266,12 @@ export function AcademicPerformanceView({
                     <td className={`${rowPad} px-3 text-right text-[#64748B] tabular-nums`}>
                       {subj.targetBenchmark}%
                     </td>
-                    <td className={`${rowPad} px-3 text-right font-medium text-[#34D399] tabular-nums`}>
+                    <td className={`${rowPad} px-3 text-right font-medium text-[#059669] tabular-nums`}>
                       {subj.passRate.toFixed(1)}%
                     </td>
                     <td
                       className={`${rowPad} pl-3 text-right font-medium tabular-nums ${
-                        subj.deltaVsPrevTerm >= 0 ? 'text-[#34D399]' : 'text-[#F87171]'
+                        subj.deltaVsPrevTerm >= 0 ? 'text-[#059669]' : 'text-[#DC2626]'
                       }`}
                     >
                       {subj.deltaVsPrevTerm >= 0 ? '+' : ''}

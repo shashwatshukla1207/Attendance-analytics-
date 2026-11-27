@@ -2,27 +2,27 @@
 
 @layer base {
   :root {
-    --bg-main: #09090b;
-    --bg-secondary: #101114;
-    --bg-sidebar: #0b0c0f;
-    --bg-card: #141519;
-    --bg-elevated: #1c1e24;
-    --text-primary: #f8fafc;
-    --text-secondary: #a1a1aa;
-    --text-muted: #71717a;
-    --accent-blue: #3b82f6;
-    --accent-cyan: #22d3ee;
-    --accent-purple: #a78bfa;
-    --accent-emerald: #34d399;
-    --accent-amber: #f59e0b;
-    --accent-red: #f87171;
+    --bg-main: #f8fafc;
+    --bg-secondary: #ffffff;
+    --bg-sidebar: #ffffff;
+    --bg-card: #ffffff;
+    --bg-elevated: #ffffff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #64748b;
+    --accent-blue: #2563eb;
+    --accent-cyan: #0891b2;
+    --accent-purple: #7c3aed;
+    --accent-emerald: #059669;
+    --accent-amber: #d97706;
+    --accent-red: #dc2626;
   }
 
   html {
     font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background-color: #09090b;
-    color: #f8fafc;
-    color-scheme: dark;
+    background-color: #f8fafc;
+    color: #0f172a;
+    color-scheme: light;
   }
 
   h1,
@@ -39,34 +39,34 @@
   }
 }
 
-/* Subtle architectural grid and deep obsidian black-grey ambient lighting */
+/* Premium white & alabaster studio backdrop with subtle ambient illumination */
 .studentiq-backdrop {
-  background-color: #09090b;
+  background-color: #f8fafc;
   background-image:
-    radial-gradient(ellipse 68% 45% at 16% -6%, rgba(255, 255, 255, 0.045) 0%, transparent 66%),
-    radial-gradient(ellipse 55% 42% at 86% 6%, rgba(161, 161, 170, 0.04) 0%, transparent 64%),
-    radial-gradient(ellipse 52% 45% at 50% 100%, rgba(24, 24, 27, 0.92) 0%, transparent 78%),
-    linear-gradient(180deg, #09090b 0%, #111216 100%);
+    radial-gradient(ellipse 68% 46% at 14% -4%, rgba(37, 99, 235, 0.05) 0%, transparent 66%),
+    radial-gradient(ellipse 56% 44% at 88% 4%, rgba(14, 165, 233, 0.045) 0%, transparent 64%),
+    radial-gradient(ellipse 60% 50% at 50% 100%, rgba(241, 245, 249, 0.9) 0%, transparent 78%),
+    linear-gradient(180deg, #ffffff 0%, #f8fafc 45%, #f1f5f9 100%);
 }
 
 .studentiq-grid-overlay {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
   background-size: 48px 48px;
   mask-image: radial-gradient(ellipse 85% 75% at 50% 20%, #000 35%, transparent 100%);
 }
 
-/* Premium black-grey glassmorphism surface */
+/* Premium white card surface with crisp hairline border and soft elevation */
 .glass-card {
-  background: linear-gradient(180deg, rgba(22, 23, 28, 0.84) 0%, rgba(15, 16, 20, 0.90) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(252, 253, 255, 0.92) 100%);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 16px;
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   box-shadow:
-    0 12px 32px -14px rgba(0, 0, 0, 0.85),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.045);
+    0 10px 28px -14px rgba(15, 23, 42, 0.08),
+    0 1px 3px rgba(15, 23, 42, 0.04);
   transition:
     transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
     border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
@@ -75,39 +75,41 @@
 }
 
 .glass-card-interactive:hover {
-  border-color: rgba(255, 255, 255, 0.14);
-  background: linear-gradient(180deg, rgba(29, 31, 38, 0.9) 0%, rgba(20, 21, 26, 0.94) 100%);
+  border-color: rgba(37, 99, 235, 0.22);
+  background: #ffffff;
   box-shadow:
-    0 18px 38px -14px rgba(0, 0, 0, 0.92),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.075);
+    0 18px 36px -14px rgba(15, 23, 42, 0.12),
+    0 2px 6px rgba(15, 23, 42, 0.05);
   transform: translateY(-2px);
 }
 
 .glass-elevated {
-  background: rgba(26, 28, 34, 0.95);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid rgba(15, 23, 42, 0.1);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 22px 48px -12px rgba(0, 0, 0, 0.9);
+  box-shadow:
+    0 22px 48px -12px rgba(15, 23, 42, 0.16),
+    0 4px 12px rgba(15, 23, 42, 0.06);
 }
 
-/* Custom subtle dark scrollbar */
+/* Clean light scrollbar */
 ::-webkit-scrollbar {
   width: 7px;
   height: 7px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #09090b;
+  background: #f1f5f9;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.24);
+  background: rgba(100, 116, 139, 0.28);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(161, 161, 170, 0.42);
+  background: rgba(100, 116, 139, 0.45);
 }
 
 @media (prefers-reduced-motion: reduce) {

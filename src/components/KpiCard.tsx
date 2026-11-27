@@ -26,34 +26,34 @@ const ACCENT_MAP: Record<
   { iconColor: string; iconBg: string; glow: string }
 > = {
   blue: {
-    iconColor: 'text-[#3B82F6]',
-    iconBg: 'bg-[#3B82F6]/12 border-[#3B82F6]/25',
-    glow: 'from-[#3B82F6]/12 via-transparent to-transparent',
+    iconColor: 'text-[#2563EB]',
+    iconBg: 'bg-blue-50 border-blue-200/70',
+    glow: 'from-blue-500/[0.04] via-transparent to-transparent',
   },
   cyan: {
-    iconColor: 'text-[#22D3EE]',
-    iconBg: 'bg-[#22D3EE]/12 border-[#22D3EE]/25',
-    glow: 'from-[#22D3EE]/12 via-transparent to-transparent',
+    iconColor: 'text-[#0891B2]',
+    iconBg: 'bg-cyan-50 border-cyan-200/70',
+    glow: 'from-cyan-500/[0.04] via-transparent to-transparent',
   },
   purple: {
-    iconColor: 'text-[#A78BFA]',
-    iconBg: 'bg-[#A78BFA]/12 border-[#A78BFA]/25',
-    glow: 'from-[#A78BFA]/12 via-transparent to-transparent',
+    iconColor: 'text-[#7C3AED]',
+    iconBg: 'bg-violet-50 border-violet-200/70',
+    glow: 'from-violet-500/[0.04] via-transparent to-transparent',
   },
   emerald: {
-    iconColor: 'text-[#34D399]',
-    iconBg: 'bg-[#34D399]/12 border-[#34D399]/25',
-    glow: 'from-[#34D399]/12 via-transparent to-transparent',
+    iconColor: 'text-[#059669]',
+    iconBg: 'bg-emerald-50 border-emerald-200/70',
+    glow: 'from-emerald-500/[0.04] via-transparent to-transparent',
   },
   amber: {
-    iconColor: 'text-[#F59E0B]',
-    iconBg: 'bg-[#F59E0B]/12 border-[#F59E0B]/25',
-    glow: 'from-[#F59E0B]/12 via-transparent to-transparent',
+    iconColor: 'text-[#D97706]',
+    iconBg: 'bg-amber-50 border-amber-200/70',
+    glow: 'from-amber-500/[0.04] via-transparent to-transparent',
   },
   red: {
-    iconColor: 'text-[#F87171]',
-    iconBg: 'bg-[#F87171]/12 border-[#F87171]/25',
-    glow: 'from-[#F87171]/12 via-transparent to-transparent',
+    iconColor: 'text-[#DC2626]',
+    iconBg: 'bg-red-50 border-red-200/70',
+    glow: 'from-red-500/[0.04] via-transparent to-transparent',
   },
 };
 
@@ -79,13 +79,13 @@ export function KpiCard({
     return (
       <div className="glass-card p-5 relative overflow-hidden">
         <div className="flex items-start justify-between gap-3 mb-4">
-          <div className="h-3.5 w-24 rounded bg-white/[0.06] animate-pulse" />
-          <div className="h-9 w-9 rounded-xl bg-white/[0.06] animate-pulse" />
+          <div className="h-3.5 w-24 rounded bg-slate-200/70 animate-pulse" />
+          <div className="h-9 w-9 rounded-xl bg-slate-200/70 animate-pulse" />
         </div>
-        <div className="h-8 w-28 rounded bg-white/[0.08] animate-pulse mb-3" />
+        <div className="h-8 w-28 rounded bg-slate-200/80 animate-pulse mb-3" />
         <div className="flex items-center justify-between gap-2">
-          <div className="h-3 w-32 rounded bg-white/[0.05] animate-pulse" />
-          <div className="h-3 w-12 rounded bg-white/[0.05] animate-pulse" />
+          <div className="h-3 w-32 rounded bg-slate-200/60 animate-pulse" />
+          <div className="h-3 w-12 rounded bg-slate-200/60 animate-pulse" />
         </div>
       </div>
     );
@@ -100,10 +100,10 @@ export function KpiCard({
 
   const trendColorClass =
     trendDirection === 'neutral'
-      ? 'text-[#94A3B8]'
+      ? 'text-[#64748B]'
       : trendPositive
-      ? 'text-[#34D399]'
-      : 'text-[#F87171]';
+      ? 'text-[#059669]'
+      : 'text-[#DC2626]';
 
   const Tag = onClick ? 'button' : 'div';
 
@@ -112,17 +112,18 @@ export function KpiCard({
       type={onClick ? 'button' : undefined}
       onClick={onClick}
       className={`glass-card glass-card-interactive relative overflow-hidden p-5 text-left w-full ${
-        onClick ? 'cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]' : ''
+        onClick
+          ? 'cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]'
+          : ''
       }`}
     >
-      {/* Subtle corner radial ambient sheen */}
       <div
-        className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${palette.glow} opacity-60`}
+        className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${palette.glow}`}
         aria-hidden="true"
       />
 
       <div className="relative flex items-start justify-between gap-3">
-        <span className="text-[13px] font-medium text-[#94A3B8] leading-snug">
+        <span className="text-[13px] font-medium text-[#475569] leading-snug">
           {title}
         </span>
         <div
@@ -132,7 +133,7 @@ export function KpiCard({
         </div>
       </div>
 
-      <div className="relative mt-3 font-heading text-[28px] font-bold tracking-tight text-[#F8FAFC] leading-none">
+      <div className="relative mt-3 font-heading text-[28px] font-bold tracking-tight text-[#0F172A] leading-none">
         <AnimatedNumber
           value={value}
           decimals={decimals}

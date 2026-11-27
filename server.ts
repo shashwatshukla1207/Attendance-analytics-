@@ -10,10 +10,8 @@ import {
   clearChatSession,
   getChatHistory,
   getOrCreateUser,
-  getSearchReports,
   getStudentNotesForUser,
   getUserSettings,
-  saveSearchReport,
   saveStudentNote,
   upsertUserSettings,
 } from './src/db/repository.ts';
@@ -275,17 +273,6 @@ async function startServer() {
     }
   });
 
-  app.get('/api/search/history', requireAuth, async (req: AuthRequest, res: Response) => {
-    try {
-      const reports = await getSearchReports(req.dbUserId!);
-      res.json({ reports });
-    } catch (error) {
-      const msg =
-        error instanceof Error ? error.message : 'Failed to load search briefs.';
-      res.status(500).json({ error: msg });
-    }
-  });
-
   // Multi-turn Gemini Chatbot API
   app.post('/api/ai/chat', attachOptionalAuth, async (req: AuthRequest, res: Response) => {
     if (!process.env.GEMINI_API_KEY) {
@@ -397,184 +384,6 @@ async function startServer() {
       });
     } catch (error) {
       console.error('Gemini chat error:', error);
-      const formatted = formatGeminiError(error);
-      res.status(formatted.status).json({ error: formatted.message });
-    }
-  });
-
-  // Google Search Grounding API (gemini-4-hydrogen + googleSearch)
-  app.post('/api/ai/search', attachOptionalAuth, async (req: AuthRequest, res: Response) => {
-    if (!process.env.GEMINI_API_KEY) {
-      return res.status(500).json({
-        error: 'GEMINI_API_KEY is not configured in Settings > Secrets.',
-      });
-    }
-
-    const query = String(req.body?.query || '').trim();
-    if (!query || query.length > 600) {
-      return res.status(400).json({ error: 'Provide a search query under 600 characters.' });
-    }
-
-    const contextSummary =
-      typeof req.body?.contextSummary === 'string'
-        ? req.body.contextSummary.slice(0, 1200)
-        : '';
-
-    try {
-      const runSearch = async (targetModel: string) =>
-        await ai.models.generateContent({
-          model: targetModel,
-          contents: contextSummary
-            ? `Institutional Context: ${contextSummary}\n\nResearch Question: ${query}`
-            : query,
-          config: {
-            systemInstruction:
-              'You are a higher-education academic research analyst. Use Google Search to gather up-to-date, factual benchmarks, retention policies, and pedagogical insights, and present a clear, concise executive brief.',
-            tools: [{ googleSearch: {} }],
-          },
-        });
-
-      let response;
-      try {
-        response = await runSearch('gemini-4-hydrogen');
-      } catch (firstErr) {
-        if (!isTransientHighDemandError(firstErr)) throw firstErr;
-        await sleep(750);
-        try {
-          response = await runSearch('gemini-4-hydrogen');
-        } catch (secondErr) {
-          if (!isTransientHighDemandError(secondErr)) throw secondErr;
-          response = await runSearch('gemini-3.1-flash-lite');
-        }
-      }
-
-      const answer = (response.text ?? '').trim();
-      const rawChunks =
-        response.candidates?.[0]?.groundingMetadata?.groundingChunks ?? [];
-
-      const seenUris = new Set<string>();
-      const sources: Array<{ title: string; uri: string }> = [];
-
-      for (const chunk of rawChunks) {
-        const uri = chunk?.web?.uri;
-        const title = chunk?.web?.title;
-        if (
-          typeof uri === 'string' &&
-          (uri.startsWith('https://') || uri.startsWith('http://')) &&
-          !seenUris.has(uri)
-        ) {
-          seenUris.add(uri);
-          sources.push({
-            title: typeof title === 'string' && title.trim() ? title.trim() : uri,
-            uri,
-          });
-        }
-      }
-
-      if (req.dbUserId && answer) {
-        await saveSearchReport({
-          userId: req.dbUserId,
-          query,
-          answer,
-          sourcesJson: JSON.stringify(sources),
-        });
-      }
-
-      res.json({
-        answer,
-        sources,
-        persisted: Boolean(req.dbUserId),
-      });
-    } catch (error) {
-      console.error('Gemini search grounding error:', error);
-      const formatted = formatGeminiError(error);
-      res.status(formatted.status).json({ error: formatted.message });
-    }
-  });
-
-  // Photo-to-Video Generation API (gemini-omni-1.2-flash via Interactions API)
-  app.post('/api/ai/video', attachOptionalAuth, async (req: AuthRequest, res: Response) => {
-    if (!process.env.GEMINI_API_KEY) {
-      return res.status(500).json({
-        error: 'GEMINI_API_KEY is not configured in Settings > Secrets.',
-      });
-    }
-
-    const imageBase64 = String(req.body?.imageBase64 || '').trim();
-    const mimeType = String(req.body?.mimeType || 'image/png').trim();
-    const prompt = String(req.body?.prompt || '').trim();
-    const aspectRatio = req.body?.aspectRatio === '9:16' ? '9:16' : '16:9';
-    const allowedDurations = new Set(['5s', '6s', '8s', '10s']);
-    const duration = allowedDurations.has(String(req.body?.duration))
-      ? String(req.body.duration)
-      : '6s';
-
-    if (!imageBase64 || !prompt) {
-      return res
-        .status(400)
-        .json({ error: 'Both a reference photo and motion prompt are required.' });
-    }
-
-    if (!/^image\/(png|jpeg|jpg|webp)$/i.test(mimeType)) {
-      return res
-        .status(400)
-        .json({ error: 'Only PNG, JPEG, or WebP images are supported.' });
-    }
-
-    const cleanBase64 = imageBase64.replace(/^data:image\/\w+;base64,/, '');
-
-    try {
-      const interaction = await ai.interactions.create(
-        {
-          model: 'gemini-omni-1.2-flash',
-          input: [
-            {
-              type: 'image',
-              mime_type: mimeType === 'image/jpg' ? 'image/jpeg' : mimeType,
-              data: cleanBase64,
-            },
-            {
-              type: 'text',
-              text: prompt,
-            },
-          ],
-          background: false,
-          store: false,
-          stream: false,
-          response_format: {
-            type: 'video',
-            aspect_ratio: aspectRatio,
-            duration,
-            resolution: '720p',
-          },
-        },
-        { timeout: 300000 }
-      );
-
-      const videoPart = interaction.output_video;
-      if (videoPart?.data) {
-        return res.json({
-          videoBase64: videoPart.data,
-          mimeType: videoPart.mime_type || 'video/mp4',
-          aspectRatio,
-          duration,
-        });
-      }
-
-      if (videoPart?.uri) {
-        return res.json({
-          videoUri: videoPart.uri,
-          mimeType: videoPart.mime_type || 'video/mp4',
-          aspectRatio,
-          duration,
-        });
-      }
-
-      return res.status(502).json({
-        error: 'Video generation completed without a playable video payload.',
-      });
-    } catch (error) {
-      console.error('Gemini Omni video generation error:', error);
       const formatted = formatGeminiError(error);
       res.status(formatted.status).json({ error: formatted.message });
     }

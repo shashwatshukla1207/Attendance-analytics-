@@ -1,6 +1,7 @@
 import {
   AlertTriangle,
   Award,
+  BarChart3,
   BookOpen,
   CalendarCheck2,
   CheckCircle2,
@@ -53,6 +54,7 @@ export function OverviewView({
   onNavigateSection,
 }: OverviewViewProps) {
   const [selectedSubjectCode, setSelectedSubjectCode] = useState<string | null>(null);
+  const [heroImgError, setHeroImgError] = useState(false);
 
   const filteredDepartments = useMemo(() => {
     if (selectedDepartment === 'All') {
@@ -68,7 +70,6 @@ export function OverviewView({
     return dataset.subjects.filter((s) => s.department === selectedDepartment);
   }, [dataset.subjects, selectedDepartment]);
 
-  // Aggregate cohort KPIs dynamically based on department filter & settings thresholds
   const metrics = useMemo(() => {
     const activeDepts = filteredDepartments;
     const totalStudents = activeDepts.reduce((sum, d) => sum + d.enrolledStudents, 0);
@@ -89,7 +90,6 @@ export function OverviewView({
         : 0;
     const honorsCount = activeDepts.reduce((sum, d) => sum + d.honorsCount, 0);
 
-    // Scale threshold sensitivity from user's Settings sliders
     const attShift = (settings.attendanceWarningThreshold - 75) * 0.08;
     const passShift = (settings.passingScoreThreshold - 60) * 0.1;
 
@@ -148,10 +148,10 @@ export function OverviewView({
       {/* Row 1: Title, term context & interactive filters */}
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             {dataset.label} · {dataset.period} · Updated {currentDateLabel}
           </div>
-          <h2 className="mt-1 font-heading text-2xl sm:text-[28px] font-bold tracking-tight text-[#F8FAFC] text-balance">
+          <h2 className="mt-1 font-heading text-2xl sm:text-[28px] font-bold tracking-tight text-[#0F172A] text-balance">
             Executive Performance &amp; Attendance Summary
           </h2>
         </div>
@@ -159,7 +159,7 @@ export function OverviewView({
         <div className="flex flex-wrap items-center gap-3">
           {/* Term selector */}
           <div
-            className="inline-flex items-center rounded-xl border border-white/[0.08] bg-[#101114]/90 p-1"
+            className="inline-flex items-center rounded-xl border border-slate-200 bg-slate-100/80 p-1"
             role="group"
             aria-label="Academic term selector"
           >
@@ -170,8 +170,8 @@ export function OverviewView({
                 onClick={() => onChangeTerm(t.id)}
                 className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                   selectedTerm === t.id
-                    ? 'bg-[#3B82F6] text-white shadow-sm'
-                    : 'text-[#94A3B8] hover:text-[#F8FAFC]'
+                    ? 'bg-[#2563EB] text-white shadow-xs'
+                    : 'text-[#475569] hover:text-[#0F172A]'
                 }`}
               >
                 {t.label}
@@ -184,7 +184,7 @@ export function OverviewView({
             value={selectedDepartment}
             onChange={(e) => onChangeDepartment(e.target.value)}
             aria-label="Filter dashboard by department"
-            className="h-9 rounded-xl border border-white/[0.08] bg-[#141519]/90 px-3 text-xs font-medium text-[#F8FAFC] focus:border-[#3B82F6] focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/25"
+            className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#0F172A] focus:border-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/15"
           >
             <option value="All">All Departments (6)</option>
             {DEPARTMENTS.map((dept) => (
@@ -198,7 +198,7 @@ export function OverviewView({
             <button
               type="button"
               onClick={() => onChangeDepartment('All')}
-              className="h-9 rounded-xl border border-white/[0.08] bg-white/[0.04] px-3 text-xs font-medium text-[#94A3B8] hover:text-[#F8FAFC] transition-colors whitespace-nowrap"
+              className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#475569] hover:text-[#0F172A] transition-colors whitespace-nowrap"
             >
               Reset Filter
             </button>
@@ -206,7 +206,61 @@ export function OverviewView({
         </div>
       </div>
 
-      {/* Row 2: Seven KPI Cards in balanced responsive grid */}
+      {/* Row 1.5: Visual Analytics Showcase Banner featuring the uploaded telemetry graphic */}
+      <section className="glass-card overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
+        <div className="lg:col-span-7 p-6 sm:p-7 flex flex-col justify-between gap-5">
+          <div>
+            <div className="text-xs font-semibold text-[#2563EB]">
+              Institutional Telemetry Spotlight · {selectedDepartment === 'All' ? 'All 6 Schools' : selectedDepartment}
+            </div>
+            <h3 className="mt-1.5 font-heading text-xl sm:text-2xl font-bold tracking-tight text-[#0F172A] text-balance">
+              Real-Time Cohort Intelligence Across Assessments &amp; Attendance
+            </h3>
+            <p className="mt-2 text-sm text-[#475569] leading-relaxed max-w-2xl">
+              Monitor live departmental pass benchmarks, identify attendance-risk trajectories early, and launch advisor interventions directly from unified academic records.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => onNavigateSection('ai-advisor')}
+              className="inline-flex items-center gap-2 rounded-xl bg-[#2563EB] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#1D4ED8] transition-colors whitespace-nowrap"
+            >
+              Open AI Academic Advisor
+              <ChevronRight className="h-3.5 w-3.5" />
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigateSection('3d-observatory')}
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-[#0F172A] hover:bg-slate-50 transition-colors whitespace-nowrap"
+            >
+              Launch 3D Observatory
+            </button>
+          </div>
+        </div>
+
+        <div className="lg:col-span-5 relative min-h-[210px] lg:min-h-[240px] bg-slate-100 border-t lg:border-t-0 lg:border-l border-slate-200/80 overflow-hidden">
+          {!heroImgError ? (
+            <img
+              src="/assets/aistudio/image_f9f8d6b8.png"
+              alt="Mobile academic analytics projection displaying cohort trend charts and performance metrics"
+              referrerPolicy="no-referrer"
+              onError={() => setHeroImgError(true)}
+              className="h-full w-full object-cover object-center"
+            />
+          ) : (
+            <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 to-blue-50 p-6 text-center">
+              <BarChart3 className="h-9 w-9 text-[#2563EB]" />
+              <div className="mt-2 text-xs font-semibold text-[#0F172A]">
+                StudentIQ Mobile Telemetry
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* Row 2: Seven KPI Cards */}
       <section aria-label="Key academic performance indicators">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-12 gap-4">
           <div className="xl:col-span-3">
@@ -329,22 +383,22 @@ export function OverviewView({
         </div>
       </section>
 
-      {/* Row 3: Middle section — Subject-wise performance & Department-wise pass rate */}
+      {/* Row 3: Middle section */}
       <section className="grid grid-cols-1 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-7">
           <div className="flex items-start justify-between gap-4 mb-5">
             <div>
-              <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
                 Subject-wise Performance
               </h3>
-              <p className="mt-0.5 text-xs text-[#94A3B8]">
+              <p className="mt-0.5 text-xs text-[#475569]">
                 Mean assessment score vs. departmental benchmark across core courses
               </p>
             </div>
             <button
               type="button"
               onClick={() => onNavigateSection('academic-performance')}
-              className="inline-flex items-center gap-1 text-xs font-medium text-[#3B82F6] hover:text-[#60A5FA] whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1 text-xs font-medium text-[#2563EB] hover:text-[#1D4ED8] whitespace-nowrap shrink-0"
             >
               View Matrix
               <ChevronRight className="h-3.5 w-3.5" />
@@ -352,7 +406,7 @@ export function OverviewView({
           </div>
 
           {loading ? (
-            <div className="h-[240px] w-full rounded-xl bg-white/[0.03] animate-pulse" />
+            <div className="h-[240px] w-full rounded-xl bg-slate-100 animate-pulse" />
           ) : (
             <SubjectPerformanceChart
               subjects={filteredSubjects}
@@ -365,10 +419,10 @@ export function OverviewView({
         <div className="glass-card p-6 xl:col-span-5">
           <div className="flex items-start justify-between gap-4 mb-4">
             <div>
-              <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
                 Department-wise Pass Rate
               </h3>
-              <p className="mt-0.5 text-xs text-[#94A3B8]">
+              <p className="mt-0.5 text-xs text-[#475569]">
                 Click a department to cross-filter dashboard metrics
               </p>
             </div>
@@ -380,7 +434,7 @@ export function OverviewView({
           {loading ? (
             <div className="space-y-3">
               {Array.from({ length: 6 }).map((_, i) => (
-                <div key={i} className="h-10 rounded-xl bg-white/[0.04] animate-pulse" />
+                <div key={i} className="h-10 rounded-xl bg-slate-100 animate-pulse" />
               ))}
             </div>
           ) : (
@@ -393,20 +447,20 @@ export function OverviewView({
         </div>
       </section>
 
-      {/* Row 4: Bottom section — Attendance Distribution, Pass/Fail Distribution, Top 10 Students */}
+      {/* Row 4: Bottom section */}
       <section className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-4">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Attendance Distribution
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Presence tiers and monthly attendance cadence
             </p>
           </div>
 
           {loading ? (
-            <div className="h-60 rounded-xl bg-white/[0.04] animate-pulse" />
+            <div className="h-60 rounded-xl bg-slate-100 animate-pulse" />
           ) : (
             <AttendanceDistributionChart
               bands={dataset.attendanceBands}
@@ -417,16 +471,16 @@ export function OverviewView({
 
         <div className="glass-card p-6 xl:col-span-3">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Pass / Fail Distribution
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Cohort standing at current thresholds
             </p>
           </div>
 
           {loading ? (
-            <div className="h-60 rounded-xl bg-white/[0.04] animate-pulse" />
+            <div className="h-60 rounded-xl bg-slate-100 animate-pulse" />
           ) : (
             <PassFailDistributionChart
               passingCount={metrics.passingCount}
@@ -440,17 +494,17 @@ export function OverviewView({
         <div className="glass-card p-6 lg:col-span-2 xl:col-span-5 flex flex-col">
           <div className="flex items-start justify-between gap-4 mb-4">
             <div>
-              <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+              <h3 className="font-heading text-base font-bold text-[#0F172A]">
                 Top 10 Students
               </h3>
-              <p className="mt-0.5 text-xs text-[#94A3B8]">
+              <p className="mt-0.5 text-xs text-[#475569]">
                 Highest composite performance &amp; attendance
               </p>
             </div>
             <button
               type="button"
               onClick={() => onNavigateSection('top-performers')}
-              className="inline-flex items-center gap-1 text-xs font-medium text-[#3B82F6] hover:text-[#60A5FA] whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1 text-xs font-medium text-[#2563EB] hover:text-[#1D4ED8] whitespace-nowrap shrink-0"
             >
               Leaderboard
               <ChevronRight className="h-3.5 w-3.5" />
@@ -460,7 +514,7 @@ export function OverviewView({
           {loading ? (
             <div className="space-y-2.5">
               {Array.from({ length: 6 }).map((_, i) => (
-                <div key={i} className="h-9 rounded-lg bg-white/[0.04] animate-pulse" />
+                <div key={i} className="h-9 rounded-lg bg-slate-100 animate-pulse" />
               ))}
             </div>
           ) : topTenStudents.length === 0 ? (
@@ -471,7 +525,7 @@ export function OverviewView({
             <div className="overflow-x-auto -mx-2 px-2">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-white/[0.07] text-[11px] font-medium text-[#64748B]">
+                  <tr className="border-b border-slate-200 text-[11px] font-medium text-[#64748B]">
                     <th className="py-2 pr-2">#</th>
                     <th className="py-2 px-2">Student</th>
                     <th className="py-2 px-2 text-right">Score</th>
@@ -479,7 +533,7 @@ export function OverviewView({
                     <th className="py-2 pl-2 text-right">Standing</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-white/[0.05] text-xs">
+                <tbody className="divide-y divide-slate-100 text-xs">
                   {topTenStudents.map((student, index) => {
                     const standing = computeStanding(
                       student,
@@ -489,12 +543,12 @@ export function OverviewView({
                     );
                     const standingClass =
                       standing === 'Honors'
-                        ? 'text-[#A78BFA]'
+                        ? 'text-[#7C3AED]'
                         : standing === 'Good Standing'
-                        ? 'text-[#34D399]'
+                        ? 'text-[#059669]'
                         : standing === 'At-Risk'
-                        ? 'text-[#F59E0B]'
-                        : 'text-[#F87171]';
+                        ? 'text-[#D97706]'
+                        : 'text-[#DC2626]';
                     const rowPad =
                       settings.tableDensity === 'compact' ? 'py-1.5' : 'py-2.5';
 
@@ -502,23 +556,23 @@ export function OverviewView({
                       <tr
                         key={student.id}
                         onClick={() => onSelectStudent(student)}
-                        className="group cursor-pointer hover:bg-white/[0.04] transition-colors"
+                        className="group cursor-pointer hover:bg-slate-50 transition-colors"
                       >
                         <td className={`${rowPad} pr-2 text-[#64748B] tabular-nums font-medium`}>
                           {String(index + 1).padStart(2, '0')}
                         </td>
                         <td className={`${rowPad} px-2`}>
-                          <div className="font-medium text-[#F8FAFC] group-hover:text-[#60A5FA] transition-colors truncate max-w-[140px]">
+                          <div className="font-medium text-[#0F172A] group-hover:text-[#2563EB] transition-colors truncate max-w-[140px]">
                             {student.name}
                           </div>
                           <div className="text-[11px] text-[#64748B] truncate max-w-[140px]">
                             {student.department}
                           </div>
                         </td>
-                        <td className={`${rowPad} px-2 text-right font-semibold text-[#3B82F6] tabular-nums`}>
+                        <td className={`${rowPad} px-2 text-right font-semibold text-[#2563EB] tabular-nums`}>
                           {student.averageScore.toFixed(1)}%
                         </td>
-                        <td className={`${rowPad} px-2 text-right text-[#22D3EE] tabular-nums`}>
+                        <td className={`${rowPad} px-2 text-right text-[#0891B2] tabular-nums`}>
                           {student.attendanceRate.toFixed(1)}%
                         </td>
                         <td className={`${rowPad} pl-2 text-right font-medium whitespace-nowrap ${standingClass}`}>

@@ -7,8 +7,6 @@ import {
   ChevronLeft,
   ChevronRight,
   FileSpreadsheet,
-  Film,
-  Globe,
   GraduationCap,
   LayoutDashboard,
   Settings,
@@ -38,8 +36,6 @@ const NAV_ITEMS: Array<{
   { id: 'top-performers', label: 'Top Performers', icon: Award },
   { id: '3d-observatory', label: '3D Observatory', icon: Box },
   { id: 'ai-advisor', label: 'AI Advisor Chat', icon: Bot },
-  { id: 'search-grounding', label: 'Search Grounding', icon: Globe },
-  { id: 'photo-to-video', label: 'Photo-to-Video Studio', icon: Film },
   { id: 'reports-export', label: 'Reports & Export', icon: FileSpreadsheet },
   { id: 'settings', label: 'Settings', icon: Settings },
 ];
@@ -59,30 +55,29 @@ export function Sidebar({
 
   return (
     <>
-      {/* Mobile backdrop */}
       {mobileOpen && (
         <div
-          className="fixed inset-0 z-40 bg-[#050507]/80 backdrop-blur-sm lg:hidden"
+          className="fixed inset-0 z-40 bg-slate-900/30 backdrop-blur-sm lg:hidden"
           onClick={onCloseMobile}
           aria-hidden="true"
         />
       )}
 
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex flex-col bg-[#0B0C0F]/95 backdrop-blur-xl border-r border-white/[0.07] transition-all duration-200 lg:static lg:translate-x-0 ${
+        className={`fixed inset-y-0 left-0 z-50 flex flex-col bg-white/95 backdrop-blur-xl border-r border-slate-200/80 transition-all duration-200 lg:static lg:translate-x-0 ${
           mobileOpen ? 'translate-x-0' : '-translate-x-full'
         } ${collapsed ? 'lg:w-[78px]' : 'lg:w-[264px]'} w-[264px] shrink-0`}
         aria-label="Primary navigation"
       >
         {/* Brand lockup */}
-        <div className="flex items-center justify-between gap-3 px-4 py-5 border-b border-white/[0.06]">
+        <div className="flex items-center justify-between gap-3 px-4 py-5 border-b border-slate-200/80">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#3B82F6] to-[#2563EB] text-white shadow-[0_8px_20px_-6px_rgba(59,130,246,0.65)]">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-[#2563EB] to-[#1D4ED8] text-white shadow-[0_8px_18px_-6px_rgba(37,99,235,0.45)]">
               <GraduationCap className="h-5 w-5" strokeWidth={2} />
             </div>
             {!collapsed && (
               <div className="min-w-0">
-                <div className="font-heading text-[13.5px] font-extrabold tracking-[0.06em] text-[#F8FAFC] truncate">
+                <div className="font-heading text-[13.5px] font-extrabold tracking-[0.06em] text-[#0F172A] truncate">
                   STUDENTIQ ANALYTICS
                 </div>
                 <div className="text-[11.5px] text-[#64748B] truncate mt-0.5">
@@ -95,7 +90,7 @@ export function Sidebar({
           <button
             type="button"
             onClick={onCloseMobile}
-            className="lg:hidden rounded-lg p-1.5 text-[#94A3B8] hover:bg-white/[0.06] hover:text-[#F8FAFC]"
+            className="lg:hidden rounded-lg p-1.5 text-[#64748B] hover:bg-slate-100 hover:text-[#0F172A]"
             aria-label="Close navigation menu"
           >
             <X className="h-4 w-4" />
@@ -120,26 +115,24 @@ export function Sidebar({
                 onClick={() => handleNavigate(item.id)}
                 title={collapsed ? item.label : undefined}
                 aria-current={isActive ? 'page' : undefined}
-                className={`group relative flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-all duration-150 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] ${
+                className={`group relative flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-all duration-150 whitespace-nowrap focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] ${
                   isActive
-                    ? 'bg-[#1C1E24] text-[#F8FAFC] shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]'
-                    : 'text-[#94A3B8] hover:bg-white/[0.04] hover:text-[#F8FAFC]'
+                    ? 'bg-slate-100 text-[#0F172A] shadow-[inset_0_1px_0_0_rgba(255,255,255,0.9)] font-semibold'
+                    : 'text-[#475569] hover:bg-slate-50 hover:text-[#0F172A]'
                 } ${collapsed ? 'justify-center px-2' : ''}`}
               >
                 <Icon
                   className={`h-[18px] w-[18px] shrink-0 transition-colors ${
                     isActive
-                      ? 'text-[#3B82F6]'
-                      : 'text-[#64748B] group-hover:text-[#94A3B8]'
+                      ? 'text-[#2563EB]'
+                      : 'text-[#64748B] group-hover:text-[#0F172A]'
                   }`}
                   strokeWidth={1.8}
                 />
-                {!collapsed && (
-                  <span className="truncate">{item.label}</span>
-                )}
+                {!collapsed && <span className="truncate">{item.label}</span>}
                 {isActive && !collapsed && (
                   <span
-                    className="ml-auto h-1.5 w-1.5 rounded-full bg-[#3B82F6] shrink-0"
+                    className="ml-auto h-1.5 w-1.5 rounded-full bg-[#2563EB] shrink-0"
                     aria-hidden="true"
                   />
                 )}
@@ -149,7 +142,7 @@ export function Sidebar({
         </nav>
 
         {/* Bottom collapse control */}
-        <div className="hidden lg:flex items-center justify-between border-t border-white/[0.06] px-3 py-3.5">
+        <div className="hidden lg:flex items-center justify-between border-t border-slate-200/80 px-3 py-3.5">
           {!collapsed && (
             <span className="px-2 text-xs text-[#64748B] truncate">
               Academic Year 2026–27
@@ -159,7 +152,7 @@ export function Sidebar({
             type="button"
             onClick={onToggleCollapse}
             aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-            className={`flex items-center justify-center rounded-lg border border-white/[0.07] bg-[#141519]/80 p-2 text-[#94A3B8] hover:border-white/[0.14] hover:text-[#F8FAFC] transition-colors ${
+            className={`flex items-center justify-center rounded-lg border border-slate-200 bg-slate-50 p-2 text-[#475569] hover:border-slate-300 hover:bg-slate-100 hover:text-[#0F172A] transition-colors ${
               collapsed ? 'mx-auto' : ''
             }`}
           >

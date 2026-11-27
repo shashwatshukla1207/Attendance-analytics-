@@ -28,17 +28,17 @@ export function SettingsView({
     <div className="space-y-6 max-w-4xl">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             Institutional Rules &amp; Display Preferences
           </div>
-          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#F8FAFC]">
+          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#0F172A]">
             Dashboard &amp; Threshold Settings
           </h2>
         </div>
 
         <div className="flex items-center gap-3">
           {savedBanner && (
-            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#34D399]">
+            <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#059669]">
               <Check className="h-3.5 w-3.5" />
               Changes applied live
             </span>
@@ -46,7 +46,7 @@ export function SettingsView({
           <button
             type="button"
             onClick={onResetSettings}
-            className="inline-flex items-center gap-2 rounded-xl border border-white/[0.1] bg-[#141519] px-3.5 py-2 text-xs font-medium text-[#94A3B8] hover:text-[#F8FAFC] transition-colors"
+            className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-[#475569] hover:text-[#0F172A] transition-colors"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             Restore Defaults
@@ -57,10 +57,10 @@ export function SettingsView({
       {/* Academic Thresholds */}
       <div className="glass-card p-6 space-y-6">
         <div>
-          <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+          <h3 className="font-heading text-base font-bold text-[#0F172A]">
             Academic &amp; Attendance Standing Thresholds
           </h3>
-          <p className="mt-0.5 text-xs text-[#94A3B8]">
+          <p className="mt-0.5 text-xs text-[#475569]">
             Adjusting these thresholds immediately recalculates At-Risk, Probation, and Honors classifications across the dashboard.
           </p>
         </div>
@@ -68,10 +68,10 @@ export function SettingsView({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div>
             <div className="flex items-center justify-between text-xs mb-2">
-              <label htmlFor="att-threshold" className="font-medium text-[#F8FAFC]">
+              <label htmlFor="att-threshold" className="font-medium text-[#0F172A]">
                 Attendance Warning
               </label>
-              <span className="font-semibold text-[#F59E0B] tabular-nums">
+              <span className="font-semibold text-[#D97706] tabular-nums">
                 &lt; {settings.attendanceWarningThreshold}%
               </span>
             </div>
@@ -84,7 +84,7 @@ export function SettingsView({
               onChange={(e) =>
                 patch('attendanceWarningThreshold', Number(e.target.value))
               }
-              className="w-full accent-[#22D3EE]"
+              className="w-full accent-[#0891B2]"
             />
             <div className="mt-1 flex justify-between text-[11px] text-[#64748B] tabular-nums">
               <span>65%</span>
@@ -94,10 +94,10 @@ export function SettingsView({
 
           <div>
             <div className="flex items-center justify-between text-xs mb-2">
-              <label htmlFor="pass-threshold" className="font-medium text-[#F8FAFC]">
+              <label htmlFor="pass-threshold" className="font-medium text-[#0F172A]">
                 Minimum Passing Score
               </label>
-              <span className="font-semibold text-[#34D399] tabular-nums">
+              <span className="font-semibold text-[#059669] tabular-nums">
                 ≥ {settings.passingScoreThreshold}%
               </span>
             </div>
@@ -110,7 +110,7 @@ export function SettingsView({
               onChange={(e) =>
                 patch('passingScoreThreshold', Number(e.target.value))
               }
-              className="w-full accent-[#3B82F6]"
+              className="w-full accent-[#2563EB]"
             />
             <div className="mt-1 flex justify-between text-[11px] text-[#64748B] tabular-nums">
               <span>50%</span>
@@ -120,10 +120,10 @@ export function SettingsView({
 
           <div>
             <div className="flex items-center justify-between text-xs mb-2">
-              <label htmlFor="honors-threshold" className="font-medium text-[#F8FAFC]">
+              <label htmlFor="honors-threshold" className="font-medium text-[#0F172A]">
                 Honors Qualification
               </label>
-              <span className="font-semibold text-[#A78BFA] tabular-nums">
+              <span className="font-semibold text-[#7C3AED] tabular-nums">
                 ≥ {settings.honorsScoreThreshold}%
               </span>
             </div>
@@ -136,7 +136,7 @@ export function SettingsView({
               onChange={(e) =>
                 patch('honorsScoreThreshold', Number(e.target.value))
               }
-              className="w-full accent-[#A78BFA]"
+              className="w-full accent-[#7C3AED]"
             />
             <div className="mt-1 flex justify-between text-[11px] text-[#64748B] tabular-nums">
               <span>85%</span>
@@ -149,18 +149,18 @@ export function SettingsView({
       {/* Interface Preferences */}
       <div className="glass-card p-6 space-y-5">
         <div>
-          <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+          <h3 className="font-heading text-base font-bold text-[#0F172A]">
             Workspace Interface &amp; Alerts
           </h3>
-          <p className="mt-0.5 text-xs text-[#94A3B8]">
+          <p className="mt-0.5 text-xs text-[#475569]">
             Configure default academic period, table row density, and motion preferences.
           </p>
         </div>
 
-        <div className="divide-y divide-white/[0.06]">
+        <div className="divide-y divide-slate-200/75">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3.5">
             <div>
-              <div className="text-sm font-medium text-[#F8FAFC]">Default Academic Term</div>
+              <div className="text-sm font-medium text-[#0F172A]">Default Academic Term</div>
               <div className="text-xs text-[#64748B]">
                 Initial term loaded when opening StudentIQ Analytics
               </div>
@@ -168,7 +168,7 @@ export function SettingsView({
             <select
               value={settings.defaultTerm}
               onChange={(e) => patch('defaultTerm', e.target.value as TermId)}
-              className="h-9 rounded-xl border border-white/[0.08] bg-[#101114] px-3 text-xs font-medium text-[#F8FAFC]"
+              className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#0F172A]"
             >
               <option value="fall-2026">Fall 2026</option>
               <option value="spring-2026">Spring 2026</option>
@@ -178,12 +178,12 @@ export function SettingsView({
 
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-3.5">
             <div>
-              <div className="text-sm font-medium text-[#F8FAFC]">Data Table Density</div>
+              <div className="text-sm font-medium text-[#0F172A]">Data Table Density</div>
               <div className="text-xs text-[#64748B]">
                 Controls vertical spacing in Student Insights and Top 10 tables
               </div>
             </div>
-            <div className="inline-flex rounded-xl border border-white/[0.08] bg-[#101114] p-1">
+            <div className="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1">
               {(['comfortable', 'compact'] as const).map((density) => (
                 <button
                   key={density}
@@ -191,8 +191,8 @@ export function SettingsView({
                   onClick={() => patch('tableDensity', density)}
                   className={`px-3 py-1 text-xs font-medium rounded-lg capitalize transition-colors ${
                     settings.tableDensity === density
-                      ? 'bg-[#3B82F6] text-white'
-                      : 'text-[#94A3B8] hover:text-[#F8FAFC]'
+                      ? 'bg-[#2563EB] text-white'
+                      : 'text-[#475569] hover:text-[#0F172A]'
                   }`}
                 >
                   {density}
@@ -203,7 +203,7 @@ export function SettingsView({
 
           <div className="flex items-center justify-between gap-4 py-3.5">
             <div>
-              <div className="text-sm font-medium text-[#F8FAFC]">Reduced Motion Counters</div>
+              <div className="text-sm font-medium text-[#0F172A]">Reduced Motion Counters</div>
               <div className="text-xs text-[#64748B]">
                 Disable animated KPI number transitions for instant numeric updates
               </div>
@@ -213,8 +213,8 @@ export function SettingsView({
               role="switch"
               aria-checked={settings.reducedMotion}
               onClick={() => patch('reducedMotion', !settings.reducedMotion)}
-              className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-white/[0.1] transition-colors ${
-                settings.reducedMotion ? 'bg-[#3B82F6]' : 'bg-[#101114]'
+              className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-slate-200 transition-colors ${
+                settings.reducedMotion ? 'bg-[#2563EB]' : 'bg-slate-200'
               }`}
             >
               <span
@@ -227,7 +227,7 @@ export function SettingsView({
 
           <div className="flex items-center justify-between gap-4 py-3.5">
             <div>
-              <div className="text-sm font-medium text-[#F8FAFC]">Attendance Drop Alerts</div>
+              <div className="text-sm font-medium text-[#0F172A]">Attendance Drop Alerts</div>
               <div className="text-xs text-[#64748B]">
                 Highlight weekly attendance dips in the top notification tray
               </div>
@@ -239,8 +239,8 @@ export function SettingsView({
               onClick={() =>
                 patch('attendanceAlertsEnabled', !settings.attendanceAlertsEnabled)
               }
-              className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-white/[0.1] transition-colors ${
-                settings.attendanceAlertsEnabled ? 'bg-[#3B82F6]' : 'bg-[#101114]'
+              className={`relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border border-slate-200 transition-colors ${
+                settings.attendanceAlertsEnabled ? 'bg-[#2563EB]' : 'bg-slate-200'
               }`}
             >
               <span

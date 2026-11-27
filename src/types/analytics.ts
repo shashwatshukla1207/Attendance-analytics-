@@ -6,8 +6,6 @@ export type NavSectionId =
   | 'top-performers'
   | '3d-observatory'
   | 'ai-advisor'
-  | 'search-grounding'
-  | 'photo-to-video'
   | 'reports-export'
   | 'settings';
 
@@ -29,19 +27,6 @@ export interface ChatMessageItem {
   model: ChatModelId | string;
   systemRole: AdvisorRoleId | string;
   content: string;
-  createdAt?: string;
-}
-
-export interface GroundedSource {
-  title: string;
-  uri: string;
-}
-
-export interface SearchReportItem {
-  id?: number;
-  query: string;
-  answer: string;
-  sources: GroundedSource[];
   createdAt?: string;
 }
 

@@ -6,9 +6,7 @@ import { AcademicPerformanceView } from './components/views/AcademicPerformanceV
 import { AiAdvisorChatView } from './components/views/AiAdvisorChatView';
 import { AttendanceAnalyticsView } from './components/views/AttendanceAnalyticsView';
 import { OverviewView } from './components/views/OverviewView';
-import { PhotoToVideoView } from './components/views/PhotoToVideoView';
 import { ReportsExportView } from './components/views/ReportsExportView';
-import { SearchGroundingView } from './components/views/SearchGroundingView';
 import { SettingsView } from './components/views/SettingsView';
 import { StudentInsightsView } from './components/views/StudentInsightsView';
 import { ThreeObservatoryView } from './components/views/ThreeObservatoryView';
@@ -229,7 +227,7 @@ export default function App() {
     : 'Welcome back, Dr. Vance';
 
   return (
-    <div className="studentiq-backdrop relative min-h-screen text-[#F8FAFC] flex">
+    <div className="studentiq-backdrop relative min-h-screen text-[#0F172A] flex">
       {/* Extremely subtle architectural grid lines */}
       <div
         className="studentiq-grid-overlay pointer-events-none fixed inset-0 z-0"
@@ -327,12 +325,6 @@ export default function App() {
             {activeSection === 'ai-advisor' && (
               <AiAdvisorChatView dataset={dataset} settings={settings} />
             )}
-
-            {activeSection === 'search-grounding' && (
-              <SearchGroundingView dataset={dataset} />
-            )}
-
-            {activeSection === 'photo-to-video' && <PhotoToVideoView />}
 
             {activeSection === 'reports-export' && (
               <ReportsExportView dataset={dataset} settings={settings} />

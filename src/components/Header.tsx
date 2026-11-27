@@ -85,26 +85,26 @@ export function Header({
       : [];
 
   return (
-    <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-[#09090B]/82 backdrop-blur-xl">
+    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl">
       <div className="flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 py-3.5">
-        {/* Left zone: Mobile menu + Dashboard title & welcome/date */}
+        {/* Left zone */}
         <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
             onClick={onOpenMobileMenu}
-            className="lg:hidden flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/[0.08] bg-[#141519]/80 text-[#94A3B8] hover:text-[#F8FAFC]"
+            className="lg:hidden flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#475569] hover:text-[#0F172A]"
             aria-label="Open navigation menu"
           >
             <Menu className="h-5 w-5" />
           </button>
 
           <div className="min-w-0">
-            <h1 className="font-heading text-lg sm:text-xl font-bold tracking-tight text-[#F8FAFC] truncate">
+            <h1 className="font-heading text-lg sm:text-xl font-bold tracking-tight text-[#0F172A] truncate">
               {sectionTitle}
             </h1>
-            <div className="flex items-center gap-2 text-xs text-[#94A3B8] truncate">
+            <div className="flex items-center gap-2 text-xs text-[#475569] truncate">
               <span className="truncate">{welcomeMessage}</span>
-              <span aria-hidden="true" className="text-[#64748B] hidden sm:inline">
+              <span aria-hidden="true" className="text-slate-300 hidden sm:inline">
                 ·
               </span>
               <span className="text-[#64748B] hidden sm:inline whitespace-nowrap">
@@ -114,7 +114,7 @@ export function Header({
           </div>
         </div>
 
-        {/* Right zone: Search + Notifications + User profile */}
+        {/* Right zone */}
         <div className="flex items-center gap-3 shrink-0">
           {/* Live Search Input */}
           <div ref={searchRef} className="relative hidden md:block w-64 lg:w-80">
@@ -129,13 +129,13 @@ export function Header({
               onChange={(e) => onSearchChange(e.target.value)}
               placeholder="Search student, ID, or department..."
               aria-label="Search students, IDs, or departments"
-              className="h-10 w-full rounded-xl border border-white/[0.08] bg-[#141519]/80 pl-10 pr-9 text-sm text-[#F8FAFC] placeholder:text-[#64748B] focus:border-[#3B82F6]/60 focus:bg-[#1C1E24]/90 focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/20 transition-colors"
+              className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50/80 pl-10 pr-9 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#2563EB] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#2563EB]/15 transition-colors"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => onSearchChange('')}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-[#64748B] hover:text-[#F8FAFC]"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded-md p-1 text-[#64748B] hover:text-[#0F172A]"
                 aria-label="Clear search"
               >
                 <X className="h-3.5 w-3.5" />
@@ -157,17 +157,17 @@ export function Header({
                           onSelectStudent(student);
                           setSearchFocused(false);
                         }}
-                        className="flex w-full items-center justify-between gap-3 rounded-xl px-2.5 py-2 text-left hover:bg-white/[0.06] transition-colors"
+                        className="flex w-full items-center justify-between gap-3 rounded-xl px-2.5 py-2 text-left hover:bg-slate-100 transition-colors"
                       >
                         <div className="min-w-0">
-                          <div className="text-xs font-medium text-[#F8FAFC] truncate">
+                          <div className="text-xs font-medium text-[#0F172A] truncate">
                             {student.name}
                           </div>
                           <div className="text-[11px] text-[#64748B] truncate">
                             {student.id} · {student.department}
                           </div>
                         </div>
-                        <span className="text-xs font-semibold text-[#3B82F6] tabular-nums shrink-0">
+                        <span className="text-xs font-semibold text-[#2563EB] tabular-nums shrink-0">
                           {student.averageScore.toFixed(1)}%
                         </span>
                       </button>
@@ -189,11 +189,11 @@ export function Header({
               onClick={() => setNotifOpen((prev) => !prev)}
               aria-label={`Academic notifications (${unreadCount} unread)`}
               aria-expanded={notifOpen}
-              className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-white/[0.08] bg-[#141519]/80 text-[#94A3B8] hover:border-white/[0.15] hover:text-[#F8FAFC] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
+              className="relative flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#475569] hover:border-slate-300 hover:text-[#0F172A] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
             >
               <Bell className="h-[18px] w-[18px]" strokeWidth={1.8} />
               {unreadCount > 0 && (
-                <span className="absolute -top-1 -right-1 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-[#3B82F6] px-1 text-[10px] font-semibold text-white tabular-nums">
+                <span className="absolute -top-1 -right-1 flex h-4 min-w-[16px] items-center justify-center rounded-full bg-[#2563EB] px-1 text-[10px] font-semibold text-white tabular-nums">
                   {unreadCount}
                 </span>
               )}
@@ -201,15 +201,15 @@ export function Header({
 
             {notifOpen && (
               <div className="glass-elevated absolute right-0 mt-2.5 w-80 sm:w-96 rounded-2xl p-3 z-50">
-                <div className="flex items-center justify-between gap-2 px-2 pb-2.5 border-b border-white/[0.07]">
-                  <span className="font-heading text-sm font-semibold text-[#F8FAFC]">
+                <div className="flex items-center justify-between gap-2 px-2 pb-2.5 border-b border-slate-200">
+                  <span className="font-heading text-sm font-semibold text-[#0F172A]">
                     Academic Alerts
                   </span>
                   {unreadCount > 0 && (
                     <button
                       type="button"
                       onClick={onMarkAllRead}
-                      className="inline-flex items-center gap-1 text-xs font-medium text-[#3B82F6] hover:text-[#60A5FA] whitespace-nowrap"
+                      className="inline-flex items-center gap-1 text-xs font-medium text-[#2563EB] hover:text-[#1D4ED8] whitespace-nowrap"
                     >
                       <CheckCheck className="h-3.5 w-3.5" />
                       Mark all read
@@ -221,12 +221,12 @@ export function Header({
                   {notifications.map((notif) => {
                     const accentColor =
                       notif.severity === 'critical'
-                        ? 'text-[#F87171]'
+                        ? 'text-[#DC2626]'
                         : notif.severity === 'warning'
-                        ? 'text-[#F59E0B]'
+                        ? 'text-[#D97706]'
                         : notif.severity === 'positive'
-                        ? 'text-[#34D399]'
-                        : 'text-[#3B82F6]';
+                        ? 'text-[#059669]'
+                        : 'text-[#2563EB]';
                     return (
                       <button
                         key={notif.id}
@@ -235,8 +235,8 @@ export function Header({
                           onNavigateFromNotification(notif);
                           setNotifOpen(false);
                         }}
-                        className={`w-full rounded-xl p-2.5 text-left transition-colors hover:bg-white/[0.05] ${
-                          notif.read ? 'opacity-70' : 'bg-white/[0.025]'
+                        className={`w-full rounded-xl p-2.5 text-left transition-colors hover:bg-slate-100 ${
+                          notif.read ? 'opacity-70' : 'bg-slate-50'
                         }`}
                       >
                         <div className="flex items-center justify-between gap-2">
@@ -247,7 +247,7 @@ export function Header({
                             {notif.timestamp}
                           </span>
                         </div>
-                        <p className="mt-1 text-xs text-[#94A3B8] leading-relaxed">
+                        <p className="mt-1 text-xs text-[#475569] leading-relaxed">
                           {notif.detail}
                         </p>
                       </button>
@@ -264,7 +264,7 @@ export function Header({
               <button
                 type="button"
                 onClick={() => void signInWithGoogle()}
-                className="hidden sm:inline-flex h-10 items-center gap-1.5 rounded-xl border border-[#3B82F6]/35 bg-[#3B82F6]/15 px-3 text-xs font-semibold text-[#93C5FD] hover:bg-[#3B82F6]/25 hover:text-white transition-colors whitespace-nowrap"
+                className="hidden sm:inline-flex h-10 items-center gap-1.5 rounded-xl border border-[#2563EB]/25 bg-[#2563EB]/8 px-3 text-xs font-semibold text-[#2563EB] hover:bg-[#2563EB]/15 transition-colors whitespace-nowrap"
               >
                 <LogIn className="h-3.5 w-3.5" />
                 <span>Sign In</span>
@@ -275,7 +275,7 @@ export function Header({
               type="button"
               onClick={() => setProfileOpen((prev) => !prev)}
               aria-expanded={profileOpen}
-              className="flex items-center gap-2.5 rounded-xl border border-white/[0.08] bg-[#141519]/80 py-1.5 pl-1.5 pr-3 hover:border-white/[0.15] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
+              className="flex items-center gap-2.5 rounded-xl border border-slate-200 bg-white py-1.5 pl-1.5 pr-3 hover:border-slate-300 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
             >
               {!avatarError ? (
                 <img
@@ -286,12 +286,12 @@ export function Header({
                   className="h-7 w-7 rounded-lg object-cover shrink-0"
                 />
               ) : (
-                <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#3B82F6]/20 text-xs font-semibold text-[#3B82F6]">
+                <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#2563EB]/12 text-xs font-semibold text-[#2563EB]">
                   {displayName.slice(0, 2).toUpperCase()}
                 </div>
               )}
               <div className="hidden sm:block text-left min-w-0">
-                <div className="text-xs font-semibold text-[#F8FAFC] leading-tight whitespace-nowrap max-w-[140px] truncate">
+                <div className="text-xs font-semibold text-[#0F172A] leading-tight whitespace-nowrap max-w-[140px] truncate">
                   {displayName}
                 </div>
                 <div className="text-[11px] text-[#64748B] leading-tight whitespace-nowrap max-w-[140px] truncate">
@@ -302,8 +302,8 @@ export function Header({
 
             {profileOpen && (
               <div className="glass-elevated absolute right-0 top-full mt-2.5 w-64 rounded-2xl p-2 z-50">
-                <div className="px-3 py-2 border-b border-white/[0.07]">
-                  <div className="text-sm font-semibold text-[#F8FAFC] truncate">
+                <div className="px-3 py-2 border-b border-slate-200">
+                  <div className="text-sm font-semibold text-[#0F172A] truncate">
                     {displayName}
                   </div>
                   <div className="text-xs text-[#64748B] truncate">
@@ -311,7 +311,7 @@ export function Header({
                   </div>
                 </div>
                 {authError && (
-                  <div className="mx-2 mt-2 rounded-lg border border-[#F87171]/30 bg-[#F87171]/10 px-2.5 py-1.5 text-[11px] text-[#FCA5A5]">
+                  <div className="mx-2 mt-2 rounded-lg border border-red-200 bg-red-50 px-2.5 py-1.5 text-[11px] text-red-700">
                     {authError}
                   </div>
                 )}
@@ -322,7 +322,7 @@ export function Header({
                       onOpenSettings();
                       setProfileOpen(false);
                     }}
-                    className="w-full rounded-xl px-3 py-2 text-left text-xs font-medium text-[#94A3B8] hover:bg-white/[0.06] hover:text-[#F8FAFC] transition-colors"
+                    className="w-full rounded-xl px-3 py-2 text-left text-xs font-medium text-[#475569] hover:bg-slate-100 hover:text-[#0F172A] transition-colors"
                   >
                     Dashboard Thresholds &amp; Settings
                   </button>
@@ -333,7 +333,7 @@ export function Header({
                         void signOutUser();
                         setProfileOpen(false);
                       }}
-                      className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-xs font-medium text-[#F87171] hover:bg-white/[0.06] transition-colors"
+                      className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-xs font-medium text-[#DC2626] hover:bg-red-50 transition-colors"
                     >
                       <LogOut className="h-3.5 w-3.5" />
                       <span>Sign Out</span>
@@ -345,7 +345,7 @@ export function Header({
                         void signInWithGoogle();
                         setProfileOpen(false);
                       }}
-                      className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-xs font-semibold text-[#3B82F6] hover:bg-white/[0.06] transition-colors"
+                      className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-xs font-semibold text-[#2563EB] hover:bg-blue-50 transition-colors"
                     >
                       <LogIn className="h-3.5 w-3.5" />
                       <span>Sign In with Google</span>
@@ -369,8 +369,6 @@ export const SECTION_TITLES: Record<NavSectionId, string> = {
   'top-performers': 'Top Performers',
   '3d-observatory': '3D Department Observatory',
   'ai-advisor': 'AI Academic Advisor',
-  'search-grounding': 'Search-Grounded Benchmarks',
-  'photo-to-video': 'Photo-to-Video Studio',
   'reports-export': 'Reports & Export',
   settings: 'Platform Settings',
 };

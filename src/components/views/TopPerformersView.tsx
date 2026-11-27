@@ -44,10 +44,10 @@ export function TopPerformersView({
     <div className="space-y-6">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <div className="text-xs font-medium text-[#94A3B8]">
+          <div className="text-xs font-medium text-[#64748B]">
             {dataset.label} · Dean’s List &amp; Departmental Valedictorians
           </div>
-          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#F8FAFC]">
+          <h2 className="mt-1 font-heading text-2xl font-bold tracking-tight text-[#0F172A]">
             Top Performers &amp; Distinction Scholars
           </h2>
         </div>
@@ -56,7 +56,7 @@ export function TopPerformersView({
           value={selectedDepartment}
           onChange={(e) => onChangeDepartment(e.target.value)}
           aria-label="Filter top performers by department"
-          className="h-9 rounded-xl border border-white/[0.08] bg-[#141519]/90 px-3 text-xs font-medium text-[#F8FAFC] focus:border-[#3B82F6] focus:outline-none"
+          className="h-9 rounded-xl border border-slate-200 bg-white px-3 text-xs font-medium text-[#0F172A] focus:border-[#2563EB] focus:outline-none"
         >
           <option value="All">All Departments (6)</option>
           {DEPARTMENTS.map((dept) => (
@@ -112,44 +112,44 @@ export function TopPerformersView({
           const rankLabel = idx === 0 ? 'Rank 01 · Institutional Leader' : `Rank 0${idx + 1} · Dean’s Honors`;
           const accentText =
             idx === 0
-              ? 'text-[#3B82F6]'
+              ? 'text-[#2563EB]'
               : idx === 1
-              ? 'text-[#A78BFA]'
-              : 'text-[#22D3EE]';
+              ? 'text-[#7C3AED]'
+              : 'text-[#0891B2]';
 
           return (
             <button
               key={student.id}
               type="button"
               onClick={() => onSelectStudent(student)}
-              className="glass-card glass-card-interactive p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6]"
+              className="glass-card glass-card-interactive p-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]"
             >
               <div className={`text-xs font-semibold ${accentText}`}>
                 {rankLabel}
               </div>
-              <div className="mt-2 font-heading text-lg font-bold text-[#F8FAFC]">
+              <div className="mt-2 font-heading text-lg font-bold text-[#0F172A]">
                 {student.name}
               </div>
-              <div className="text-xs text-[#94A3B8]">
+              <div className="text-xs text-[#475569]">
                 {student.department} · {student.year}
               </div>
 
-              <div className="mt-4 pt-3.5 border-t border-white/[0.07] grid grid-cols-3 gap-2 tabular-nums">
+              <div className="mt-4 pt-3.5 border-t border-slate-200 grid grid-cols-3 gap-2 tabular-nums">
                 <div>
                   <div className="text-[11px] text-[#64748B]">Score</div>
-                  <div className="text-sm font-bold text-[#3B82F6]">
+                  <div className="text-sm font-bold text-[#2563EB]">
                     {student.averageScore.toFixed(1)}%
                   </div>
                 </div>
                 <div>
                   <div className="text-[11px] text-[#64748B]">GPA</div>
-                  <div className="text-sm font-bold text-[#F8FAFC]">
+                  <div className="text-sm font-bold text-[#0F172A]">
                     {student.gpa.toFixed(2)}
                   </div>
                 </div>
                 <div>
                   <div className="text-[11px] text-[#64748B]">Attend.</div>
-                  <div className="text-sm font-bold text-[#22D3EE]">
+                  <div className="text-sm font-bold text-[#0891B2]">
                     {student.attendanceRate.toFixed(1)}%
                   </div>
                 </div>
@@ -163,17 +163,17 @@ export function TopPerformersView({
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-5">
         <div className="glass-card p-6 xl:col-span-8">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Top Scholars Leaderboard
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Click any student to open their subject-by-subject profile
             </p>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
-                <tr className="border-b border-white/[0.08] text-xs font-medium text-[#64748B]">
+                <tr className="border-b border-slate-200 text-xs font-medium text-[#64748B]">
                   <th className="py-2 pr-3">Rank</th>
                   <th className="py-2 px-3">Student</th>
                   <th className="py-2 px-3">Department</th>
@@ -183,31 +183,31 @@ export function TopPerformersView({
                   <th className="py-2 pl-3 text-right">Term Trend</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-white/[0.05] text-[13px]">
+              <tbody className="divide-y divide-slate-100 text-[13px]">
                 {rankedStudents.map((student, idx) => (
                   <tr
                     key={student.id}
                     onClick={() => onSelectStudent(student)}
-                    className="cursor-pointer hover:bg-white/[0.04] transition-colors"
+                    className="cursor-pointer hover:bg-slate-50 transition-colors"
                   >
-                    <td className="py-2.5 pr-3 text-xs font-semibold text-[#94A3B8] tabular-nums">
+                    <td className="py-2.5 pr-3 text-xs font-semibold text-[#475569] tabular-nums">
                       #{String(idx + 1).padStart(2, '0')}
                     </td>
                     <td className="py-2.5 px-3">
-                      <div className="font-medium text-[#F8FAFC]">{student.name}</div>
+                      <div className="font-medium text-[#0F172A]">{student.name}</div>
                       <div className="text-xs text-[#64748B] tabular-nums">{student.id}</div>
                     </td>
-                    <td className="py-2.5 px-3 text-[#94A3B8]">{student.department}</td>
-                    <td className="py-2.5 px-3 text-right text-[#F8FAFC] tabular-nums">
+                    <td className="py-2.5 px-3 text-[#475569]">{student.department}</td>
+                    <td className="py-2.5 px-3 text-right text-[#0F172A] tabular-nums">
                       {student.gpa.toFixed(2)}
                     </td>
-                    <td className="py-2.5 px-3 text-right font-semibold text-[#3B82F6] tabular-nums">
+                    <td className="py-2.5 px-3 text-right font-semibold text-[#2563EB] tabular-nums">
                       {student.averageScore.toFixed(1)}%
                     </td>
-                    <td className="py-2.5 px-3 text-right text-[#22D3EE] tabular-nums">
+                    <td className="py-2.5 px-3 text-right text-[#0891B2] tabular-nums">
                       {student.attendanceRate.toFixed(1)}%
                     </td>
-                    <td className="py-2.5 pl-3 text-right font-medium text-[#34D399] tabular-nums">
+                    <td className="py-2.5 pl-3 text-right font-medium text-[#059669] tabular-nums">
                       +{student.trendDelta.toFixed(1)} pts
                     </td>
                   </tr>
@@ -219,10 +219,10 @@ export function TopPerformersView({
 
         <div className="glass-card p-6 xl:col-span-4">
           <div className="mb-4">
-            <h3 className="font-heading text-base font-bold text-[#F8FAFC]">
+            <h3 className="font-heading text-base font-bold text-[#0F172A]">
               Department Leaders
             </h3>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">
+            <p className="mt-0.5 text-xs text-[#475569]">
               Highest-ranked student in each academic school
             </p>
           </div>
@@ -232,16 +232,16 @@ export function TopPerformersView({
                 key={dept}
                 type="button"
                 onClick={() => onSelectStudent(student)}
-                className="w-full rounded-xl bg-white/[0.025] hover:bg-white/[0.05] px-3.5 py-3 text-left transition-colors"
+                className="w-full rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/70 px-3.5 py-3 text-left transition-colors"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs text-[#A78BFA] font-medium">{dept}</span>
-                  <span className="text-xs font-semibold text-[#3B82F6] tabular-nums">
+                  <span className="text-xs text-[#7C3AED] font-medium">{dept}</span>
+                  <span className="text-xs font-semibold text-[#2563EB] tabular-nums">
                     {student.averageScore.toFixed(1)}%
                   </span>
                 </div>
                 <div className="mt-1 flex items-center justify-between gap-2">
-                  <span className="text-sm font-semibold text-[#F8FAFC]">
+                  <span className="text-sm font-semibold text-[#0F172A]">
                     {student.name}
                   </span>
                   <span className="text-xs text-[#64748B] tabular-nums">

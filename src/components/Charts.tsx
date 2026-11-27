@@ -54,25 +54,25 @@ export function SubjectPerformanceChart({
 
   return (
     <div className="relative">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-xs text-[#94A3B8]">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-xs text-[#475569]">
         <div className="flex items-center gap-4">
           <span className="inline-flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-sm bg-[#3B82F6]" />
+            <span className="h-2.5 w-2.5 rounded-sm bg-[#2563EB]" />
             Mean Assessment Score
           </span>
           <span className="inline-flex items-center gap-2">
-            <span className="h-0.5 w-4 border-t border-dashed border-[#22D3EE]" />
+            <span className="h-0.5 w-4 border-t border-dashed border-[#0891B2]" />
             Target Benchmark
           </span>
         </div>
         {activeItem ? (
-          <div className="tabular-nums text-[#F8FAFC]">
-            <span className="text-[#94A3B8] mr-1.5">{activeItem.code}:</span>
-            <span className="font-semibold text-[#3B82F6]">{activeItem.averageScore.toFixed(1)}%</span>
-            <span className="text-[#64748B] mx-1.5">·</span>
-            <span className="text-[#94A3B8]">Target {activeItem.targetBenchmark}%</span>
-            <span className="text-[#64748B] mx-1.5">·</span>
-            <span className="text-[#34D399]">{activeItem.passRate.toFixed(1)}% Pass</span>
+          <div className="tabular-nums text-[#0F172A]">
+            <span className="text-[#475569] mr-1.5">{activeItem.code}:</span>
+            <span className="font-semibold text-[#2563EB]">{activeItem.averageScore.toFixed(1)}%</span>
+            <span className="text-slate-300 mx-1.5">·</span>
+            <span className="text-[#475569]">Target {activeItem.targetBenchmark}%</span>
+            <span className="text-slate-300 mx-1.5">·</span>
+            <span className="text-[#059669]">{activeItem.passRate.toFixed(1)}% Pass</span>
           </div>
         ) : (
           <span className="text-[#64748B]">Hover or click a bar to inspect</span>
@@ -88,12 +88,12 @@ export function SubjectPerformanceChart({
         >
           <defs>
             <linearGradient id="subjBarBlue" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#60A5FA" />
-              <stop offset="100%" stopColor="#2563EB" stopOpacity="0.82" />
+              <stop offset="0%" stopColor="#3B82F6" />
+              <stop offset="100%" stopColor="#1D4ED8" stopOpacity="0.88" />
             </linearGradient>
             <linearGradient id="subjBarActive" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#93C5FD" />
-              <stop offset="100%" stopColor="#3B82F6" />
+              <stop offset="0%" stopColor="#60A5FA" />
+              <stop offset="100%" stopColor="#2563EB" />
             </linearGradient>
           </defs>
 
@@ -106,7 +106,7 @@ export function SubjectPerformanceChart({
                   y1={y}
                   x2={chartWidth - padRight}
                   y2={y}
-                  stroke="rgba(255,255,255,0.06)"
+                  stroke="rgba(15,23,42,0.08)"
                   strokeDasharray={tick === 60 ? undefined : '3 4'}
                 />
                 <text
@@ -143,13 +143,12 @@ export function SubjectPerformanceChart({
                   onSelectSubject?.(isSelected ? null : subj.code)
                 }
               >
-                {/* Hover hit zone */}
                 <rect
                   x={padLeft + slotWidth * idx}
                   y={padTop}
                   width={slotWidth}
                   height={plotHeight}
-                  fill={isHovered || isSelected ? 'rgba(59,130,246,0.06)' : 'transparent'}
+                  fill={isHovered || isSelected ? 'rgba(37,99,235,0.06)' : 'transparent'}
                   rx="6"
                 />
                 <rect
@@ -163,23 +162,21 @@ export function SubjectPerformanceChart({
                     selectedSubjectCode && !isSelected && !isHovered ? 0.45 : 1
                   }
                 />
-                {/* Benchmark marker line per subject */}
                 <line
                   x1={barX - 4}
                   y1={targetY}
                   x2={barX + barWidth + 4}
                   y2={targetY}
-                  stroke="#22D3EE"
-                  strokeWidth="1.5"
+                  stroke="#0891B2"
+                  strokeWidth="1.75"
                   strokeDasharray="3 2"
                 />
-                {/* Value label above bar on hover or selection */}
                 {(isHovered || isSelected) && (
                   <text
                     x={centerX}
                     y={topY - 7}
                     textAnchor="middle"
-                    fill="#F8FAFC"
+                    fill="#0F172A"
                     fontSize="11"
                     fontWeight="600"
                     className="tabular-nums"
@@ -191,7 +188,7 @@ export function SubjectPerformanceChart({
                   x={centerX}
                   y={chartHeight - 16}
                   textAnchor="middle"
-                  fill={isHovered || isSelected ? '#F8FAFC' : '#94A3B8'}
+                  fill={isHovered || isSelected ? '#0F172A' : '#475569'}
                   fontSize="11"
                   fontWeight={isSelected ? '600' : '500'}
                 >
@@ -236,10 +233,10 @@ export function DepartmentPassRateChart({
         const isDimmed = selectedDepartment !== 'All' && !isSelected;
         const barColor =
           dept.passRate >= 93
-            ? '#34D399'
+            ? '#059669'
             : dept.passRate >= 90
-            ? '#3B82F6'
-            : '#F59E0B';
+            ? '#2563EB'
+            : '#D97706';
 
         return (
           <button
@@ -250,13 +247,13 @@ export function DepartmentPassRateChart({
             onClick={() =>
               onSelectDepartment?.(isSelected ? 'All' : dept.name)
             }
-            className={`w-full text-left rounded-xl px-3 py-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#3B82F6] ${
-              isSelected || isHovered ? 'bg-white/[0.04]' : 'hover:bg-white/[0.025]'
+            className={`w-full text-left rounded-xl px-3 py-2 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] ${
+              isSelected || isHovered ? 'bg-slate-100/90' : 'hover:bg-slate-50'
             } ${isDimmed ? 'opacity-50' : 'opacity-100'}`}
           >
             <div className="flex items-center justify-between gap-3 mb-1.5">
               <div className="flex items-center gap-2 min-w-0">
-                <span className="text-[13px] font-medium text-[#F8FAFC] truncate">
+                <span className="text-[13px] font-medium text-[#0F172A] truncate">
                   {dept.name}
                 </span>
                 <span className="text-xs text-[#64748B] tabular-nums shrink-0">
@@ -266,19 +263,19 @@ export function DepartmentPassRateChart({
               <div className="flex items-center gap-2.5 shrink-0 tabular-nums">
                 <span
                   className={`text-xs font-medium ${
-                    dept.deltaPassRate >= 0 ? 'text-[#34D399]' : 'text-[#F87171]'
+                    dept.deltaPassRate >= 0 ? 'text-[#059669]' : 'text-[#DC2626]'
                   }`}
                 >
                   {dept.deltaPassRate >= 0 ? '+' : ''}
                   {dept.deltaPassRate.toFixed(1)}%
                 </span>
-                <span className="text-sm font-semibold text-[#F8FAFC] w-12 text-right">
+                <span className="text-sm font-semibold text-[#0F172A] w-12 text-right">
                   {dept.passRate.toFixed(1)}%
                 </span>
               </div>
             </div>
 
-            <div className="h-2 w-full rounded-full bg-white/[0.06] overflow-hidden">
+            <div className="h-2 w-full rounded-full bg-slate-200/80 overflow-hidden">
               <div
                 className="h-full rounded-full transition-all duration-300"
                 style={{
@@ -309,13 +306,13 @@ export function AttendanceDistributionChart({
   const colorForCategory = (cat: AttendanceBand['category']) => {
     switch (cat) {
       case 'optimal':
-        return '#22D3EE';
+        return '#0891B2';
       case 'steady':
-        return '#3B82F6';
+        return '#2563EB';
       case 'watch':
-        return '#F59E0B';
+        return '#D97706';
       case 'critical':
-        return '#F87171';
+        return '#DC2626';
     }
   };
 
@@ -325,14 +322,14 @@ export function AttendanceDistributionChart({
         <span className="text-xs text-[#64748B]">
           {mode === 'bands' ? 'Cohort share by attendance tier' : '6-month institutional attendance'}
         </span>
-        <div className="inline-flex items-center rounded-lg bg-[#09090B]/85 p-0.5 border border-white/[0.07]">
+        <div className="inline-flex items-center rounded-lg bg-slate-100 p-0.5 border border-slate-200/80">
           <button
             type="button"
             onClick={() => setMode('bands')}
             className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
               mode === 'bands'
-                ? 'bg-[#1C1E24] text-[#F8FAFC]'
-                : 'text-[#94A3B8] hover:text-[#F8FAFC]'
+                ? 'bg-white text-[#0F172A] shadow-xs'
+                : 'text-[#475569] hover:text-[#0F172A]'
             }`}
           >
             Distribution
@@ -342,8 +339,8 @@ export function AttendanceDistributionChart({
             onClick={() => setMode('velocity')}
             className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
               mode === 'velocity'
-                ? 'bg-[#1C1E24] text-[#F8FAFC]'
-                : 'text-[#94A3B8] hover:text-[#F8FAFC]'
+                ? 'bg-white text-[#0F172A] shadow-xs'
+                : 'text-[#475569] hover:text-[#0F172A]'
             }`}
           >
             Monthly Trend
@@ -353,8 +350,7 @@ export function AttendanceDistributionChart({
 
       {mode === 'bands' ? (
         <div className="space-y-4">
-          {/* Segmented overview bar */}
-          <div className="flex h-3 w-full overflow-hidden rounded-full bg-white/[0.05]">
+          <div className="flex h-3 w-full overflow-hidden rounded-full bg-slate-200/75">
             {bands.map((band, idx) => (
               <div
                 key={band.label}
@@ -381,7 +377,7 @@ export function AttendanceDistributionChart({
                   onMouseEnter={() => setHoveredIdx(idx)}
                   onMouseLeave={() => setHoveredIdx(null)}
                   className={`flex items-center justify-between gap-3 rounded-xl px-3 py-2 transition-colors ${
-                    isHighlighted ? 'bg-white/[0.05]' : 'bg-white/[0.02]'
+                    isHighlighted ? 'bg-slate-100' : 'bg-slate-50/75'
                   }`}
                 >
                   <div className="flex items-center gap-2.5 min-w-0">
@@ -390,7 +386,7 @@ export function AttendanceDistributionChart({
                       style={{ backgroundColor: color }}
                     />
                     <div className="min-w-0">
-                      <div className="text-[13px] font-medium text-[#F8FAFC] truncate">
+                      <div className="text-[13px] font-medium text-[#0F172A] truncate">
                         {band.label}
                       </div>
                       <div className="text-[11px] text-[#64748B] tabular-nums">
@@ -399,10 +395,10 @@ export function AttendanceDistributionChart({
                     </div>
                   </div>
                   <div className="text-right tabular-nums shrink-0">
-                    <div className="text-[13px] font-semibold text-[#F8FAFC]">
+                    <div className="text-[13px] font-semibold text-[#0F172A]">
                       {band.percentage.toFixed(1)}%
                     </div>
-                    <div className="text-[11px] text-[#94A3B8]">
+                    <div className="text-[11px] text-[#475569]">
                       {band.count.toLocaleString()} students
                     </div>
                   </div>
@@ -421,8 +417,8 @@ export function AttendanceDistributionChart({
           >
             <defs>
               <linearGradient id="cyanAreaFill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#22D3EE" stopOpacity="0.28" />
-                <stop offset="100%" stopColor="#22D3EE" stopOpacity="0.0" />
+                <stop offset="0%" stopColor="#0891B2" stopOpacity="0.22" />
+                <stop offset="100%" stopColor="#0891B2" stopOpacity="0.0" />
               </linearGradient>
             </defs>
             {[85, 88, 91, 94].map((tick) => {
@@ -434,7 +430,7 @@ export function AttendanceDistributionChart({
                     y1={y}
                     x2="346"
                     y2={y}
-                    stroke="rgba(255,255,255,0.06)"
+                    stroke="rgba(15,23,42,0.08)"
                     strokeDasharray="3 4"
                   />
                   <text
@@ -467,7 +463,7 @@ export function AttendanceDistributionChart({
                   <path
                     d={linePath}
                     fill="none"
-                    stroke="#22D3EE"
+                    stroke="#0891B2"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -478,8 +474,8 @@ export function AttendanceDistributionChart({
                         cx={c.x}
                         cy={c.y}
                         r={hoveredIdx === idx ? 5 : 3.5}
-                        fill="#09090B"
-                        stroke="#22D3EE"
+                        fill="#FFFFFF"
+                        stroke="#0891B2"
                         strokeWidth="2"
                         className="cursor-pointer"
                         onMouseEnter={() => setHoveredIdx(idx)}
@@ -489,7 +485,7 @@ export function AttendanceDistributionChart({
                         x={c.x}
                         y={c.y - 10}
                         textAnchor="middle"
-                        fill={hoveredIdx === idx ? '#F8FAFC' : '#94A3B8'}
+                        fill={hoveredIdx === idx ? '#0F172A' : '#475569'}
                         fontSize="10"
                         className="tabular-nums"
                       >
@@ -538,21 +534,21 @@ export function PassFailDistributionChart({
       label: 'Passing Standing',
       count: passingCount,
       pct: (passingCount / safeTotal) * 100,
-      color: '#34D399',
+      color: '#059669',
     },
     {
       key: 'risk' as const,
       label: 'Attendance Watch',
       count: atRiskCount,
       pct: (atRiskCount / safeTotal) * 100,
-      color: '#F59E0B',
+      color: '#D97706',
     },
     {
       key: 'fail' as const,
       label: 'Academic Probation',
       count: failingCount,
       pct: (failingCount / safeTotal) * 100,
-      color: '#F87171',
+      color: '#DC2626',
     },
   ];
 
@@ -571,7 +567,7 @@ export function PassFailDistributionChart({
             cy="80"
             r={radius}
             fill="none"
-            stroke="rgba(255,255,255,0.06)"
+            stroke="rgba(15,23,42,0.08)"
             strokeWidth="16"
           />
           {segments.map((seg) => {
@@ -602,10 +598,10 @@ export function PassFailDistributionChart({
         </svg>
 
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none px-4">
-          <span className="font-heading text-2xl font-bold text-[#F8FAFC] tabular-nums">
+          <span className="font-heading text-2xl font-bold text-[#0F172A] tabular-nums">
             {activeSegment.pct.toFixed(1)}%
           </span>
-          <span className="text-[11px] font-medium text-[#94A3B8] leading-tight mt-0.5">
+          <span className="text-[11px] font-medium text-[#475569] leading-tight mt-0.5">
             {activeSegment.label}
           </span>
         </div>
@@ -618,7 +614,7 @@ export function PassFailDistributionChart({
             onMouseEnter={() => setHoveredKey(seg.key)}
             onMouseLeave={() => setHoveredKey(null)}
             className={`flex items-center justify-between rounded-xl px-3 py-2 text-xs transition-colors cursor-default ${
-              hoveredKey === seg.key ? 'bg-white/[0.05]' : 'bg-white/[0.02]'
+              hoveredKey === seg.key ? 'bg-slate-100' : 'bg-slate-50/75'
             }`}
           >
             <div className="flex items-center gap-2.5">
@@ -626,10 +622,10 @@ export function PassFailDistributionChart({
                 className="h-2.5 w-2.5 rounded-sm shrink-0"
                 style={{ backgroundColor: seg.color }}
               />
-              <span className="text-[#F8FAFC] font-medium">{seg.label}</span>
+              <span className="text-[#0F172A] font-medium">{seg.label}</span>
             </div>
-            <div className="tabular-nums text-[#94A3B8]">
-              <span className="font-semibold text-[#F8FAFC] mr-1.5">
+            <div className="tabular-nums text-[#475569]">
+              <span className="font-semibold text-[#0F172A] mr-1.5">
                 {seg.count.toLocaleString()}
               </span>
               ({seg.pct.toFixed(1)}%)
@@ -649,7 +645,7 @@ export function GradeDistributionChart({ grades }: { grades: GradeBucket[] }) {
     <div className="space-y-3">
       {grades.map((bucket, idx) => {
         const isFail = bucket.grade === 'F';
-        const barColor = isFail ? '#F87171' : '#A78BFA';
+        const barColor = isFail ? '#DC2626' : '#7C3AED';
         const isHovered = hoveredIdx === idx;
         return (
           <div
@@ -657,24 +653,24 @@ export function GradeDistributionChart({ grades }: { grades: GradeBucket[] }) {
             onMouseEnter={() => setHoveredIdx(idx)}
             onMouseLeave={() => setHoveredIdx(null)}
             className={`rounded-xl px-3 py-2 transition-colors ${
-              isHovered ? 'bg-white/[0.04]' : ''
+              isHovered ? 'bg-slate-100/80' : ''
             }`}
           >
             <div className="flex items-center justify-between text-xs mb-1.5">
               <div className="flex items-center gap-2.5">
-                <span className="font-heading font-bold text-sm text-[#F8FAFC] w-6">
+                <span className="font-heading font-bold text-sm text-[#0F172A] w-6">
                   {bucket.grade}
                 </span>
                 <span className="text-[#64748B] tabular-nums">{bucket.range}%</span>
               </div>
               <div className="tabular-nums">
-                <span className="font-semibold text-[#F8FAFC] mr-2">
+                <span className="font-semibold text-[#0F172A] mr-2">
                   {bucket.count.toLocaleString()}
                 </span>
-                <span className="text-[#94A3B8]">{bucket.percentage.toFixed(1)}%</span>
+                <span className="text-[#475569]">{bucket.percentage.toFixed(1)}%</span>
               </div>
             </div>
-            <div className="h-2 w-full rounded-full bg-white/[0.06] overflow-hidden">
+            <div className="h-2 w-full rounded-full bg-slate-200/80 overflow-hidden">
               <div
                 className="h-full rounded-full transition-all duration-300"
                 style={{
@@ -728,23 +724,23 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
   return (
     <div>
       <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-xs">
-        <div className="flex items-center gap-4 text-[#94A3B8]">
+        <div className="flex items-center gap-4 text-[#475569]">
           <span className="inline-flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#3B82F6]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#2563EB]" />
             Academic Score Avg
           </span>
           <span className="inline-flex items-center gap-2">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#22D3EE]" />
+            <span className="h-2.5 w-2.5 rounded-full bg-[#0891B2]" />
             Attendance Rate Avg
           </span>
         </div>
         {active && (
-          <div className="tabular-nums text-[#94A3B8]">
-            <span className="text-[#F8FAFC] font-medium mr-2">{active.pt.month}:</span>
-            <span className="text-[#3B82F6] font-semibold mr-2">
+          <div className="tabular-nums text-[#475569]">
+            <span className="text-[#0F172A] font-medium mr-2">{active.pt.month}:</span>
+            <span className="text-[#2563EB] font-semibold mr-2">
               {active.pt.performanceAvg.toFixed(1)}% Score
             </span>
-            <span className="text-[#22D3EE] font-semibold">
+            <span className="text-[#0891B2] font-semibold">
               {active.pt.attendanceAvg.toFixed(1)}% Attendance
             </span>
           </div>
@@ -766,7 +762,7 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
                 y1={y}
                 x2={width - padRight}
                 y2={y}
-                stroke="rgba(255,255,255,0.06)"
+                stroke="rgba(15,23,42,0.08)"
                 strokeDasharray="3 4"
               />
               <text
@@ -786,7 +782,7 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
         <path
           d={attPath}
           fill="none"
-          stroke="#22D3EE"
+          stroke="#0891B2"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -794,7 +790,7 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
         <path
           d={perfPath}
           fill="none"
-          stroke="#3B82F6"
+          stroke="#2563EB"
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -813,7 +809,7 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
                 y1={padTop}
                 x2={c.x}
                 y2={height - padBottom}
-                stroke="rgba(255,255,255,0.12)"
+                stroke="rgba(15,23,42,0.14)"
               />
             )}
             <rect
@@ -827,23 +823,23 @@ export function MonthlyVelocityChart({ trends }: { trends: MonthlyTrendPoint[] }
               cx={c.x}
               cy={c.attY}
               r={hoveredIdx === idx ? 5 : 3.5}
-              fill="#09090B"
-              stroke="#22D3EE"
+              fill="#FFFFFF"
+              stroke="#0891B2"
               strokeWidth="2"
             />
             <circle
               cx={c.x}
               cy={c.perfY}
               r={hoveredIdx === idx ? 5 : 3.5}
-              fill="#09090B"
-              stroke="#3B82F6"
+              fill="#FFFFFF"
+              stroke="#2563EB"
               strokeWidth="2"
             />
             <text
               x={c.x}
               y={height - 10}
               textAnchor="middle"
-              fill={hoveredIdx === idx ? '#F8FAFC' : '#64748B'}
+              fill={hoveredIdx === idx ? '#0F172A' : '#64748B'}
               fontSize="11"
             >
               {c.pt.month}
