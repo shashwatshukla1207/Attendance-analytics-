@@ -1,0 +1,359 @@
+Student_ID,Student_Name,Department,Semester,Subject_ID,Subject_Name,Internal_Marks,External_Marks,Total_Marks,Exam_Date,Exam_Status,Result,Grade,Total_Classes,Attended_Classes,Attendance_Percentage,Attendance_Status,Attendance_Category
+STU1001,Esha Joshi,Computer Science,3,CS201,Data Structures & Algorithms,38.0,56.0,94.0,2026-11-10,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1001,Esha Joshi,Computer Science,3,CS202,Database Management Systems,36.0,53.0,89.0,2026-11-12,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1001,Esha Joshi,Computer Science,3,MA201,Discrete Mathematics,38.0,58.0,96.0,2026-11-18,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1002,Kavya Bhat,Data Science & AI,4,CS201,Data Structures & Algorithms,38.0,56.0,94.0,2026-11-10,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1002,Kavya Bhat,Data Science & AI,4,DS204,Python & Statistical Analytics,36.0,55.0,91.0,2026-11-16,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1002,Kavya Bhat,Data Science & AI,4,MA201,Discrete Mathematics,36.0,53.0,89.0,2026-11-18,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1003,Rhea Mehta,Information Technology,3,CS202,Database Management Systems,36.0,54.0,90.0,2026-11-12,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1003,Rhea Mehta,Information Technology,3,CS203,Operating Systems,35.0,55.0,90.0,2026-11-14,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1003,Rhea Mehta,Information Technology,3,DS204,Python & Statistical Analytics,39.0,54.0,93.0,2026-11-16,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1004,Pranav Malhotra,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,36.0,54.0,90.0,2026-11-20,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1004,Pranav Malhotra,Electronics & Comm.,4,MA201,Discrete Mathematics,35.0,53.0,88.0,2026-11-18,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1004,Pranav Malhotra,Electronics & Comm.,4,CS201,Data Structures & Algorithms,32.0,52.0,84.0,2026-11-10,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1005,Omkar Bose,Mechanical Eng.,3,MA201,Discrete Mathematics,35.0,52.0,87.0,2026-11-18,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1005,Omkar Bose,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,33.0,46.0,79.0,2026-11-20,Graded,Pass,A,40,28,70.0,Valid,Below 75%
+STU1005,Omkar Bose,Mechanical Eng.,3,DS204,Python & Statistical Analytics,33.0,47.0,80.0,2026-11-16,Graded,Pass,A+,40,28,70.0,Valid,Below 75%
+STU1006,Yash Das,Computer Science,4,CS201,Data Structures & Algorithms,,,,2026-11-10,Absent,Absent,ABS,44,31,70.45,Valid,Below 75%
+STU1006,Yash Das,Computer Science,4,CS202,Database Management Systems,35.0,48.0,83.0,2026-11-12,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1006,Yash Das,Computer Science,4,MA201,Discrete Mathematics,31.0,49.0,80.0,2026-11-18,Graded,Pass,A+,44,31,70.45,Valid,Below 75%
+STU1007,Rhea Saxena,Data Science & AI,3,CS201,Data Structures & Algorithms,22.0,37.0,59.0,2026-11-10,Graded,Pass,C,40,25,62.5,Valid,Below 75%
+STU1007,Rhea Saxena,Data Science & AI,3,DS204,Python & Statistical Analytics,22.0,37.0,59.0,2026-11-16,Graded,Pass,C,40,26,65.0,Valid,Below 75%
+STU1007,Rhea Saxena,Data Science & AI,3,MA201,Discrete Mathematics,26.0,40.0,66.0,2026-11-18,Graded,Pass,B,40,24,60.0,Valid,Below 75%
+STU1008,Omkar Singh,Information Technology,4,CS202,Database Management Systems,23.0,31.0,54.0,2026-11-12,Graded,Pass,C,44,30,68.18,Valid,Below 75%
+STU1008,Omkar Singh,Information Technology,4,CS203,Operating Systems,25.0,34.0,59.0,2026-11-14,Graded,Pass,C,44,33,75.0,Valid,75% - 89.9%
+STU1008,Omkar Singh,Information Technology,4,DS204,Python & Statistical Analytics,24.0,39.0,63.0,2026-11-16,Graded,Pass,B,44,32,72.73,Valid,Below 75%
+STU1009,Jatin Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,23.0,33.0,56.0,2026-11-20,Graded,Pass,C,40,25,62.5,Valid,Below 75%
+STU1009,Jatin Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,26.0,37.0,63.0,2026-11-18,Graded,Pass,B,40,25,62.5,Valid,Below 75%
+STU1009,Jatin Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,20.0,33.0,53.0,2026-11-10,Graded,Pass,C,40,24,60.0,Valid,Below 75%
+STU1010,Esha Pillai,Mechanical Eng.,4,MA201,Discrete Mathematics,25.0,37.0,62.0,2026-11-18,Graded,Pass,B,44,25,56.82,Valid,Below 75%
+STU1010,Esha Pillai,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,20.0,33.0,53.0,2026-11-20,Graded,Pass,C,44,24,54.55,Valid,Below 75%
+STU1010,Esha Pillai,Mechanical Eng.,4,DS204,Python & Statistical Analytics,21.0,36.0,57.0,2026-11-16,Graded,Pass,C,44,25,56.82,Valid,Below 75%
+STU1011,Aarav Agarwal,Computer Science,3,CS201,Data Structures & Algorithms,20.0,35.0,55.0,2026-11-10,Graded,Pass,C,40,29,72.5,Valid,Below 75%
+STU1011,Aarav Agarwal,Computer Science,3,CS202,Database Management Systems,22.0,,,2026-11-12,Incomplete,Incomplete,INC,40,26,65.0,Valid,Below 75%
+STU1011,Aarav Agarwal,Computer Science,3,MA201,Discrete Mathematics,21.0,30.0,51.0,2026-11-18,Graded,Pass,C,40,28,70.0,Valid,Below 75%
+STU1012,Priya Singh,Data Science & AI,4,CS201,Data Structures & Algorithms,28.0,38.0,66.0,2026-11-10,Graded,Pass,B,44,29,65.91,Valid,Below 75%
+STU1012,Priya Singh,Data Science & AI,4,DS204,Python & Statistical Analytics,26.0,44.0,70.0,2026-11-16,Graded,Pass,A,44,28,63.64,Valid,Below 75%
+STU1012,Priya Singh,Data Science & AI,4,MA201,Discrete Mathematics,25.0,35.0,60.0,2026-11-18,Graded,Pass,B,44,0,,Missing,Invalid/Missing
+STU1013,Sneha Singh,Information Technology,3,CS202,Database Management Systems,25.0,38.0,63.0,2026-11-12,Graded,Pass,B,40,26,65.0,Valid,Below 75%
+STU1013,Sneha Singh,Information Technology,3,CS203,Operating Systems,25.0,36.0,61.0,2026-11-14,Graded,Pass,B,40,27,67.5,Valid,Below 75%
+STU1013,Sneha Singh,Information Technology,3,DS204,Python & Statistical Analytics,27.0,42.0,69.0,2026-11-16,Graded,Pass,B,40,27,67.5,Valid,Below 75%
+STU1014,Kabir Kapoor,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,17.0,26.0,43.0,2026-11-20,Graded,Pass,D,44,28,63.64,Valid,Below 75%
+STU1014,Kabir Kapoor,Electronics & Comm.,4,MA201,Discrete Mathematics,20.0,28.0,48.0,2026-11-18,Graded,Pass,D,44,30,68.18,Valid,Below 75%
+STU1014,Kabir Kapoor,Electronics & Comm.,4,CS201,Data Structures & Algorithms,18.0,23.0,41.0,2026-11-10,Graded,Pass,D,44,29,65.91,Valid,Below 75%
+STU1015,Diya Iyer,Mechanical Eng.,3,MA201,Discrete Mathematics,,,,2026-11-18,Absent,Absent,ABS,40,23,57.5,Valid,Below 75%
+STU1015,Diya Iyer,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,17.0,27.0,44.0,2026-11-20,Graded,Pass,D,40,25,62.5,Valid,Below 75%
+STU1015,Diya Iyer,Mechanical Eng.,3,DS204,Python & Statistical Analytics,18.0,28.0,46.0,2026-11-16,Graded,Pass,D,40,23,57.5,Valid,Below 75%
+STU1016,Deepika Sharma,Computer Science,4,CS201,Data Structures & Algorithms,22.0,33.0,55.0,2026-11-10,Graded,Pass,C,44,26,59.09,Valid,Below 75%
+STU1016,Deepika Sharma,Computer Science,4,CS202,Database Management Systems,23.0,35.0,58.0,2026-11-12,Graded,Pass,C,44,24,54.55,Valid,Below 75%
+STU1016,Deepika Sharma,Computer Science,4,MA201,Discrete Mathematics,21.0,37.0,58.0,2026-11-18,Graded,Pass,C,44,25,56.82,Valid,Below 75%
+STU1017,Varun Agarwal,Data Science & AI,3,CS201,Data Structures & Algorithms,21.0,26.0,47.0,2026-11-10,Graded,Pass,D,40,27,67.5,Valid,Below 75%
+STU1017,Varun Agarwal,Data Science & AI,3,DS204,Python & Statistical Analytics,17.0,27.0,44.0,2026-11-16,Graded,Pass,D,40,28,70.0,Valid,Below 75%
+STU1017,Varun Agarwal,Data Science & AI,3,MA201,Discrete Mathematics,17.0,30.0,47.0,2026-11-18,Graded,Pass,D,40,28,70.0,Valid,Below 75%
+STU1018,Sneha Joshi,Information Technology,4,CS202,Database Management Systems,14.0,18.0,32.0,2026-11-12,Graded,Fail,F,44,32,72.73,Valid,Below 75%
+STU1018,Sneha Joshi,Information Technology,4,CS203,Operating Systems,11.0,21.0,32.0,2026-11-14,Graded,Fail,F,44,31,70.45,Valid,Below 75%
+STU1018,Sneha Joshi,Information Technology,4,DS204,Python & Statistical Analytics,17.0,25.0,42.0,2026-11-16,Graded,Pass,D,44,31,70.45,Valid,Below 75%
+STU1019,Deepika Gupta,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,19.0,25.0,44.0,2026-11-20,Graded,Pass,D,40,26,65.0,Valid,Below 75%
+STU1019,Deepika Gupta,Electronics & Comm.,3,MA201,Discrete Mathematics,14.0,25.0,39.0,2026-11-18,Graded,Fail,F,40,25,62.5,Valid,Below 75%
+STU1019,Deepika Gupta,Electronics & Comm.,3,CS201,Data Structures & Algorithms,15.0,25.0,40.0,2026-11-10,Graded,Pass,D,40,26,65.0,Valid,Below 75%
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,MA201,Discrete Mathematics,20.0,33.0,53.0,2026-11-18,Graded,Pass,C,44,24,54.55,Valid,Below 75%
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,25.0,33.0,58.0,2026-11-20,Graded,Pass,C,44,23,52.27,Valid,Below 75%
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,DS204,Python & Statistical Analytics,18.0,30.0,48.0,2026-11-16,Graded,Pass,D,44,25,56.82,Valid,Below 75%
+STU1021,Utkarsh Saxena,Computer Science,3,CS201,Data Structures & Algorithms,23.0,38.0,61.0,2026-11-10,Graded,Pass,B,40,26,65.0,Valid,Below 75%
+STU1021,Utkarsh Saxena,Computer Science,3,CS202,Database Management Systems,26.0,42.0,68.0,2026-11-12,Graded,Pass,B,40,25,62.5,Valid,Below 75%
+STU1021,Utkarsh Saxena,Computer Science,3,MA201,Discrete Mathematics,22.0,38.0,60.0,2026-11-18,Graded,Pass,B,40,27,67.5,Valid,Below 75%
+STU1022,Diya Pillai,Data Science & AI,4,CS201,Data Structures & Algorithms,14.0,20.0,34.0,2026-11-10,Graded,Fail,F,44,28,63.64,Valid,Below 75%
+STU1022,Diya Pillai,Data Science & AI,4,DS204,Python & Statistical Analytics,18.0,25.0,43.0,2026-11-16,Graded,Pass,D,44,28,63.64,Valid,Below 75%
+STU1022,Diya Pillai,Data Science & AI,4,MA201,Discrete Mathematics,15.0,23.0,38.0,2026-11-18,Graded,Fail,F,44,29,65.91,Valid,Below 75%
+STU1023,Kavya Agarwal,Information Technology,3,CS202,Database Management Systems,13.0,24.0,37.0,2026-11-12,Graded,Fail,F,40,32,80.0,Valid,75% - 89.9%
+STU1023,Kavya Agarwal,Information Technology,3,CS203,Operating Systems,18.0,28.0,46.0,2026-11-14,Graded,Pass,D,40,33,82.5,Valid,75% - 89.9%
+STU1023,Kavya Agarwal,Information Technology,3,DS204,Python & Statistical Analytics,20.0,26.0,46.0,2026-11-16,Graded,Pass,D,40,32,80.0,Valid,75% - 89.9%
+STU1024,Diya Joshi,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,14.0,18.0,32.0,2026-11-20,Graded,Fail,F,44,35,79.55,Valid,75% - 89.9%
+STU1024,Diya Joshi,Electronics & Comm.,4,MA201,Discrete Mathematics,14.0,20.0,34.0,2026-11-18,Graded,Fail,F,44,36,81.82,Valid,75% - 89.9%
+STU1024,Diya Joshi,Electronics & Comm.,4,CS201,Data Structures & Algorithms,12.0,21.0,33.0,2026-11-10,Graded,Fail,F,44,37,84.09,Valid,75% - 89.9%
+STU1025,Mihir Reddy,Mechanical Eng.,3,MA201,Discrete Mathematics,15.0,25.0,40.0,2026-11-18,Graded,Pass,D,40,48,,Invalid Bounds,Invalid/Missing
+STU1025,Mihir Reddy,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,19.0,28.0,47.0,2026-11-20,Graded,Pass,D,40,29,72.5,Valid,Below 75%
+STU1025,Mihir Reddy,Mechanical Eng.,3,DS204,Python & Statistical Analytics,19.0,25.0,44.0,2026-11-16,Graded,Pass,D,40,28,70.0,Valid,Below 75%
+STU1026,Akash Kulkarni,Computer Science,4,CS201,Data Structures & Algorithms,14.0,25.0,39.0,2026-11-10,Graded,Fail,F,44,37,84.09,Valid,75% - 89.9%
+STU1026,Akash Kulkarni,Computer Science,4,CS202,Database Management Systems,20.0,26.0,46.0,2026-11-12,Graded,Pass,D,44,36,81.82,Valid,75% - 89.9%
+STU1026,Akash Kulkarni,Computer Science,4,MA201,Discrete Mathematics,17.0,23.0,40.0,2026-11-18,Graded,Pass,D,44,37,84.09,Valid,75% - 89.9%
+STU1027,Sanya Joshi,Data Science & AI,3,CS201,Data Structures & Algorithms,,,,2026-11-10,Absent,Absent,ABS,40,33,82.5,Valid,75% - 89.9%
+STU1027,Sanya Joshi,Data Science & AI,3,DS204,Python & Statistical Analytics,8.0,14.0,22.0,2026-11-16,Graded,Fail,F,40,33,82.5,Valid,75% - 89.9%
+STU1027,Sanya Joshi,Data Science & AI,3,MA201,Discrete Mathematics,12.0,19.0,31.0,2026-11-18,Graded,Fail,F,40,33,82.5,Valid,75% - 89.9%
+STU1028,Utkarsh Bhat,Information Technology,4,CS202,Database Management Systems,12.0,16.0,28.0,2026-11-12,Graded,Fail,F,44,31,70.45,Valid,Below 75%
+STU1028,Utkarsh Bhat,Information Technology,4,CS203,Operating Systems,7.0,13.0,20.0,2026-11-14,Graded,Fail,F,44,33,75.0,Valid,75% - 89.9%
+STU1028,Utkarsh Bhat,Information Technology,4,DS204,Python & Statistical Analytics,8.0,14.0,22.0,2026-11-16,Graded,Fail,F,44,32,72.73,Valid,Below 75%
+STU1029,Jatin Saxena,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,14.0,19.0,33.0,2026-11-20,Graded,Fail,F,40,32,80.0,Valid,75% - 89.9%
+STU1029,Jatin Saxena,Electronics & Comm.,3,MA201,Discrete Mathematics,15.0,22.0,37.0,2026-11-18,Graded,Fail,F,40,31,77.5,Valid,75% - 89.9%
+STU1029,Jatin Saxena,Electronics & Comm.,3,CS201,Data Structures & Algorithms,11.0,21.0,32.0,2026-11-10,Graded,Fail,F,40,31,77.5,Valid,75% - 89.9%
+STU1030,Chirag Reddy,Mechanical Eng.,4,MA201,Discrete Mathematics,12.0,13.0,25.0,2026-11-18,Graded,Fail,F,44,35,79.55,Valid,75% - 89.9%
+STU1030,Chirag Reddy,Mechanical Eng.,4,DS204,Python & Statistical Analytics,14.0,18.0,32.0,2026-11-16,Graded,Fail,F,44,35,79.55,Valid,75% - 89.9%
+STU1031,Nisha Nair,Computer Science,3,CS201,Data Structures & Algorithms,11.0,12.0,23.0,2026-11-10,Graded,Fail,F,40,29,72.5,Valid,Below 75%
+STU1031,Nisha Nair,Computer Science,3,CS202,Database Management Systems,12.0,16.0,28.0,2026-11-12,Graded,Fail,F,40,28,70.0,Valid,Below 75%
+STU1031,Nisha Nair,Computer Science,3,MA201,Discrete Mathematics,8.0,13.0,21.0,2026-11-18,Graded,Fail,F,40,29,72.5,Valid,Below 75%
+STU1032,Priya Mehta,Data Science & AI,4,CS201,Data Structures & Algorithms,16.0,29.0,45.0,2026-11-10,Graded,Pass,D,44,31,70.45,Valid,Below 75%
+STU1032,Priya Mehta,Data Science & AI,4,DS204,Python & Statistical Analytics,16.0,26.0,42.0,2026-11-16,Graded,Pass,D,44,32,72.73,Valid,Below 75%
+STU1032,Priya Mehta,Data Science & AI,4,MA201,Discrete Mathematics,19.0,27.0,46.0,2026-11-18,Graded,Pass,D,44,33,75.0,Valid,75% - 89.9%
+STU1033,Sanya Kapoor,Information Technology,3,CS202,Database Management Systems,13.0,19.0,32.0,2026-11-12,Graded,Fail,F,40,29,72.5,Valid,Below 75%
+STU1033,Sanya Kapoor,Information Technology,3,CS203,Operating Systems,,18.0,,2026-11-14,Incomplete,Incomplete,INC,40,29,72.5,Valid,Below 75%
+STU1033,Sanya Kapoor,Information Technology,3,DS204,Python & Statistical Analytics,11.0,20.0,31.0,2026-11-16,Graded,Fail,F,40,29,72.5,Valid,Below 75%
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,17.0,24.0,41.0,2026-11-20,Graded,Pass,D,44,38,86.36,Valid,75% - 89.9%
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,MA201,Discrete Mathematics,14.0,22.0,36.0,2026-11-18,Graded,Fail,F,44,38,86.36,Valid,75% - 89.9%
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,CS201,Data Structures & Algorithms,15.0,28.0,43.0,2026-11-10,Graded,Pass,D,44,36,81.82,Valid,75% - 89.9%
+STU1035,Kavya Singh,Mechanical Eng.,3,MA201,Discrete Mathematics,28.0,44.0,72.0,2026-11-18,Graded,Pass,A,40,36,90.0,Valid,Exemplary (90%+)
+STU1035,Kavya Singh,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,27.0,45.0,72.0,2026-11-20,Graded,Pass,A,40,37,92.5,Valid,Exemplary (90%+)
+STU1035,Kavya Singh,Mechanical Eng.,3,DS204,Python & Statistical Analytics,28.0,44.0,72.0,2026-11-16,Graded,Pass,A,40,35,87.5,Valid,75% - 89.9%
+STU1036,Chirag Nair,Computer Science,4,CS201,Data Structures & Algorithms,25.0,40.0,65.0,2026-11-10,Graded,Pass,B,44,35,79.55,Valid,75% - 89.9%
+STU1036,Chirag Nair,Computer Science,4,CS202,Database Management Systems,29.0,45.0,74.0,2026-11-12,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1036,Chirag Nair,Computer Science,4,MA201,Discrete Mathematics,28.0,42.0,70.0,2026-11-18,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1037,Ishita Iyer,Data Science & AI,3,CS201,Data Structures & Algorithms,24.0,41.0,65.0,2026-11-10,Graded,Pass,B,40,39,97.5,Valid,Exemplary (90%+)
+STU1037,Ishita Iyer,Data Science & AI,3,DS204,Python & Statistical Analytics,22.0,37.0,59.0,2026-11-16,Graded,Pass,C,40,39,97.5,Valid,Exemplary (90%+)
+STU1037,Ishita Iyer,Data Science & AI,3,MA201,Discrete Mathematics,22.0,37.0,59.0,2026-11-18,Graded,Pass,C,40,38,95.0,Valid,Exemplary (90%+)
+STU1038,Rohan Rao,Information Technology,4,CS202,Database Management Systems,21.0,35.0,56.0,2026-11-12,Graded,Pass,C,44,37,84.09,Valid,75% - 89.9%
+STU1038,Rohan Rao,Information Technology,4,CS203,Operating Systems,25.0,34.0,59.0,2026-11-14,Graded,Pass,C,44,37,84.09,Valid,75% - 89.9%
+STU1038,Rohan Rao,Information Technology,4,DS204,Python & Statistical Analytics,25.0,34.0,59.0,2026-11-16,Graded,Pass,C,44,38,86.36,Valid,75% - 89.9%
+STU1039,Karan Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,,,,2026-11-20,Absent,Absent,ABS,40,33,82.5,Valid,75% - 89.9%
+STU1039,Karan Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,32.0,43.0,75.0,2026-11-18,Graded,Pass,A,40,32,80.0,Valid,75% - 89.9%
+STU1039,Karan Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,29.0,44.0,73.0,2026-11-10,Graded,Pass,A,40,35,87.5,Valid,75% - 89.9%
+STU1040,Kavya Menon,Mechanical Eng.,4,MA201,Discrete Mathematics,24.0,39.0,63.0,2026-11-18,Graded,Pass,B,44,37,84.09,Valid,75% - 89.9%
+STU1040,Kavya Menon,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,31.0,44.0,75.0,2026-11-20,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1040,Kavya Menon,Mechanical Eng.,4,DS204,Python & Statistical Analytics,28.0,39.0,67.0,2026-11-16,Graded,Pass,B,44,38,86.36,Valid,75% - 89.9%
+STU1041,Utkarsh Rao,Computer Science,3,CS201,Data Structures & Algorithms,28.0,41.0,69.0,2026-11-10,Graded,Pass,B,40,40,100.0,Valid,Exemplary (90%+)
+STU1041,Utkarsh Rao,Computer Science,3,CS202,Database Management Systems,32.0,43.0,75.0,2026-11-12,Graded,Pass,A,0,0,,Invalid Bounds,Invalid/Missing
+STU1041,Utkarsh Rao,Computer Science,3,MA201,Discrete Mathematics,25.0,41.0,66.0,2026-11-18,Graded,Pass,B,40,40,100.0,Valid,Exemplary (90%+)
+STU1042,Mihir Kapoor,Data Science & AI,4,CS201,Data Structures & Algorithms,34.0,53.0,87.0,2026-11-10,Graded,Pass,A+,44,36,81.82,Valid,75% - 89.9%
+STU1042,Mihir Kapoor,Data Science & AI,4,DS204,Python & Statistical Analytics,37.0,54.0,91.0,2026-11-16,Graded,Pass,A+,44,34,77.27,Valid,75% - 89.9%
+STU1042,Mihir Kapoor,Data Science & AI,4,MA201,Discrete Mathematics,33.0,50.0,83.0,2026-11-18,Graded,Pass,A+,44,35,79.55,Valid,75% - 89.9%
+STU1043,Ananya Patel,Information Technology,3,CS202,Database Management Systems,19.0,30.0,49.0,2026-11-12,Graded,Pass,D,40,34,85.0,Valid,75% - 89.9%
+STU1043,Ananya Patel,Information Technology,3,CS203,Operating Systems,18.0,28.0,46.0,2026-11-14,Graded,Pass,D,40,35,87.5,Valid,75% - 89.9%
+STU1043,Ananya Patel,Information Technology,3,DS204,Python & Statistical Analytics,17.0,27.0,44.0,2026-11-16,Graded,Pass,D,40,37,92.5,Valid,Exemplary (90%+)
+STU1044,Aarav Bhat,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,27.0,41.0,68.0,2026-11-20,Graded,Pass,B,44,37,84.09,Valid,75% - 89.9%
+STU1044,Aarav Bhat,Electronics & Comm.,4,MA201,Discrete Mathematics,26.0,43.0,69.0,2026-11-18,Graded,Pass,B,44,38,86.36,Valid,75% - 89.9%
+STU1044,Aarav Bhat,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26.0,43.0,69.0,2026-11-10,Graded,Pass,B,44,35,79.55,Valid,75% - 89.9%
+STU1045,Pranav Singh,Mechanical Eng.,3,MA201,Discrete Mathematics,24.0,39.0,63.0,2026-11-18,Graded,Pass,B,40,35,87.5,Valid,75% - 89.9%
+STU1045,Pranav Singh,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,26.0,40.0,66.0,2026-11-20,Graded,Pass,B,40,35,87.5,Valid,75% - 89.9%
+STU1045,Pranav Singh,Mechanical Eng.,3,DS204,Python & Statistical Analytics,21.0,35.0,56.0,2026-11-16,Graded,Pass,C,40,34,85.0,Valid,75% - 89.9%
+STU1046,Priya Patel,Computer Science,4,CS201,Data Structures & Algorithms,33.0,48.0,81.0,2026-11-10,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1046,Priya Patel,Computer Science,4,CS202,Database Management Systems,31.0,48.0,79.0,2026-11-12,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1046,Priya Patel,Computer Science,4,MA201,Discrete Mathematics,33.0,46.0,79.0,2026-11-18,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1047,Ishita Tiwari,Data Science & AI,3,CS201,Data Structures & Algorithms,24.0,41.0,65.0,2026-11-10,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1047,Ishita Tiwari,Data Science & AI,3,DS204,Python & Statistical Analytics,30.0,42.0,72.0,2026-11-16,Graded,Pass,A,40,36,90.0,Valid,Exemplary (90%+)
+STU1048,Deepika Desai,Information Technology,4,CS202,Database Management Systems,27.0,42.0,69.0,2026-11-12,Graded,Pass,B,44,36,81.82,Valid,75% - 89.9%
+STU1048,Deepika Desai,Information Technology,4,CS203,Operating Systems,26.0,41.0,67.0,2026-11-14,Graded,Pass,B,44,38,86.36,Valid,75% - 89.9%
+STU1048,Deepika Desai,Information Technology,4,DS204,Python & Statistical Analytics,27.0,44.0,71.0,2026-11-16,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1049,Meera Malhotra,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,25.0,33.0,58.0,2026-11-20,Graded,Pass,C,40,32,80.0,Valid,75% - 89.9%
+STU1049,Meera Malhotra,Electronics & Comm.,3,MA201,Discrete Mathematics,26.0,37.0,63.0,2026-11-18,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1049,Meera Malhotra,Electronics & Comm.,3,CS201,Data Structures & Algorithms,23.0,36.0,59.0,2026-11-10,Graded,Pass,C,40,32,80.0,Valid,75% - 89.9%
+STU1050,Jatin Agarwal,Mechanical Eng.,4,MA201,Discrete Mathematics,34.0,55.0,89.0,2026-11-18,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1050,Jatin Agarwal,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,36.0,57.0,93.0,2026-11-20,Graded,Pass,A+,44,36,81.82,Valid,75% - 89.9%
+STU1050,Jatin Agarwal,Mechanical Eng.,4,DS204,Python & Statistical Analytics,36.0,56.0,92.0,2026-11-16,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1051,Mihir Singh,Computer Science,3,CS201,Data Structures & Algorithms,34.0,49.0,83.0,2026-11-10,Graded,Pass,A+,40,36,90.0,Valid,Exemplary (90%+)
+STU1051,Mihir Singh,Computer Science,3,CS202,Database Management Systems,34.0,55.0,89.0,2026-11-12,Graded,Pass,A+,40,38,95.0,Valid,Exemplary (90%+)
+STU1051,Mihir Singh,Computer Science,3,MA201,Discrete Mathematics,35.0,52.0,87.0,2026-11-18,Graded,Pass,A+,40,37,92.5,Valid,Exemplary (90%+)
+STU1052,Sneha Verma,Data Science & AI,4,CS201,Data Structures & Algorithms,29.0,39.0,68.0,2026-11-10,Graded,Pass,B,44,40,90.91,Valid,Exemplary (90%+)
+STU1052,Sneha Verma,Data Science & AI,4,DS204,Python & Statistical Analytics,28.0,46.0,74.0,2026-11-16,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1052,Sneha Verma,Data Science & AI,4,MA201,Discrete Mathematics,30.0,40.0,70.0,2026-11-18,Graded,Pass,A,44,41,93.18,Valid,Exemplary (90%+)
+STU1053,Priya Nair,Information Technology,3,CS202,Database Management Systems,,,,2026-11-12,Absent,Absent,ABS,40,34,85.0,Valid,75% - 89.9%
+STU1053,Priya Nair,Information Technology,3,CS203,Operating Systems,28.0,41.0,69.0,2026-11-14,Graded,Pass,B,40,37,92.5,Valid,Exemplary (90%+)
+STU1053,Priya Nair,Information Technology,3,DS204,Python & Statistical Analytics,26.0,39.0,65.0,2026-11-16,Graded,Pass,B,40,35,87.5,Valid,75% - 89.9%
+STU1054,Jatin Tiwari,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,25.0,39.0,64.0,2026-11-20,Graded,Pass,B,44,41,93.18,Valid,Exemplary (90%+)
+STU1054,Jatin Tiwari,Electronics & Comm.,4,MA201,Discrete Mathematics,29.0,41.0,70.0,2026-11-18,Graded,Pass,A,44,42,95.45,Valid,Exemplary (90%+)
+STU1054,Jatin Tiwari,Electronics & Comm.,4,CS201,Data Structures & Algorithms,28.0,38.0,66.0,2026-11-10,Graded,Pass,B,44,42,95.45,Valid,Exemplary (90%+)
+STU1055,Farhan Saxena,Mechanical Eng.,3,MA201,Discrete Mathematics,21.0,27.0,48.0,2026-11-18,Graded,Pass,D,40,37,92.5,Valid,Exemplary (90%+)
+STU1055,Farhan Saxena,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22.0,35.0,57.0,2026-11-20,Graded,Pass,C,40,35,87.5,Valid,75% - 89.9%
+STU1055,Farhan Saxena,Mechanical Eng.,3,DS204,Python & Statistical Analytics,19.0,32.0,51.0,2026-11-16,Graded,Pass,C,40,37,92.5,Valid,Exemplary (90%+)
+STU1056,Tanvi Mehta,Computer Science,4,CS201,Data Structures & Algorithms,31.0,51.0,82.0,2026-11-10,Graded,Pass,A+,44,42,95.45,Valid,Exemplary (90%+)
+STU1056,Tanvi Mehta,Computer Science,4,CS202,Database Management Systems,33.0,50.0,83.0,2026-11-12,Graded,Pass,A+,44,42,95.45,Valid,Exemplary (90%+)
+STU1056,Tanvi Mehta,Computer Science,4,MA201,Discrete Mathematics,34.0,53.0,87.0,2026-11-18,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1057,Sanya Menon,Data Science & AI,3,CS201,Data Structures & Algorithms,29.0,47.0,76.0,2026-11-10,Graded,Pass,A,40,34,85.0,Valid,75% - 89.9%
+STU1057,Sanya Menon,Data Science & AI,3,DS204,Python & Statistical Analytics,29.0,42.0,71.0,2026-11-16,Graded,Pass,A,40,33,82.5,Valid,75% - 89.9%
+STU1057,Sanya Menon,Data Science & AI,3,MA201,Discrete Mathematics,29.0,40.0,69.0,2026-11-18,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1058,Farhan Gupta,Information Technology,4,CS202,Database Management Systems,36.0,51.0,87.0,2026-11-12,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1058,Farhan Gupta,Information Technology,4,CS203,Operating Systems,33.0,53.0,86.0,2026-11-14,Graded,Pass,A+,44,39,88.64,Valid,75% - 89.9%
+STU1058,Farhan Gupta,Information Technology,4,DS204,Python & Statistical Analytics,30.0,48.0,78.0,2026-11-16,Graded,Pass,A,44,41,93.18,Valid,Exemplary (90%+)
+STU1059,Jatin Sharma,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33.0,48.0,81.0,2026-11-20,Graded,Pass,A+,40,32,80.0,Valid,75% - 89.9%
+STU1059,Jatin Sharma,Electronics & Comm.,3,MA201,Discrete Mathematics,34.0,46.0,80.0,2026-11-18,Graded,Pass,A+,40,31,77.5,Valid,75% - 89.9%
+STU1059,Jatin Sharma,Electronics & Comm.,3,CS201,Data Structures & Algorithms,34.0,51.0,85.0,2026-11-10,Graded,Pass,A+,40,31,77.5,Valid,75% - 89.9%
+STU1060,Ishita Patel,Mechanical Eng.,4,MA201,Discrete Mathematics,29.0,41.0,70.0,2026-11-18,Graded,Pass,A,44,40,90.91,Valid,Exemplary (90%+)
+STU1060,Ishita Patel,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,28.0,44.0,72.0,2026-11-20,Graded,Pass,A,44,42,95.45,Valid,Exemplary (90%+)
+STU1060,Ishita Patel,Mechanical Eng.,4,DS204,Python & Statistical Analytics,28.0,40.0,68.0,2026-11-16,Graded,Pass,B,44,40,90.91,Valid,Exemplary (90%+)
+STU1061,Mihir Pillai,Computer Science,3,CS201,Data Structures & Algorithms,33.0,52.0,85.0,2026-11-10,Graded,Pass,A+,40,32,80.0,Valid,75% - 89.9%
+STU1061,Mihir Pillai,Computer Science,3,CS202,Database Management Systems,32.0,50.0,82.0,2026-11-12,Graded,Pass,A+,40,33,82.5,Valid,75% - 89.9%
+STU1061,Mihir Pillai,Computer Science,3,MA201,Discrete Mathematics,31.0,50.0,81.0,2026-11-18,Graded,Pass,A+,40,32,80.0,Valid,75% - 89.9%
+STU1062,Rohan Iyer,Data Science & AI,4,CS201,Data Structures & Algorithms,33.0,45.0,78.0,2026-11-10,Graded,Pass,A,44,36,81.82,Valid,75% - 89.9%
+STU1062,Rohan Iyer,Data Science & AI,4,DS204,Python & Statistical Analytics,30.0,,,2026-11-16,Incomplete,Incomplete,INC,44,34,77.27,Valid,75% - 89.9%
+STU1062,Rohan Iyer,Data Science & AI,4,MA201,Discrete Mathematics,28.0,45.0,73.0,2026-11-18,Graded,Pass,A,44,35,79.55,Valid,75% - 89.9%
+STU1063,Kajal Joshi,Information Technology,3,CS202,Database Management Systems,29.0,46.0,75.0,2026-11-12,Graded,Pass,A,40,33,82.5,Valid,75% - 89.9%
+STU1063,Kajal Joshi,Information Technology,3,CS203,Operating Systems,32.0,51.0,83.0,2026-11-14,Graded,Pass,A+,40,33,82.5,Valid,75% - 89.9%
+STU1063,Kajal Joshi,Information Technology,3,DS204,Python & Statistical Analytics,31.0,42.0,73.0,2026-11-16,Graded,Pass,A,40,34,85.0,Valid,75% - 89.9%
+STU1064,Gaurav Rao,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,33.0,48.0,81.0,2026-11-20,Graded,Pass,A+,44,35,79.55,Valid,75% - 89.9%
+STU1064,Gaurav Rao,Electronics & Comm.,4,MA201,Discrete Mathematics,34.0,51.0,85.0,2026-11-18,Graded,Pass,A+,44,36,81.82,Valid,75% - 89.9%
+STU1064,Gaurav Rao,Electronics & Comm.,4,CS201,Data Structures & Algorithms,31.0,46.0,77.0,2026-11-10,Graded,Pass,A,44,36,81.82,Valid,75% - 89.9%
+STU1065,Nandini Choudhary,Mechanical Eng.,3,MA201,Discrete Mathematics,27.0,42.0,69.0,2026-11-18,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1065,Nandini Choudhary,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,26.0,35.0,61.0,2026-11-20,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1065,Nandini Choudhary,Mechanical Eng.,3,DS204,Python & Statistical Analytics,24.0,38.0,62.0,2026-11-16,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1066,Rhea Rao,Computer Science,4,CS201,Data Structures & Algorithms,24.0,35.0,59.0,2026-11-10,Graded,Pass,C,44,38,86.36,Valid,75% - 89.9%
+STU1066,Rhea Rao,Computer Science,4,CS202,Database Management Systems,25.0,33.0,58.0,2026-11-12,Graded,Pass,C,44,38,86.36,Valid,75% - 89.9%
+STU1066,Rhea Rao,Computer Science,4,MA201,Discrete Mathematics,25.0,40.0,65.0,2026-11-18,Graded,Pass,B,44,37,84.09,Valid,75% - 89.9%
+STU1067,Ishita Nair,Data Science & AI,3,CS201,Data Structures & Algorithms,29.0,39.0,68.0,2026-11-10,Graded,Pass,B,40,38,95.0,Valid,Exemplary (90%+)
+STU1067,Ishita Nair,Data Science & AI,3,DS204,Python & Statistical Analytics,26.0,35.0,61.0,2026-11-16,Graded,Pass,B,40,36,90.0,Valid,Exemplary (90%+)
+STU1067,Ishita Nair,Data Science & AI,3,MA201,Discrete Mathematics,26.0,37.0,63.0,2026-11-18,Graded,Pass,B,40,36,90.0,Valid,Exemplary (90%+)
+STU1068,Sanya Rao,Information Technology,4,CS202,Database Management Systems,,,,2026-11-12,Absent,Absent,ABS,44,39,88.64,Valid,75% - 89.9%
+STU1068,Sanya Rao,Information Technology,4,CS203,Operating Systems,37.0,50.0,87.0,2026-11-14,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1068,Sanya Rao,Information Technology,4,DS204,Python & Statistical Analytics,37.0,60.0,97.0,2026-11-16,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1069,Akash Reddy,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33.0,53.0,86.0,2026-11-20,Graded,Pass,A+,40,27,67.5,Valid,Below 75%
+STU1069,Akash Reddy,Electronics & Comm.,3,MA201,Discrete Mathematics,35.0,55.0,90.0,2026-11-18,Graded,Pass,A+,40,27,67.5,Valid,Below 75%
+STU1069,Akash Reddy,Electronics & Comm.,3,CS201,Data Structures & Algorithms,34.0,47.0,81.0,2026-11-10,Graded,Pass,A+,40,29,72.5,Valid,Below 75%
+STU1070,Jatin Malhotra,Mechanical Eng.,4,MA201,Discrete Mathematics,27.0,45.0,72.0,2026-11-18,Graded,Pass,A,44,44,100.0,Valid,Exemplary (90%+)
+STU1070,Jatin Malhotra,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,29.0,44.0,73.0,2026-11-20,Graded,Pass,A,44,43,97.73,Valid,Exemplary (90%+)
+STU1070,Jatin Malhotra,Mechanical Eng.,4,DS204,Python & Statistical Analytics,29.0,44.0,73.0,2026-11-16,Graded,Pass,A,44,43,97.73,Valid,Exemplary (90%+)
+STU1071,Arjun Kulkarni,Computer Science,3,CS201,Data Structures & Algorithms,32.0,48.0,80.0,2026-11-10,Graded,Pass,A+,40,34,85.0,Valid,75% - 89.9%
+STU1071,Arjun Kulkarni,Computer Science,3,CS202,Database Management Systems,33.0,47.0,80.0,2026-11-12,Graded,Pass,A+,40,34,85.0,Valid,75% - 89.9%
+STU1071,Arjun Kulkarni,Computer Science,3,MA201,Discrete Mathematics,33.0,50.0,83.0,2026-11-18,Graded,Pass,A+,40,33,82.5,Valid,75% - 89.9%
+STU1072,Utkarsh Das,Data Science & AI,4,CS201,Data Structures & Algorithms,26.0,44.0,70.0,2026-11-10,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1072,Utkarsh Das,Data Science & AI,4,DS204,Python & Statistical Analytics,30.0,42.0,72.0,2026-11-16,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1072,Utkarsh Das,Data Science & AI,4,MA201,Discrete Mathematics,30.0,44.0,74.0,2026-11-18,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1073,Esha Nair,Information Technology,3,CS202,Database Management Systems,18.0,33.0,51.0,2026-11-12,Graded,Pass,C,40,37,92.5,Valid,Exemplary (90%+)
+STU1073,Esha Nair,Information Technology,3,CS203,Operating Systems,21.0,32.0,53.0,2026-11-14,Graded,Pass,C,40,36,90.0,Valid,Exemplary (90%+)
+STU1073,Esha Nair,Information Technology,3,DS204,Python & Statistical Analytics,21.0,34.0,55.0,2026-11-16,Graded,Pass,C,40,36,90.0,Valid,Exemplary (90%+)
+STU1074,Mihir Joshi,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,29.0,41.0,70.0,2026-11-20,Graded,Pass,A,44,42,95.45,Valid,Exemplary (90%+)
+STU1074,Mihir Joshi,Electronics & Comm.,4,MA201,Discrete Mathematics,30.0,44.0,74.0,2026-11-18,Graded,Pass,A,44,40,90.91,Valid,Exemplary (90%+)
+STU1074,Mihir Joshi,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26.0,41.0,67.0,2026-11-10,Graded,Pass,B,44,42,95.45,Valid,Exemplary (90%+)
+STU1075,Sneha Pillai,Mechanical Eng.,3,MA201,Discrete Mathematics,35.0,54.0,89.0,2026-11-18,Graded,Pass,A+,40,34,85.0,Valid,75% - 89.9%
+STU1075,Sneha Pillai,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,36.0,57.0,93.0,2026-11-20,Graded,Pass,A+,40,34,85.0,Valid,75% - 89.9%
+STU1075,Sneha Pillai,Mechanical Eng.,3,DS204,Python & Statistical Analytics,35.0,55.0,90.0,2026-11-16,Graded,Pass,A+,40,33,82.5,Valid,75% - 89.9%
+STU1076,Diya Verma,Computer Science,4,CS201,Data Structures & Algorithms,24.0,36.0,60.0,2026-11-10,Graded,Pass,B,44,41,93.18,Valid,Exemplary (90%+)
+STU1076,Diya Verma,Computer Science,4,CS202,Database Management Systems,27.0,42.0,69.0,2026-11-12,Graded,Pass,B,44,39,88.64,Valid,75% - 89.9%
+STU1076,Diya Verma,Computer Science,4,MA201,Discrete Mathematics,26.0,38.0,64.0,2026-11-18,Graded,Pass,B,44,39,88.64,Valid,75% - 89.9%
+STU1077,Chirag Malhotra,Data Science & AI,3,CS201,Data Structures & Algorithms,24.0,33.0,57.0,2026-11-10,Graded,Pass,C,40,34,85.0,Valid,75% - 89.9%
+STU1077,Chirag Malhotra,Data Science & AI,3,DS204,Python & Statistical Analytics,21.0,31.0,52.0,2026-11-16,Graded,Pass,C,40,34,85.0,Valid,75% - 89.9%
+STU1077,Chirag Malhotra,Data Science & AI,3,MA201,Discrete Mathematics,22.0,29.0,51.0,2026-11-18,Graded,Pass,C,40,34,85.0,Valid,75% - 89.9%
+STU1078,Varun Gupta,Information Technology,4,CS202,Database Management Systems,32.0,47.0,79.0,2026-11-12,Graded,Pass,A,44,34,77.27,Valid,75% - 89.9%
+STU1078,Varun Gupta,Information Technology,4,CS203,Operating Systems,34.0,49.0,83.0,2026-11-14,Graded,Pass,A+,44,32,72.73,Valid,Below 75%
+STU1078,Varun Gupta,Information Technology,4,DS204,Python & Statistical Analytics,37.0,52.0,89.0,2026-11-16,Graded,Pass,A+,44,32,72.73,Valid,Below 75%
+STU1079,Dev Reddy,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,26.0,43.0,69.0,2026-11-20,Graded,Pass,B,40,33,82.5,Valid,75% - 89.9%
+STU1079,Dev Reddy,Electronics & Comm.,3,MA201,Discrete Mathematics,23.0,38.0,61.0,2026-11-18,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1079,Dev Reddy,Electronics & Comm.,3,CS201,Data Structures & Algorithms,27.0,40.0,67.0,2026-11-10,Graded,Pass,B,40,33,82.5,Valid,75% - 89.9%
+STU1080,Harsh Choudhary,Mechanical Eng.,4,MA201,Discrete Mathematics,24.0,35.0,59.0,2026-11-18,Graded,Pass,C,44,40,90.91,Valid,Exemplary (90%+)
+STU1080,Harsh Choudhary,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,25.0,36.0,61.0,2026-11-20,Graded,Pass,B,44,39,88.64,Valid,75% - 89.9%
+STU1080,Harsh Choudhary,Mechanical Eng.,4,DS204,Python & Statistical Analytics,26.0,38.0,64.0,2026-11-16,Graded,Pass,B,44,41,93.18,Valid,Exemplary (90%+)
+STU1081,Gaurav Das,Computer Science,3,CS201,Data Structures & Algorithms,24.0,39.0,63.0,2026-11-10,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1081,Gaurav Das,Computer Science,3,CS202,Database Management Systems,27.0,37.0,64.0,2026-11-12,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1081,Gaurav Das,Computer Science,3,MA201,Discrete Mathematics,27.0,36.0,63.0,2026-11-18,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1082,Ananya Das,Data Science & AI,4,CS201,Data Structures & Algorithms,31.0,45.0,76.0,2026-11-10,Graded,Pass,A,44,42,95.45,Valid,Exemplary (90%+)
+STU1082,Ananya Das,Data Science & AI,4,DS204,Python & Statistical Analytics,30.0,44.0,74.0,2026-11-16,Graded,Pass,A,44,41,93.18,Valid,Exemplary (90%+)
+STU1082,Ananya Das,Data Science & AI,4,MA201,Discrete Mathematics,,,,2026-11-18,Absent,Absent,ABS,44,42,95.45,Valid,Exemplary (90%+)
+STU1083,Sneha Iyer,Information Technology,3,CS202,Database Management Systems,27.0,38.0,65.0,2026-11-12,Graded,Pass,B,40,30,75.0,Valid,75% - 89.9%
+STU1083,Sneha Iyer,Information Technology,3,CS203,Operating Systems,25.0,33.0,58.0,2026-11-14,Graded,Pass,C,40,32,80.0,Valid,75% - 89.9%
+STU1083,Sneha Iyer,Information Technology,3,DS204,Python & Statistical Analytics,27.0,39.0,66.0,2026-11-16,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1084,Siddharth Sharma,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,25.0,41.0,66.0,2026-11-20,Graded,Pass,B,44,34,77.27,Valid,75% - 89.9%
+STU1084,Siddharth Sharma,Electronics & Comm.,4,MA201,Discrete Mathematics,25.0,38.0,63.0,2026-11-18,Graded,Pass,B,44,36,81.82,Valid,75% - 89.9%
+STU1084,Siddharth Sharma,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26.0,41.0,67.0,2026-11-10,Graded,Pass,B,44,36,81.82,Valid,75% - 89.9%
+STU1085,Sanya Reddy,Mechanical Eng.,3,MA201,Discrete Mathematics,25.0,39.0,64.0,2026-11-18,Graded,Pass,B,40,38,95.0,Valid,Exemplary (90%+)
+STU1085,Sanya Reddy,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,24.0,39.0,63.0,2026-11-20,Graded,Pass,B,40,38,95.0,Valid,Exemplary (90%+)
+STU1085,Sanya Reddy,Mechanical Eng.,3,DS204,Python & Statistical Analytics,24.0,40.0,64.0,2026-11-16,Graded,Pass,B,40,39,97.5,Valid,Exemplary (90%+)
+STU1086,Siddharth Bhat,Computer Science,4,CS201,Data Structures & Algorithms,32.0,46.0,78.0,2026-11-10,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1086,Siddharth Bhat,Computer Science,4,CS202,Database Management Systems,32.0,50.0,82.0,2026-11-12,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1086,Siddharth Bhat,Computer Science,4,MA201,Discrete Mathematics,31.0,49.0,80.0,2026-11-18,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1087,Rhea Joshi,Data Science & AI,3,CS201,Data Structures & Algorithms,28.0,42.0,70.0,2026-11-10,Graded,Pass,A,40,35,87.5,Valid,75% - 89.9%
+STU1087,Rhea Joshi,Data Science & AI,3,DS204,Python & Statistical Analytics,31.0,43.0,74.0,2026-11-16,Graded,Pass,A,40,36,90.0,Valid,Exemplary (90%+)
+STU1087,Rhea Joshi,Data Science & AI,3,MA201,Discrete Mathematics,27.0,42.0,69.0,2026-11-18,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1088,Rhea Agarwal,Information Technology,4,CS202,Database Management Systems,17.0,27.0,44.0,2026-11-12,Graded,Pass,D,44,38,86.36,Valid,75% - 89.9%
+STU1088,Rhea Agarwal,Information Technology,4,CS203,Operating Systems,19.0,25.0,44.0,2026-11-14,Graded,Pass,D,44,40,90.91,Valid,Exemplary (90%+)
+STU1088,Rhea Agarwal,Information Technology,4,DS204,Python & Statistical Analytics,18.0,25.0,43.0,2026-11-16,Graded,Pass,D,44,39,88.64,Valid,75% - 89.9%
+STU1089,Ananya Singh,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,28.0,41.0,69.0,2026-11-20,Graded,Pass,B,40,30,75.0,Valid,75% - 89.9%
+STU1089,Ananya Singh,Electronics & Comm.,3,MA201,Discrete Mathematics,33.0,47.0,80.0,2026-11-18,Graded,Pass,A+,40,29,72.5,Valid,Below 75%
+STU1089,Ananya Singh,Electronics & Comm.,3,CS201,Data Structures & Algorithms,31.0,46.0,77.0,2026-11-10,Graded,Pass,A,40,31,77.5,Valid,75% - 89.9%
+STU1090,Omkar Iyer,Mechanical Eng.,4,MA201,Discrete Mathematics,30.0,45.0,75.0,2026-11-18,Graded,Pass,A,44,35,79.55,Valid,75% - 89.9%
+STU1090,Omkar Iyer,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,32.0,51.0,83.0,2026-11-20,Graded,Pass,A+,44,36,81.82,Valid,75% - 89.9%
+STU1090,Omkar Iyer,Mechanical Eng.,4,DS204,Python & Statistical Analytics,33.0,49.0,82.0,2026-11-16,Graded,Pass,A+,44,35,79.55,Valid,75% - 89.9%
+STU1091,Yash Kulkarni,Computer Science,3,CS201,Data Structures & Algorithms,22.0,38.0,60.0,2026-11-10,Graded,Pass,B,40,35,87.5,Valid,75% - 89.9%
+STU1091,Yash Kulkarni,Computer Science,3,CS202,Database Management Systems,25.0,35.0,60.0,2026-11-12,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1091,Yash Kulkarni,Computer Science,3,MA201,Discrete Mathematics,22.0,38.0,60.0,2026-11-18,Graded,Pass,B,40,33,82.5,Valid,75% - 89.9%
+STU1092,Aarav Iyer,Data Science & AI,4,CS201,Data Structures & Algorithms,24.0,36.0,60.0,2026-11-10,Graded,Pass,B,44,32,72.73,Valid,Below 75%
+STU1092,Aarav Iyer,Data Science & AI,4,DS204,Python & Statistical Analytics,26.0,36.0,62.0,2026-11-16,Graded,Pass,B,44,33,75.0,Valid,75% - 89.9%
+STU1092,Aarav Iyer,Data Science & AI,4,MA201,Discrete Mathematics,23.0,39.0,62.0,2026-11-18,Graded,Pass,B,44,33,75.0,Valid,75% - 89.9%
+STU1093,Karan Menon,Information Technology,3,CS202,Database Management Systems,19.0,32.0,51.0,2026-11-12,Graded,Pass,C,40,31,77.5,Valid,75% - 89.9%
+STU1093,Karan Menon,Information Technology,3,CS203,Operating Systems,20.0,30.0,50.0,2026-11-14,Graded,Pass,C,40,32,80.0,Valid,75% - 89.9%
+STU1093,Karan Menon,Information Technology,3,DS204,Python & Statistical Analytics,19.0,32.0,51.0,2026-11-16,Graded,Pass,C,40,31,77.5,Valid,75% - 89.9%
+STU1094,Kajal Saxena,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,28.0,42.0,70.0,2026-11-20,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1094,Kajal Saxena,Electronics & Comm.,4,MA201,Discrete Mathematics,29.0,42.0,71.0,2026-11-18,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1094,Kajal Saxena,Electronics & Comm.,4,CS201,Data Structures & Algorithms,28.0,40.0,68.0,2026-11-10,Graded,Pass,B,44,40,90.91,Valid,Exemplary (90%+)
+STU1095,Varun Choudhary,Mechanical Eng.,3,MA201,Discrete Mathematics,24.0,37.0,61.0,2026-11-18,Graded,Pass,B,40,35,87.5,Valid,75% - 89.9%
+STU1095,Varun Choudhary,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22.0,34.0,56.0,2026-11-20,Graded,Pass,C,40,37,92.5,Valid,Exemplary (90%+)
+STU1095,Varun Choudhary,Mechanical Eng.,3,DS204,Python & Statistical Analytics,25.0,35.0,60.0,2026-11-16,Graded,Pass,B,40,36,90.0,Valid,Exemplary (90%+)
+STU1096,Akash Iyer,Computer Science,4,CS201,Data Structures & Algorithms,31.0,46.0,77.0,2026-11-10,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1096,Akash Iyer,Computer Science,4,CS202,Database Management Systems,29.0,41.0,70.0,2026-11-12,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1096,Akash Iyer,Computer Science,4,MA201,Discrete Mathematics,29.0,49.0,78.0,2026-11-18,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1097,Tanvi Singh,Data Science & AI,3,CS201,Data Structures & Algorithms,29.0,40.0,69.0,2026-11-10,Graded,Pass,B,40,33,82.5,Valid,75% - 89.9%
+STU1097,Tanvi Singh,Data Science & AI,3,DS204,Python & Statistical Analytics,,,,2026-11-16,Absent,Absent,ABS,40,34,85.0,Valid,75% - 89.9%
+STU1097,Tanvi Singh,Data Science & AI,3,MA201,Discrete Mathematics,28.0,42.0,70.0,2026-11-18,Graded,Pass,A,40,34,85.0,Valid,75% - 89.9%
+STU1098,Kabir Rao,Information Technology,4,CS202,Database Management Systems,26.0,39.0,65.0,2026-11-12,Graded,Pass,B,44,37,84.09,Valid,75% - 89.9%
+STU1098,Kabir Rao,Information Technology,4,CS203,Operating Systems,26.0,40.0,66.0,2026-11-14,Graded,Pass,B,44,40,90.91,Valid,Exemplary (90%+)
+STU1098,Kabir Rao,Information Technology,4,DS204,Python & Statistical Analytics,27.0,39.0,66.0,2026-11-16,Graded,Pass,B,44,40,90.91,Valid,Exemplary (90%+)
+STU1099,Aarav Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33.0,49.0,82.0,2026-11-20,Graded,Pass,A+,40,36,90.0,Valid,Exemplary (90%+)
+STU1099,Aarav Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,32.0,50.0,82.0,2026-11-18,Graded,Pass,A+,40,36,90.0,Valid,Exemplary (90%+)
+STU1099,Aarav Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,35.0,47.0,82.0,2026-11-10,Graded,Pass,A+,40,37,92.5,Valid,Exemplary (90%+)
+STU1100,Arjun Gupta,Mechanical Eng.,4,MA201,Discrete Mathematics,36.0,49.0,85.0,2026-11-18,Graded,Pass,A+,44,43,97.73,Valid,Exemplary (90%+)
+STU1100,Arjun Gupta,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,34.0,50.0,84.0,2026-11-20,Graded,Pass,A+,44,42,95.45,Valid,Exemplary (90%+)
+STU1100,Arjun Gupta,Mechanical Eng.,4,DS204,Python & Statistical Analytics,33.0,48.0,81.0,2026-11-16,Graded,Pass,A+,44,42,95.45,Valid,Exemplary (90%+)
+STU1101,Gaurav Patel,Computer Science,3,CS201,Data Structures & Algorithms,29.0,49.0,78.0,2026-11-10,Graded,Pass,A,40,31,77.5,Valid,75% - 89.9%
+STU1101,Gaurav Patel,Computer Science,3,CS202,Database Management Systems,30.0,42.0,72.0,2026-11-12,Graded,Pass,A,40,32,80.0,Valid,75% - 89.9%
+STU1101,Gaurav Patel,Computer Science,3,MA201,Discrete Mathematics,28.0,42.0,70.0,2026-11-18,Graded,Pass,A,40,33,82.5,Valid,75% - 89.9%
+STU1102,Lakshya Reddy,Data Science & AI,4,CS201,Data Structures & Algorithms,26.0,34.0,60.0,2026-11-10,Graded,Pass,B,44,33,75.0,Valid,75% - 89.9%
+STU1102,Lakshya Reddy,Data Science & AI,4,DS204,Python & Statistical Analytics,25.0,41.0,66.0,2026-11-16,Graded,Pass,B,44,32,72.73,Valid,Below 75%
+STU1102,Lakshya Reddy,Data Science & AI,4,MA201,Discrete Mathematics,26.0,41.0,67.0,2026-11-18,Graded,Pass,B,44,33,75.0,Valid,75% - 89.9%
+STU1103,Arjun Menon,Information Technology,3,CS202,Database Management Systems,29.0,43.0,72.0,2026-11-12,Graded,Pass,A,40,32,80.0,Valid,75% - 89.9%
+STU1103,Arjun Menon,Information Technology,3,CS203,Operating Systems,24.0,40.0,64.0,2026-11-14,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1103,Arjun Menon,Information Technology,3,DS204,Python & Statistical Analytics,30.0,40.0,70.0,2026-11-16,Graded,Pass,A,40,31,77.5,Valid,75% - 89.9%
+STU1104,Ananya Menon,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,33.0,48.0,81.0,2026-11-20,Graded,Pass,A+,44,44,100.0,Valid,Exemplary (90%+)
+STU1104,Ananya Menon,Electronics & Comm.,4,MA201,Discrete Mathematics,35.0,49.0,84.0,2026-11-18,Graded,Pass,A+,44,41,93.18,Valid,Exemplary (90%+)
+STU1104,Ananya Menon,Electronics & Comm.,4,CS201,Data Structures & Algorithms,32.0,45.0,77.0,2026-11-10,Graded,Pass,A,44,42,95.45,Valid,Exemplary (90%+)
+STU1105,Rohan Mehta,Mechanical Eng.,3,MA201,Discrete Mathematics,25.0,41.0,66.0,2026-11-18,Graded,Pass,B,40,31,77.5,Valid,75% - 89.9%
+STU1105,Rohan Mehta,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,28.0,38.0,66.0,2026-11-20,Graded,Pass,B,40,31,77.5,Valid,75% - 89.9%
+STU1105,Rohan Mehta,Mechanical Eng.,3,DS204,Python & Statistical Analytics,31.0,45.0,76.0,2026-11-16,Graded,Pass,A,40,31,77.5,Valid,75% - 89.9%
+STU1106,Sanya Pillai,Computer Science,4,CS201,Data Structures & Algorithms,31.0,44.0,75.0,2026-11-10,Graded,Pass,A,44,35,79.55,Valid,75% - 89.9%
+STU1106,Sanya Pillai,Computer Science,4,CS202,Database Management Systems,32.0,45.0,77.0,2026-11-12,Graded,Pass,A,44,34,77.27,Valid,75% - 89.9%
+STU1106,Sanya Pillai,Computer Science,4,MA201,Discrete Mathematics,31.0,47.0,78.0,2026-11-18,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1107,Nandini Nair,Data Science & AI,3,CS201,Data Structures & Algorithms,20.0,34.0,54.0,2026-11-10,Graded,Pass,C,40,38,95.0,Valid,Exemplary (90%+)
+STU1107,Nandini Nair,Data Science & AI,3,DS204,Python & Statistical Analytics,20.0,35.0,55.0,2026-11-16,Graded,Pass,C,40,37,92.5,Valid,Exemplary (90%+)
+STU1107,Nandini Nair,Data Science & AI,3,MA201,Discrete Mathematics,24.0,34.0,58.0,2026-11-18,Graded,Pass,C,40,38,95.0,Valid,Exemplary (90%+)
+STU1108,Rohan Saxena,Information Technology,4,CS202,Database Management Systems,31.0,48.0,79.0,2026-11-12,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1108,Rohan Saxena,Information Technology,4,CS203,Operating Systems,33.0,48.0,81.0,2026-11-14,Graded,Pass,A+,44,37,84.09,Valid,75% - 89.9%
+STU1108,Rohan Saxena,Information Technology,4,DS204,Python & Statistical Analytics,30.0,47.0,77.0,2026-11-16,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1109,Farhan Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,35.0,57.0,92.0,2026-11-20,Graded,Pass,A+,40,37,92.5,Valid,Exemplary (90%+)
+STU1109,Farhan Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,34.0,56.0,90.0,2026-11-18,Graded,Pass,A+,40,35,87.5,Valid,75% - 89.9%
+STU1109,Farhan Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,40.0,58.0,98.0,2026-11-10,Graded,Pass,A+,40,37,92.5,Valid,Exemplary (90%+)
+STU1110,Rohan Choudhary,Mechanical Eng.,4,MA201,Discrete Mathematics,37.0,52.0,89.0,2026-11-18,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1110,Rohan Choudhary,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,40.0,55.0,95.0,2026-11-20,Graded,Pass,A+,44,41,93.18,Valid,Exemplary (90%+)
+STU1110,Rohan Choudhary,Mechanical Eng.,4,DS204,Python & Statistical Analytics,37.0,51.0,88.0,2026-11-16,Graded,Pass,A+,44,40,90.91,Valid,Exemplary (90%+)
+STU1111,Siddharth Gupta,Computer Science,3,CS201,Data Structures & Algorithms,29.0,46.0,75.0,2026-11-10,Graded,Pass,A,40,36,90.0,Valid,Exemplary (90%+)
+STU1111,Siddharth Gupta,Computer Science,3,CS202,Database Management Systems,28.0,44.0,72.0,2026-11-12,Graded,Pass,A,40,34,85.0,Valid,75% - 89.9%
+STU1111,Siddharth Gupta,Computer Science,3,MA201,Discrete Mathematics,29.0,48.0,77.0,2026-11-18,Graded,Pass,A,40,36,90.0,Valid,Exemplary (90%+)
+STU1112,Chirag Agarwal,Data Science & AI,4,CS201,Data Structures & Algorithms,29.0,46.0,75.0,2026-11-10,Graded,Pass,A,44,40,90.91,Valid,Exemplary (90%+)
+STU1112,Chirag Agarwal,Data Science & AI,4,DS204,Python & Statistical Analytics,30.0,45.0,75.0,2026-11-16,Graded,Pass,A,44,40,90.91,Valid,Exemplary (90%+)
+STU1112,Chirag Agarwal,Data Science & AI,4,MA201,Discrete Mathematics,31.0,43.0,74.0,2026-11-18,Graded,Pass,A,44,37,84.09,Valid,75% - 89.9%
+STU1113,Chirag Rao,Information Technology,3,CS202,Database Management Systems,29.0,41.0,70.0,2026-11-12,Graded,Pass,A,40,31,77.5,Valid,75% - 89.9%
+STU1113,Chirag Rao,Information Technology,3,CS203,Operating Systems,24.0,37.0,61.0,2026-11-14,Graded,Pass,B,40,30,75.0,Valid,75% - 89.9%
+STU1113,Chirag Rao,Information Technology,3,DS204,Python & Statistical Analytics,25.0,40.0,65.0,2026-11-16,Graded,Pass,B,40,32,80.0,Valid,75% - 89.9%
+STU1114,Sneha Desai,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,32.0,46.0,78.0,2026-11-20,Graded,Pass,A,44,40,90.91,Valid,Exemplary (90%+)
+STU1114,Sneha Desai,Electronics & Comm.,4,MA201,Discrete Mathematics,33.0,49.0,82.0,2026-11-18,Graded,Pass,A+,44,41,93.18,Valid,Exemplary (90%+)
+STU1114,Sneha Desai,Electronics & Comm.,4,CS201,Data Structures & Algorithms,31.0,44.0,75.0,2026-11-10,Graded,Pass,A,44,41,93.18,Valid,Exemplary (90%+)
+STU1115,Arjun Bose,Mechanical Eng.,3,MA201,Discrete Mathematics,24.0,36.0,60.0,2026-11-18,Graded,Pass,B,40,34,85.0,Valid,75% - 89.9%
+STU1115,Arjun Bose,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22.0,34.0,56.0,2026-11-20,Graded,Pass,C,40,37,92.5,Valid,Exemplary (90%+)
+STU1115,Arjun Bose,Mechanical Eng.,3,DS204,Python & Statistical Analytics,27.0,36.0,63.0,2026-11-16,Graded,Pass,B,40,37,92.5,Valid,Exemplary (90%+)
+STU1116,Aditi Bhat,Computer Science,4,CS201,Data Structures & Algorithms,32.0,47.0,79.0,2026-11-10,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1116,Aditi Bhat,Computer Science,4,CS202,Database Management Systems,31.0,43.0,74.0,2026-11-12,Graded,Pass,A,44,41,93.18,Valid,Exemplary (90%+)
+STU1116,Aditi Bhat,Computer Science,4,MA201,Discrete Mathematics,30.0,44.0,74.0,2026-11-18,Graded,Pass,A,44,38,86.36,Valid,75% - 89.9%
+STU1117,Ishita Gupta,Data Science & AI,3,CS201,Data Structures & Algorithms,33.0,48.0,81.0,2026-11-10,Graded,Pass,A+,40,39,97.5,Valid,Exemplary (90%+)
+STU1117,Ishita Gupta,Data Science & AI,3,DS204,Python & Statistical Analytics,33.0,51.0,84.0,2026-11-16,Graded,Pass,A+,40,40,100.0,Valid,Exemplary (90%+)
+STU1117,Ishita Gupta,Data Science & AI,3,MA201,Discrete Mathematics,32.0,45.0,77.0,2026-11-18,Graded,Pass,A,40,37,92.5,Valid,Exemplary (90%+)
+STU1118,Nandini Kulkarni,Information Technology,4,CS202,Database Management Systems,23.0,34.0,57.0,2026-11-12,Graded,Pass,C,44,39,88.64,Valid,75% - 89.9%
+STU1118,Nandini Kulkarni,Information Technology,4,CS203,Operating Systems,20.0,31.0,51.0,2026-11-14,Graded,Pass,C,44,37,84.09,Valid,75% - 89.9%
+STU1118,Nandini Kulkarni,Information Technology,4,DS204,Python & Statistical Analytics,21.0,30.0,51.0,2026-11-16,Graded,Pass,C,44,39,88.64,Valid,75% - 89.9%
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,26.0,36.0,62.0,2026-11-20,Graded,Pass,B,40,39,97.5,Valid,Exemplary (90%+)
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,MA201,Discrete Mathematics,25.0,41.0,66.0,2026-11-18,Graded,Pass,B,40,39,97.5,Valid,Exemplary (90%+)
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,CS201,Data Structures & Algorithms,27.0,37.0,64.0,2026-11-10,Graded,Pass,B,40,38,95.0,Valid,Exemplary (90%+)
+STU1120,Gaurav Bose,Mechanical Eng.,4,MA201,Discrete Mathematics,27.0,42.0,69.0,2026-11-18,Graded,Pass,B,44,38,86.36,Valid,75% - 89.9%
+STU1120,Gaurav Bose,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,31.0,44.0,75.0,2026-11-20,Graded,Pass,A,44,39,88.64,Valid,75% - 89.9%
+STU1120,Gaurav Bose,Mechanical Eng.,4,DS204,Python & Statistical Analytics,24.0,41.0,65.0,2026-11-16,Graded,Pass,B,44,39,88.64,Valid,75% - 89.9%

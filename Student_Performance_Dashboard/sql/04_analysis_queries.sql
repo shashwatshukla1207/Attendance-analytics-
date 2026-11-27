@@ -1,0 +1,107 @@
+-- ============================================================================
+-- PHASE 5: ORACLE SQL ANALYTICAL QUERIES
+-- ============================================================================
+
+-- 1. Overall Institutional KPIs (Eligible Exams Pass/Fail Basis)
+SELECT
+    COUNT(DISTINCT STUDENT_ID) AS TOTAL_STUDENTS,
+    COUNT(DISTINCT SUBJECT_ID) AS TOTAL_SUBJECTS,
+    COUNT(CASE WHEN EXAM_STATUS = 'Graded' THEN 1 END) AS ELIGIBLE_EXAMS,
+    COUNT(CASE WHEN EXAM_STATUS = 'Absent' THEN 1 END) AS ABSENT_EXAMS,
+    ROUND(AVG(CASE WHEN EXAM_STATUS = 'Graded' THEN TOTAL_MARKS END), 2) AS AVERAGE_MARKS,
+    ROUND(
+        (COUNT(CASE WHEN RESULT = 'Pass' THEN 1 END) * 100.0) /
+        NULLIF(COUNT(CASE WHEN EXAM_STATUS = 'Graded' THEN 1 END), 0),
+        2
+    ) AS PASS_RATE_PCT,
+    ROUND(
+        (COUNT(CASE WHEN RESULT = 'Fail' THEN 1 END) * 100.0) /
+        NULLIF(COUNT(CASE WHEN EXAM_STATUS = 'Graded' THEN 1 END), 0),
+        2
+    ) AS FAIL_RATE_PCT
+FROM STUDENT_MARKS;
+
+-- 2. Department-wise Performance & Attendance Comparison
+SELECT *
+FROM VW_DEPARTMENT_SUMMARY
+ORDER BY AVERAGE_MARKS DESC;
+
+-- 3. Subject-wise Pass & Fail Breakdown
+SELECT
+    SUBJECT_ID,
+    SUBJECT_NAME,
+    ELIGIBLE_EXAMS,
+    AVERAGE_MARKS,
+    PASS_RATE_PCT,
+    ROUND(100 - PASS_RATE_PCT, 2) AS FAIL_RATE_PCT,
+    AVERAGE_ATTENDANCE_PCT
+FROM VW_SUBJECT_PERFORMANCE
+ORDER BY PASS_RATE_PCT ASC;
+
+-- 4. Top 10 Ranked Students (Including Tied Ranks)
+SELECT *
+FROM VW_STUDENT_RANKINGS
+WHERE OVERALL_RANK <= 10
+ORDER BY OVERALL_RANK ASC, STUDENT_ID ASC;
+
+-- 5. Subject-wise Toppers using RANK() Window Function
+SELECT
+    SUBJECT_ID,
+    SUBJECT_NAME,
+    STUDENT_ID,
+    STUDENT_NAME,
+    TOTAL_MARKS,
+    SUBJECT_RANK
+FROM (
+    SELECT
+        m.SUBJECT_ID,
+        sub.SUBJECT_NAME,
+        m.STUDENT_ID,
+        st.STUDENT_NAME,
+        m.TOTAL_MARKS,
+        RANK() OVER (PARTITION BY m.SUBJECT_ID ORDER BY m.TOTAL_MARKS DESC) AS SUBJECT_RANK
+    FROM STUDENT_MARKS m
+    INNER JOIN STUDENT st ON m.STUDENT_ID = st.STUDENT_ID
+    INNER JOIN SUBJECT sub ON m.SUBJECT_ID = sub.SUBJECT_ID
+    WHERE m.EXAM_STATUS = 'Graded'
+)
+WHERE SUBJECT_RANK <= 3
+ORDER BY SUBJECT_ID, SUBJECT_RANK, STUDENT_ID;
+
+-- 6. Students Below 75% Attendance (Low-Attendance Alert Report)
+SELECT *
+FROM VW_LOW_ATTENDANCE_ALERT
+ORDER BY OVERALL_ATTENDANCE_PCT ASC, STUDENT_ID ASC;
+
+-- 7. Grade Distribution Across Cleaned Records
+SELECT
+    GRADE,
+    COUNT(*) AS RECORD_COUNT,
+    ROUND((COUNT(*) * 100.0) / SUM(COUNT(*)) OVER (), 2) AS SHARE_PCT
+FROM STUDENT_MARKS
+GROUP BY GRADE
+ORDER BY
+    CASE GRADE
+        WHEN 'A+' THEN 1
+        WHEN 'A'  THEN 2
+        WHEN 'B'  THEN 3
+        WHEN 'C'  THEN 4
+        WHEN 'D'  THEN 5
+        WHEN 'F'  THEN 6
+        WHEN 'ABS' THEN 7
+        ELSE 8
+    END;
+
+-- 8. Students Scoring Above Overall Cohort Average (Subquery Example)
+SELECT
+    r.STUDENT_ID,
+    r.STUDENT_NAME,
+    r.DEPARTMENT,
+    r.AVERAGE_MARKS
+FROM VW_STUDENT_RANKINGS r
+WHERE r.AVERAGE_MARKS > (
+    SELECT AVG(TOTAL_MARKS)
+    FROM STUDENT_MARKS
+    WHERE EXAM_STATUS = 'Graded'
+)
+ORDER BY r.AVERAGE_MARKS DESC;

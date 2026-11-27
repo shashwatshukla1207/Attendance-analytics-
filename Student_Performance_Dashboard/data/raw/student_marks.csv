@@ -1,0 +1,367 @@
+Student_ID,Student_Name,Department,Semester,Subject_ID,Subject_Name,Internal_Marks,External_Marks,Total_Marks,Exam_Date,Result,Grade
+STU1001,Esha Joshi,Computer Science,3,CS201,Data Structures & Algorithms,38,56,94,2026-11-10,Pass,A+
+STU1001,Esha Joshi,Computer Science,3,CS202,Database Management Systems,36,53,89,2026-11-12,Pass,A+
+STU1001,Esha Joshi,Computer Science,3,MA201,Discrete Mathematics,38,58,96,2026-11-18,Pass,A+
+STU1002,Kavya Bhat,Data Science & AI,4,CS201,Data Structures & Algorithms,38,56,94,2026-11-10,Pass,A+
+STU1002,Kavya Bhat,Data Science & AI,4,DS204,Python & Statistical Analytics,36,55,91,2026-11-16,Pass,A+
+STU1002,Kavya Bhat,Data Science & AI,4,MA201,Discrete Mathematics,36,53,89,2026-11-18,Pass,A+
+STU1003,Rhea Mehta,Information Technology,3,CS202,Database Management Systems,36,54,90,2026-11-12,Pass,A+
+STU1003,Rhea Mehta,Information Technology,3,CS203,Operating Systems,35,55,90,2026-11-14,Pass,A+
+STU1003,Rhea Mehta,Information Technology,3,DS204,Python & Statistical Analytics,39,54,93,2026-11-16,Pass,A+
+STU1004,Pranav Malhotra,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,36,54,90,2026-11-20,Pass,A+
+STU1004,Pranav Malhotra,Electronics & Comm.,4,MA201,Discrete Mathematics,35,53,88,2026-11-18,Pass,A+
+STU1004,Pranav Malhotra,Electronics & Comm.,4,CS201,Data Structures & Algorithms,32,52,84,2026-11-10,Pass,A+
+STU1005,Omkar Bose,Mechanical Eng.,3,MA201,Discrete Mathematics,35,52,87,2026-11-18,Pass,A+
+STU1005,Omkar Bose,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,33,46,79,2026-11-20,Pass,A
+STU1005,Omkar Bose,Mechanical Eng.,3,DS204,Python & Statistical Analytics,33,47,80,2026-11-16,Pass,A+
+STU1006,Yash Das,Computer Science,4,CS201,Data Structures & Algorithms,ABS,ABS,ABS,2026-11-10,Absent,ABS
+STU1006,Yash Das,Computer Science,4,CS202,Database Management Systems,35,48,83,2026-11-12,Pass,A+
+STU1006,Yash Das,Computer Science,4,MA201,Discrete Mathematics,31,49,80,2026-11-18,Pass,A+
+STU1007,Rhea Saxena,Data Science & AI,3,CS201,Data Structures & Algorithms,22,37,59,2026-11-10,Pass,C
+STU1007,Rhea Saxena,Data Science & AI,3,DS204,Python & Statistical Analytics,22,37,59,2026-11-16,Pass,C
+stu1007,Rhea Saxena,Data Science & AI,3,MA201,Discrete Mathematics,26,40,66,2026-11-18,Pass,B
+STU1008,Omkar Singh,Information Technology,4,CS202,Database Management Systems,23,31,54,2026-11-12,Pass,C
+STU1008,Omkar Singh,Information Technology,4,CS203,Operating Systems,25,34,59,2026-11-14,Pass,C
+STU1008,Omkar Singh,Information Technology,4,DS204,Python & Statistical Analytics,24,39,63,2026-11-16,Pass,B
+STU1009,Jatin Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,23,33,56,2026-11-20,Pass,C
+STU1009,Jatin Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,26,37,63,2026-11-18,Pass,B
+STU1009,Jatin Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,20,33,53,2026-11-10,Pass,C
+STU1010,Esha Pillai,Mechanical Eng.,4,MA201,Discrete Mathematics,25,37,62,2026-11-18,Pass,B
+STU1010,Esha Pillai,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,20,33,53,2026-11-20,Pass,C
+STU1010,Esha Pillai,Mechanical Eng.,4,DS204,Python & Statistical Analytics,21,36,57,2026-11-16,Pass,C
+STU1011,Aarav Agarwal,Computer Science,3,CS201,Data Structures & Algorithms,20,35,55,2026-11-10,Pass,C
+STU1011,Aarav Agarwal,Computer Science,3,CS202,Database Management Systems,22,,,2026-11-12,Pass,C
+STU1011,Aarav Agarwal,Computer Science,3,MA201,Discrete Mathematics,21,30,51,2026-11-18,Pass,C
+STU1012,Priya Singh,Data Science & AI,4,CS201,Data Structures & Algorithms,28,38,66,2026-11-10,Pass,B
+STU1012,Priya Singh,Data Science & AI,4,DS204,Python & Statistical Analytics,26,44,70,2026-11-16,Pass,A
+STU1012,Priya Singh,Data Science & AI,4,MA201,Discrete Mathematics,25,35,60,2026-11-18,Pass,B
+STU1013,Sneha Singh,Information Technology,3,CS202,Database Management Systems,25,38,63,2026-11-12,Pass,B
+STU1013,Sneha Singh,Information Technology,3,CS203,Operating Systems,25,36,61,2026-11-14,Pass,B
+STU1013,Sneha Singh,Information Technology,3,DS204,Python & Statistical Analytics,27,42,69,2026-11-16,Pass,B
+STU1014,Kabir Kapoor,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,17,26,43,2026-11-20,Pass,D
+STU1014,Kabir Kapoor,Electronics & Comm.,4,MA201,Discrete Mathematics,20,28,48,2026-11-18,Pass,D
+STU1014,Kabir Kapoor,Electronics & Comm.,4,CS201,Data Structures & Algorithms,18,23,41,2026-11-10,Pass,D
+STU1015,Diya Iyer,Mechanical Eng.,3,MA201,Discrete Mathematics,ABS,ABS,ABS,2026-11-18,Absent,ABS
+STU1015,Diya Iyer,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,17,27,44,2026-11-20,Pass,D
+STU1015,Diya Iyer,Mechanical Eng.,3,DS204,Python & Statistical Analytics,18,28,46,2026-11-16,Pass,D
+STU1016,Deepika Sharma,Computer Science,4,CS201,Data Structures & Algorithms,22,33,55,2026-11-10,Pass,C
+STU1016,Deepika Sharma,Computer Science,4,CS202,Database Management Systems,23,35,58,2026-11-12,Pass,C
+STU1016,Deepika Sharma,Computer Science,4,MA201,Discrete Mathematics,21,37,58,2026-11-18,Pass,C
+STU1017,Varun Agarwal,Data Science & AI,3,CS201,Data Structures & Algorithms,21,26,47,2026-11-10,Pass,D
+STU1017,Varun Agarwal,Data Science & AI,3,DS204,Python & Statistical Analytics,17,27,44,2026-11-16,Pass,D
+STU1017,Varun Agarwal,Data Science & AI,3,MA201,Discrete Mathematics,17,30,47,2026-11-18,Pass,D
+STU1018,Sneha Joshi,Information Technology,4,CS202,Database Management Systems,14,18,32,2026-11-12,Fail,F
+STU1018,,Information Technology,4,CS203,Operating Systems,11,21,32,2026-11-14,Fail,F
+STU1018,Sneha Joshi,Information Technology,4,DS204,Python & Statistical Analytics,17,25,42,2026-11-16,Pass,D
+STU1019,Deepika Gupta,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,19,25,44,2026-11-20,Pass,D
+STU1019,Deepika Gupta,Electronics & Comm.,3,MA201,Discrete Mathematics,14,25,39,2026-11-18,Fail,F
+STU1019,Deepika Gupta,Electronics & Comm.,3,CS201,Data Structures & Algorithms,15,25,40,2026-11-10,Pass,D
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,MA201,Discrete Mathematics,20,33,53,2026-11-18,Pass,C
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,25,33,58,2026-11-20,Pass,C
+STU1020,Siddharth Tiwari,Mechanical Eng.,4,DS204,Python & Statistical Analytics,18,30,48,2026-11-16,Pass,D
+STU1021,Utkarsh Saxena,Computer Science,3,CS201,Data Structures & Algorithms,23,38,61,2026-11-10,Pass,B
+STU1021,Utkarsh Saxena,Computer Science,3,CS202,Database Management Systems,26,42,68,2026-11-12,Pass,B
+STU1021,Utkarsh Saxena,Computer Science,3,MA201,Discrete Mathematics,22,38,60,2026-11-18,Pass,B
+STU1022,Diya Pillai,Data Science & AI,4,CS201,Data Structures & Algorithms,14,20,34,2026-11-10,Fail,F
+STU1022,Diya Pillai,Data Science & AI,4,DS204,Python & Statistical Analytics,18,25,43,2026-11-16,Pass,D
+STU1022,Diya Pillai,Data Science & AI,4,MA201,Discrete Mathematics,15,23,38,2026-11-18,Fail,F
+ STU1023,Kavya Agarwal,Information Technology,3,CS202,Database Management Systems,13,24,37,2026-11-12,Fail,F
+STU1023,Kavya Agarwal,Information Technology,3,CS203,Operating Systems,18,28,46,2026-11-14,Pass,D
+STU1023,Kavya Agarwal,Information Technology,3,DS204,Python & Statistical Analytics,20,26,46,2026-11-16,Pass,D
+STU1024,Diya Joshi,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,14,18,32,2026-11-20,Fail,F
+STU1024,Diya Joshi,Electronics & Comm.,4,MA201,Discrete Mathematics,14,20,34,2026-11-18,Fail,F
+STU1024,Diya Joshi,Electronics & Comm.,4,CS201,Data Structures & Algorithms,12,21,33,2026-11-10,Fail,F
+STU1025,Mihir Reddy,Mechanical Eng.,3,MA201,Discrete Mathematics,15,25,40,2026-11-18,Pass,D
+STU1025,Mihir Reddy,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,19,28,47,2026-11-20,Pass,D
+STU1025,Mihir Reddy,Mechanical Eng.,3,DS204,Python & Statistical Analytics,19,25,44,2026-11-16,Pass,D
+STU1026,Akash Kulkarni,Computer Science,4,CS201,Data Structures & Algorithms,14,25,39,2026-11-10,Fail,F
+STU1026,Akash Kulkarni,Computer Science,4,CS202,Database Management Systems,20,26,46,2026-11-12,Pass,D
+STU1026,Akash Kulkarni,Computer Science,4,MA201,Discrete Mathematics,17,23,40,2026-11-18,Pass,D
+STU1027,Sanya Joshi,Data Science & AI,3,CS201,Data Structures & Algorithms,ABS,ABS,ABS,2026-11-10,Absent,ABS
+STU1027,Sanya Joshi,Data Science & AI,3,DS204,Python & Statistical Analytics,8,14,22,2026-11-16,Fail,F
+STU1027,Sanya Joshi,Data Science & AI,3,MA201,Discrete Mathematics,12,19,31,2026-11-18,Fail,F
+STU1028,Utkarsh Bhat,Information Technology,4,CS202,Database Management Systems,12,16,28,2026-11-12,Fail,F
+STU1028,Utkarsh Bhat,Information Technology,4,CS203,Operating Systems,7,13,20,2026-11-14,Fail,F
+STU1028,Utkarsh Bhat,Information Technology,4,DS204,Python & Statistical Analytics,8,14,22,2026-11-16,Fail,F
+STU1029,Jatin Saxena,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,14,19,33,2026-11-20,Fail,F
+STU1029,Jatin Saxena,Electronics & Comm.,3,MA201,Discrete Mathematics,15,22,37,2026-11-18,Fail,F
+STU1029,Jatin Saxena,Electronics & Comm.,3,CS201,Data Structures & Algorithms,11,21,32,2026-11-10,Fail,F
+STU1030,Chirag Reddy,Mechanical Eng.,4,MA201,Discrete Mathematics,12,13,25,2026-11-18,Fail,F
+STU1030,Chirag Reddy,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,46,22,96,2026-11-20,Fail,F
+STU1030,Chirag Reddy,Mechanical Eng.,4,DS204,Python & Statistical Analytics,14,18,32,2026-11-16,Fail,F
+STU1031,Nisha Nair,Computer Science,3,CS201,Data Structures & Algorithms,11,12,23,2026-11-10,Fail,F
+STU1031,Nisha Nair,Computer Science,3,CS202,Database Management Systems,12,16,28,2026-11-12,Fail,F
+STU1031,Nisha Nair,Computer Science,3,MA201,Discrete Mathematics,8,13,21,2026-11-18,Fail,F
+STU1032,Priya Mehta,Data Science & AI,4,CS201,Data Structures & Algorithms,16,29,45,2026-11-10,Pass,D
+STU1032,Priya Mehta,Data Science & AI,4,DS204,Python & Statistical Analytics,16,26,42,2026-11-16,Pass,D
+STU1032,Priya Mehta,Data Science & AI,4,MA201,Discrete Mathematics,19,27,46,2026-11-18,Pass,D
+STU1033,Sanya Kapoor,Information Technology,3,CS202,Database Management Systems,13,19,32,2026-11-12,Fail,F
+STU1033,Sanya Kapoor,Information Technology,3,CS203,Operating Systems,,18,,2026-11-14,Fail,F
+STU1033,Sanya Kapoor,Information Technology,3,DS204,Python & Statistical Analytics,11,20,31,2026-11-16,Fail,F
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,17,24,41,2026-11-20,Pass,D
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,MA201,Discrete Mathematics,14,22,36,2026-11-18,Fail,F
+STU1034,Rhea Kulkarni,Electronics & Comm.,4,CS201,Data Structures & Algorithms,15,28,43,2026-11-10,Pass,D
+STU1035,Kavya Singh,Mechanical Eng.,3,MA201,Discrete Mathematics,28,44,72,2026-11-18,Pass,A
+STU1035,Kavya Singh,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,27,45,72,2026-11-20,Pass,A
+STU1035,Kavya Singh,Mechanical Eng.,3,DS204,Python & Statistical Analytics,28,44,72,2026-11-16,Pass,A
+STU1036,Chirag Nair,Computer Science,4,CS201,Data Structures & Algorithms,25,40,65,2026-11-10,Pass,B
+STU1036,Chirag Nair,Computer Science,4,CS202,Database Management Systems,29,45,74,2026-11-12,Pass,A
+STU1036,Chirag Nair,Computer Science,4,MA201,Discrete Mathematics,28,42,70,2026-11-18,Pass,A
+STU1037,Ishita Iyer,Data Science & AI,3,CS201,Data Structures & Algorithms,24,41,65,2026-11-10,Pass,B
+STU1037,Ishita Iyer,Data Science & AI,3,DS204,Python & Statistical Analytics,22,37,59,2026-11-16,Pass,C
+STU1037,Ishita Iyer,Data Science & AI,3,MA201,Discrete Mathematics,22,37,59,2026-11-18,Pass,C
+STU1038,Rohan Rao,Information Technology,4,CS202,Database Management Systems,21,35,56,2026-11-12,Pass,C
+STU1038,Rohan Rao,Information Technology,4,CS203,Operating Systems,25,34,59,2026-11-14,Pass,C
+STU1038,Rohan Rao,Information Technology,4,DS204,Python & Statistical Analytics,25,34,59,2026-11-16,Pass,C
+STU1039,Karan Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,ABS,ABS,ABS,2026-11-20,Absent,ABS
+STU1039,Karan Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,32,43,75,2026-11-18,Pass,A
+STU1039,Karan Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,29,44,73,2026-11-10,Pass,A
+STU1040,Kavya Menon,Mechanical Eng.,4,MA201,Discrete Mathematics,24,39,63,2026-11-18,Pass,B
+STU1040,Kavya Menon,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,31,44,75,2026-11-20,Pass,A
+STU1040,Kavya Menon,Mechanical Eng.,4,DS204,Python & Statistical Analytics,28,39,67,2026-11-16,Pass,B
+STU1041,Utkarsh Rao,Computer Science,3,CS201,Data Structures & Algorithms,28,41,69,2026-11-10,Pass,B
+STU1041,Utkarsh Rao,Computer Science,3,CS202,Database Management Systems,32,43,75,2026-11-12,Pass,A
+STU1041,Utkarsh Rao,Computer Science,3,MA201,Discrete Mathematics,25,41,66,2026-11-18,Pass,B
+STU1042,Mihir Kapoor,Data Science & AI,4,CS201,Data Structures & Algorithms,34,53,87,2026-11-10,Pass,A+
+STU1042,Mihir Kapoor,Data Science & AI,4,DS204,Python & Statistical Analytics,37,54,91,2026-11-16,Pass,A+
+STU1042,Mihir Kapoor,Data Science & AI,4,MA201,Discrete Mathematics,33,50,83,2026-11-18,Pass,A+
+STU1043,Ananya Patel,Information Technology,3,CS202,Database Management Systems,19,30,49,2026-11-12,Pass,D
+STU1043,Ananya Patel,Information Technology,3,CS203,Operating Systems,18,28,46,2026-11-14,Pass,D
+STU1043,Ananya Patel,Information Technology,3,DS204,Python & Statistical Analytics,17,27,44,2026-11-16,Pass,D
+STU1044,Aarav Bhat,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,27,41,68,2026-11-20,Pass,B
+STU1044,Aarav Bhat,Electronics & Comm.,4,MA201,Discrete Mathematics,26,43,69,2026-11-18,Pass,B
+STU1044,Aarav Bhat,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26,43,69,2026-11-10,Pass,B
+STU1045,Pranav Singh,Mechanical Eng.,3,MA201,Discrete Mathematics,24,39,63,2026-11-18,Pass,B
+STU1045,,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,26,40,66,2026-11-20,Pass,B
+STU1045,Pranav Singh,Mechanical Eng.,3,DS204,Python & Statistical Analytics,21,35,56,2026-11-16,Pass,C
+STU1046,Priya Patel,Computer Science,4,CS201,Data Structures & Algorithms,33,48,81,2026-11-10,Pass,A+
+STU1046,Priya Patel,Computer Science,4,CS202,Database Management Systems,31,48,79,2026-11-12,Pass,A
+STU1046,Priya Patel,Computer Science,4,MA201,Discrete Mathematics,33,46,79,2026-11-18,Pass,A
+STU1047,Ishita Tiwari,Data Science & AI,3,CS201,Data Structures & Algorithms,24,41,65,2026-11-10,Pass,B
+STU1047,Ishita Tiwari,Data Science & AI,3,DS204,Python & Statistical Analytics,30,42,72,2026-11-16,Pass,A
+STU1047,Ishita Tiwari,Data Science & AI,3,MA201,Discrete Mathematics,27,-4,22,2026-11-18,Pass,A
+STU1048,Deepika Desai,Information Technology,4,CS202,Database Management Systems,27,42,69,2026-11-12,Pass,B
+STU1048,Deepika Desai,Information Technology,4,CS203,Operating Systems,26,41,67,2026-11-14,Pass,B
+STU1048,Deepika Desai,Information Technology,4,DS204,Python & Statistical Analytics,27,44,71,2026-11-16,Pass,A
+STU1049,Meera Malhotra,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,25,33,58,2026-11-20,Pass,C
+STU1049,Meera Malhotra,Electronics & Comm.,3,MA201,Discrete Mathematics,26,37,63,2026-11-18,Pass,B
+STU1049,Meera Malhotra,Electronics & Comm.,3,CS201,Data Structures & Algorithms,23,36,59,2026-11-10,Pass,C
+STU1050,Jatin Agarwal,Mechanical Eng.,4,MA201,Discrete Mathematics,34,55,89,2026-11-18,Pass,A+
+STU1050,Jatin Agarwal,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,36,57,93,2026-11-20,Pass,A+
+STU1050,Jatin Agarwal,Mechanical Eng.,4,DS204,Python & Statistical Analytics,36,56,92,2026-11-16,Pass,A+
+STU1051,Mihir Singh,Computer Science,3,CS201,Data Structures & Algorithms,34,49,83,2026-11-10,Pass,A+
+STU1051,Mihir Singh,Computer Science,3,CS202,Database Management Systems,34,55,89,2026-11-12,Pass,A+
+STU1051,Mihir Singh,Computer Science,3,MA201,Discrete Mathematics,35,52,87,2026-11-18,Pass,A+
+STU1052,Sneha Verma,Data Science & AI,4,CS201,Data Structures & Algorithms,29,39,68,2026-11-10,Pass,B
+STU1052,Sneha Verma,Data Science & AI,4,DS204,Python & Statistical Analytics,28,46,74,2026-11-16,Pass,A
+STU1052,Sneha Verma,Data Science & AI,4,MA201,Discrete Mathematics,30,40,70,2026-11-18,Pass,A
+STU1053,Priya Nair,Information Technology,3,CS202,Database Management Systems,ABS,ABS,ABS,2026-11-12,Absent,ABS
+STU1053,Priya Nair,Information Technology,3,CS203,Operating Systems,28,41,69,2026-11-14,Pass,B
+STU1053,Priya Nair,Information Technology,3,DS204,Python & Statistical Analytics,26,39,65,2026-11-16,Pass,B
+STU1054,Jatin Tiwari,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,25,39,64,2026-11-20,Pass,B
+STU1054,Jatin Tiwari,Electronics & Comm.,4,MA201,Discrete Mathematics,29,41,70,2026-11-18,Pass,A
+STU1054,Jatin Tiwari,Electronics & Comm.,4,CS201,Data Structures & Algorithms,28,38,66,2026-11-10,Pass,B
+STU1055,Farhan Saxena,Mechanical Eng.,3,MA201,Discrete Mathematics,21,27,48,2026-11-18,Pass,D
+STU1055,Farhan Saxena,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22,35,57,2026-11-20,Pass,C
+STU1055,Farhan Saxena,Mechanical Eng.,3,DS204,Python & Statistical Analytics,19,32,51,2026-11-16,Pass,C
+STU1056,Tanvi Mehta,Computer Science,4,CS201,Data Structures & Algorithms,31,51,82,2026-11-10,Pass,A+
+STU1056,Tanvi Mehta,Computer Science,4,CS202,Database Management Systems,33,50,83,2026-11-12,Pass,A+
+STU1056,Tanvi Mehta,Computer Science,4,MA201,Discrete Mathematics,34,53,87,2026-11-18,Pass,A+
+STU1057,Sanya Menon,Data Science & AI,3,CS201,Data Structures & Algorithms,29,47,76,2026-11-10,Pass,A
+STU1057,Sanya Menon,Data Science & AI,3,DS204,Python & Statistical Analytics,29,42,71,2026-11-16,Pass,A
+STU1057,Sanya Menon,Data Science & AI,3,MA201,Discrete Mathematics,29,40,69,2026-11-18,Pass,B
+STU1058,Farhan Gupta,Information Technology,4,CS202,Database Management Systems,36,51,87,2026-11-12,Pass,A+
+STU1058,Farhan Gupta,Information Technology,4,CS203,Operating Systems,33,53,86,2026-11-14,Pass,A+
+STU1058,Farhan Gupta,Information Technology,4,DS204,Python & Statistical Analytics,30,48,78,2026-11-16,Pass,A
+STU1059,Jatin Sharma,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33,48,81,2026-11-20,Pass,A+
+STU1059,Jatin Sharma,Electronics & Comm.,3,MA201,Discrete Mathematics,34,46,80,2026-11-18,Pass,A+
+STU1059,Jatin Sharma,Electronics & Comm.,3,CS201,Data Structures & Algorithms,34,51,85,2026-11-10,Pass,A+
+STU1060,Ishita Patel,Mechanical Eng.,4,MA201,Discrete Mathematics,29,41,70,2026-11-18,Pass,A
+STU1060,Ishita Patel,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,28,44,72,2026-11-20,Pass,A
+STU1060,Ishita Patel,Mechanical Eng.,4,DS204,Python & Statistical Analytics,28,40,68,2026-11-16,Pass,B
+STU1061,Mihir Pillai,Computer Science,3,CS201,Data Structures & Algorithms,33,52,85,2026-11-10,Pass,A+
+STU1061,Mihir Pillai,Computer Science,3,CS202,Database Management Systems,32,50,82,2026-11-12,Pass,A+
+STU1061,Mihir Pillai,Computer Science,3,MA201,Discrete Mathematics,31,50,81,2026-11-18,Pass,A+
+STU1062,Rohan Iyer,Data Science & AI,4,CS201,Data Structures & Algorithms,33,45,78,2026-11-10,Pass,A
+STU1062,Rohan Iyer,Data Science & AI,4,DS204,Python & Statistical Analytics,30,,,2026-11-16,Pass,A
+STU1062,Rohan Iyer,Data Science & AI,4,MA201,Discrete Mathematics,28,45,73,2026-11-18,Pass,A
+STU1063,Kajal Joshi,Information Technology,3,CS202,Database Management Systems,29,46,75,2026-11-12,Pass,A
+STU1063,Kajal Joshi,Information Technology,3,CS203,Operating Systems,32,51,83,2026-11-14,Pass,A+
+STU1063,Kajal Joshi,Information Technology,3,DS204,Python & Statistical Analytics,31,42,73,2026-11-16,Pass,A
+STU1064,Gaurav Rao,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,33,48,81,2026-11-20,Pass,A+
+STU1064,Gaurav Rao,Electronics & Comm.,4,MA201,Discrete Mathematics,34,51,85,2026-11-18,Pass,A+
+STU1064,Gaurav Rao,Electronics & Comm.,4,CS201,Data Structures & Algorithms,31,46,77,2026-11-10,Pass,A
+STU1065,Nandini Choudhary,Mechanical Eng.,3,MA201,Discrete Mathematics,27,42,69,2026-11-18,Pass,B
+STU1065,Nandini Choudhary,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,26,35,61,2026-11-20,Pass,B
+STU1065,Nandini Choudhary,Mechanical Eng.,3,DS204,Python & Statistical Analytics,24,38,62,2026-11-16,Pass,B
+STU1066,Rhea Rao,Computer Science,4,CS201,Data Structures & Algorithms,24,35,59,2026-11-10,Pass,C
+STU1066,Rhea Rao,Computer Science,4,CS202,Database Management Systems,25,33,58,2026-11-12,Pass,C
+STU1066,Rhea Rao,Computer Science,4,MA201,Discrete Mathematics,25,40,65,2026-11-18,Pass,B
+STU1067,Ishita Nair,Data Science & AI,3,CS201,Data Structures & Algorithms,29,39,68,2026-11-10,Pass,B
+STU1067,Ishita Nair,Data Science & AI,3,DS204,Python & Statistical Analytics,26,35,61,2026-11-16,Pass,B
+STU1067,Ishita Nair,Data Science & AI,3,MA201,Discrete Mathematics,26,37,63,2026-11-18,Pass,B
+STU1068,Sanya Rao,Information Technology,4,CS202,Database Management Systems,ABS,ABS,ABS,2026-11-12,Absent,ABS
+STU1068,Sanya Rao,Information Technology,4,CS203,Operating Systems,37,50,87,2026-11-14,Pass,A+
+STU1068,Sanya Rao,Information Technology,4,DS204,Python & Statistical Analytics,37,60,97,2026-11-16,Pass,A+
+STU1069,Akash Reddy,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33,53,86,2026-11-20,Pass,A+
+STU1069,Akash Reddy,Electronics & Comm.,3,MA201,Discrete Mathematics,35,55,90,2026-11-18,Pass,A+
+STU1069,Akash Reddy,Electronics & Comm.,3,CS201,Data Structures & Algorithms,34,47,81,2026-11-10,Pass,A+
+STU1070,Jatin Malhotra,Mechanical Eng.,4,MA201,Discrete Mathematics,27,45,72,2026-11-18,Pass,A
+STU1070,Jatin Malhotra,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,29,44,73,2026-11-20,Pass,A
+STU1070,Jatin Malhotra,Mechanical Eng.,4,DS204,Python & Statistical Analytics,29,44,73,2026-11-16,Pass,A
+STU1071,Arjun Kulkarni,Computer Science,3,CS201,Data Structures & Algorithms,32,48,80,2026-11-10,Pass,A+
+STU1071,Arjun Kulkarni,Computer Science,3,CS202,Database Management Systems,33,47,80,2026-11-12,Pass,A+
+STU1071,Arjun Kulkarni,Computer Science,3,MA201,Discrete Mathematics,33,50,83,2026-11-18,Pass,A+
+STU1072,Utkarsh Das,Data Science & AI,4,CS201,Data Structures & Algorithms,26,44,70,2026-11-10,Pass,A
+STU1072,Utkarsh Das,Data Science & AI,4,DS204,Python & Statistical Analytics,30,42,72,2026-11-16,Pass,A
+STU1072,Utkarsh Das,Data Science & AI,4,MA201,Discrete Mathematics,30,44,74,2026-11-18,Pass,A
+STU1073,Esha Nair,Information Technology,3,CS202,Database Management Systems,18,33,51,2026-11-12,Pass,C
+STU1073,Esha Nair,Information Technology,3,CS203,Operating Systems,21,32,53,2026-11-14,Pass,C
+STU1073,Esha Nair,Information Technology,3,DS204,Python & Statistical Analytics,21,34,55,2026-11-16,Pass,C
+STU1074,Mihir Joshi,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,29,41,70,2026-11-20,Pass,A
+STU1074,Mihir Joshi,Electronics & Comm.,4,MA201,Discrete Mathematics,30,44,74,2026-11-18,Pass,A
+STU1074,Mihir Joshi,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26,41,67,2026-11-10,Pass,B
+STU1075,Sneha Pillai,Mechanical Eng.,3,MA201,Discrete Mathematics,35,54,89,2026-11-18,Pass,A+
+STU1075,Sneha Pillai,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,36,57,93,2026-11-20,Pass,A+
+STU1075,Sneha Pillai,Mechanical Eng.,3,DS204,Python & Statistical Analytics,35,55,90,2026-11-16,Pass,A+
+STU1076,Diya Verma,Computer Science,4,CS201,Data Structures & Algorithms,24,36,60,2026-11-10,Pass,B
+STU1076,Diya Verma,Computer Science,4,CS202,Database Management Systems,27,42,69,2026-11-12,Pass,B
+STU1076,Diya Verma,Computer Science,4,MA201,Discrete Mathematics,26,38,64,2026-11-18,Pass,B
+STU1077,Chirag Malhotra,Data Science & AI,3,CS201,Data Structures & Algorithms,24,33,57,2026-11-10,Pass,C
+STU1077,Chirag Malhotra,Data Science & AI,3,DS204,Python & Statistical Analytics,21,31,52,2026-11-16,Pass,C
+STU1077,Chirag Malhotra,Data Science & AI,3,MA201,Discrete Mathematics,22,29,51,2026-11-18,Pass,C
+STU1078,Varun Gupta,Information Technology,4,CS202,Database Management Systems,32,47,79,2026-11-12,Pass,A
+STU1078,Varun Gupta,Information Technology,4,CS203,Operating Systems,34,49,83,2026-11-14,Pass,A+
+STU1078,Varun Gupta,Information Technology,4,DS204,Python & Statistical Analytics,37,52,89,2026-11-16,Pass,A+
+STU1079,Dev Reddy,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,26,43,69,2026-11-20,Pass,B
+STU1079,Dev Reddy,Electronics & Comm.,3,MA201,Discrete Mathematics,23,38,61,2026-11-18,Pass,B
+STU1079,Dev Reddy,Electronics & Comm.,3,CS201,Data Structures & Algorithms,27,40,67,2026-11-10,Pass,B
+STU1080,Harsh Choudhary,Mechanical Eng.,4,MA201,Discrete Mathematics,24,35,59,2026-11-18,Pass,C
+STU1080,Harsh Choudhary,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,25,36,61,2026-11-20,Pass,B
+STU1080,Harsh Choudhary,Mechanical Eng.,4,DS204,Python & Statistical Analytics,26,38,64,2026-11-16,Pass,B
+STU1081,Gaurav Das,Computer Science,3,CS201,Data Structures & Algorithms,24,39,63,2026-11-10,Pass,B
+STU1081,Gaurav Das,Computer Science,3,CS202,Database Management Systems,27,37,64,2026-11-12,Pass,B
+STU1081,Gaurav Das,Computer Science,3,MA201,Discrete Mathematics,27,36,63,2026-11-18,Pass,B
+STU1082,Ananya Das,Data Science & AI,4,CS201,Data Structures & Algorithms,31,45,76,2026-11-10,Pass,A
+STU1082,Ananya Das,Data Science & AI,4,DS204,Python & Statistical Analytics,30,44,74,2026-11-16,Pass,A
+STU1082,Ananya Das,Data Science & AI,4,MA201,Discrete Mathematics,ABS,ABS,ABS,2026-11-18,Absent,ABS
+STU1083,Sneha Iyer,Information Technology,3,CS202,Database Management Systems,27,38,65,2026-11-12,Pass,B
+STU1083,Sneha Iyer,Information Technology,3,CS203,Operating Systems,25,33,58,2026-11-14,Pass,C
+STU1083,Sneha Iyer,Information Technology,3,DS204,Python & Statistical Analytics,27,39,66,2026-11-16,Pass,B
+STU1084,Siddharth Sharma,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,25,41,66,2026-11-20,Pass,B
+STU1084,Siddharth Sharma,Electronics & Comm.,4,MA201,Discrete Mathematics,25,38,63,2026-11-18,Pass,B
+STU1084,Siddharth Sharma,Electronics & Comm.,4,CS201,Data Structures & Algorithms,26,41,67,2026-11-10,Pass,B
+STU1085,Sanya Reddy,Mechanical Eng.,3,MA201,Discrete Mathematics,25,39,64,2026-11-18,Pass,B
+STU1085,Sanya Reddy,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,24,39,63,2026-11-20,Pass,B
+STU1085,Sanya Reddy,Mechanical Eng.,3,DS204,Python & Statistical Analytics,24,40,64,2026-11-16,Pass,B
+STU1086,Siddharth Bhat,Computer Science,4,CS201,Data Structures & Algorithms,32,46,78,2026-11-10,Pass,A
+STU1086,Siddharth Bhat,Computer Science,4,CS202,Database Management Systems,32,50,82,2026-11-12,Pass,A+
+STU1086,Siddharth Bhat,Computer Science,4,MA201,Discrete Mathematics,31,49,80,2026-11-18,Pass,A+
+STU1087,Rhea Joshi,Data Science & AI,3,CS201,Data Structures & Algorithms,28,42,70,2026-11-10,Pass,A
+STU1087,Rhea Joshi,Data Science & AI,3,DS204,Python & Statistical Analytics,31,43,74,2026-11-16,Pass,A
+STU1087,Rhea Joshi,Data Science & AI,3,MA201,Discrete Mathematics,27,42,69,2026-11-18,Pass,B
+STU1088,Rhea Agarwal,Information Technology,4,CS202,Database Management Systems,17,27,44,2026-11-12,Pass,D
+STU1088,Rhea Agarwal,Information Technology,4,CS203,Operating Systems,19,25,44,2026-11-14,Pass,D
+STU1088,Rhea Agarwal,Information Technology,4,DS204,Python & Statistical Analytics,18,25,43,2026-11-16,Pass,D
+STU1089,Ananya Singh,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,28,41,69,2026-11-20,Pass,B
+STU1089,Ananya Singh,Electronics & Comm.,3,MA201,Discrete Mathematics,33,47,80,2026-11-18,Pass,A+
+STU1089,Ananya Singh,Electronics & Comm.,3,CS201,Data Structures & Algorithms,31,46,77,2026-11-10,Pass,A
+STU1090,Omkar Iyer,Mechanical Eng.,4,MA201,Discrete Mathematics,30,45,75,2026-11-18,Pass,A
+STU1090,Omkar Iyer,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,32,51,83,2026-11-20,Pass,A+
+STU1090,Omkar Iyer,Mechanical Eng.,4,DS204,Python & Statistical Analytics,33,49,82,2026-11-16,Pass,A+
+STU1091,Yash Kulkarni,Computer Science,3,CS201,Data Structures & Algorithms,22,38,60,2026-11-10,Pass,B
+STU1091,Yash Kulkarni,Computer Science,3,CS202,Database Management Systems,25,35,60,2026-11-12,Pass,B
+STU1091,Yash Kulkarni,Computer Science,3,MA201,Discrete Mathematics,22,38,60,2026-11-18,Pass,B
+STU1092,Aarav Iyer,Data Science & AI,4,CS201,Data Structures & Algorithms,24,36,60,2026-11-10,Pass,B
+STU1092,Aarav Iyer,Data Science & AI,4,DS204,Python & Statistical Analytics,26,36,62,2026-11-16,Pass,B
+STU1092,Aarav Iyer,Data Science & AI,4,MA201,Discrete Mathematics,23,39,62,2026-11-18,Pass,B
+STU1093,Karan Menon,Information Technology,3,CS202,Database Management Systems,19,32,51,2026-11-12,Pass,C
+STU1093,Karan Menon,Information Technology,3,CS203,Operating Systems,20,30,50,2026-11-14,Pass,C
+STU1093,Karan Menon,Information Technology,3,DS204,Python & Statistical Analytics,19,32,51,2026-11-16,Pass,C
+STU1094,Kajal Saxena,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,28,42,70,2026-11-20,Pass,A
+STU1094,Kajal Saxena,Electronics & Comm.,4,MA201,Discrete Mathematics,29,42,71,2026-11-18,Pass,A
+STU1094,Kajal Saxena,Electronics & Comm.,4,CS201,Data Structures & Algorithms,28,40,68,2026-11-10,Pass,B
+STU1095,Varun Choudhary,Mechanical Eng.,3,MA201,Discrete Mathematics,24,37,61,2026-11-18,Pass,B
+STU1095,Varun Choudhary,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22,34,56,2026-11-20,Pass,C
+STU1095,Varun Choudhary,Mechanical Eng.,3,DS204,Python & Statistical Analytics,25,35,60,2026-11-16,Pass,B
+STU1096,Akash Iyer,Computer Science,4,CS201,Data Structures & Algorithms,31,46,77,2026-11-10,Pass,A
+STU1096,Akash Iyer,Computer Science,4,CS202,Database Management Systems,29,41,70,2026-11-12,Pass,A
+STU1096,Akash Iyer,Computer Science,4,MA201,Discrete Mathematics,29,49,78,2026-11-18,Pass,A
+STU1097,Tanvi Singh,Data Science & AI,3,CS201,Data Structures & Algorithms,29,40,69,2026-11-10,Pass,B
+STU1097,Tanvi Singh,Data Science & AI,3,DS204,Python & Statistical Analytics,ABS,ABS,ABS,2026-11-16,Absent,ABS
+STU1097,Tanvi Singh,Data Science & AI,3,MA201,Discrete Mathematics,28,42,70,2026-11-18,Pass,A
+STU1098,Kabir Rao,Information Technology,4,CS202,Database Management Systems,26,39,65,2026-11-12,Pass,B
+STU1098,Kabir Rao,Information Technology,4,CS203,Operating Systems,26,40,66,2026-11-14,Pass,B
+STU1098,Kabir Rao,Information Technology,4,DS204,Python & Statistical Analytics,27,39,66,2026-11-16,Pass,B
+STU1099,Aarav Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,33,49,82,2026-11-20,Pass,A+
+STU1099,Aarav Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,32,50,82,2026-11-18,Pass,A+
+STU1099,Aarav Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,35,47,82,2026-11-10,Pass,A+
+STU1100,Arjun Gupta,Mechanical Eng.,4,MA201,Discrete Mathematics,36,49,85,2026-11-18,Pass,A+
+STU1100,Arjun Gupta,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,34,50,84,2026-11-20,Pass,A+
+STU1100,Arjun Gupta,Mechanical Eng.,4,DS204,Python & Statistical Analytics,33,48,81,2026-11-16,Pass,A+
+STU1101,Gaurav Patel,Computer Science,3,CS201,Data Structures & Algorithms,29,49,78,2026-11-10,Pass,A
+STU1101,Gaurav Patel,Computer Science,3,CS202,Database Management Systems,30,42,72,2026-11-12,Pass,A
+STU1101,Gaurav Patel,Computer Science,3,MA201,Discrete Mathematics,28,42,70,2026-11-18,Pass,A
+STU1102,Lakshya Reddy,Data Science & AI,4,CS201,Data Structures & Algorithms,26,34,60,2026-11-10,Pass,B
+STU1102,Lakshya Reddy,Data Science & AI,4,DS204,Python & Statistical Analytics,25,41,66,2026-11-16,Pass,B
+STU1102,Lakshya Reddy,Data Science & AI,4,MA201,Discrete Mathematics,26,41,67,2026-11-18,Pass,B
+STU1103,Arjun Menon,Information Technology,3,CS202,Database Management Systems,29,43,72,2026-11-12,Pass,A
+STU1103,Arjun Menon,Information Technology,3,CS203,Operating Systems,24,40,64,2026-11-14,Pass,B
+STU1103,Arjun Menon,Information Technology,3,DS204,Python & Statistical Analytics,30,40,70,2026-11-16,Pass,A
+STU1104,Ananya Menon,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,33,48,81,2026-11-20,Pass,A+
+STU1104,Ananya Menon,Electronics & Comm.,4,MA201,Discrete Mathematics,35,49,84,2026-11-18,Pass,A+
+STU1104,Ananya Menon,Electronics & Comm.,4,CS201,Data Structures & Algorithms,32,45,77,2026-11-10,Pass,A
+STU1105,Rohan Mehta,Mechanical Eng.,3,MA201,Discrete Mathematics,25,41,66,2026-11-18,Pass,B
+STU1105,Rohan Mehta,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,28,38,66,2026-11-20,Pass,B
+STU1105,Rohan Mehta,Mechanical Eng.,3,DS204,Python & Statistical Analytics,31,45,76,2026-11-16,Pass,A
+STU1106,Sanya Pillai,Computer Science,4,CS201,Data Structures & Algorithms,31,44,75,2026-11-10,Pass,A
+STU1106,Sanya Pillai,Computer Science,4,CS202,Database Management Systems,32,45,77,2026-11-12,Pass,A
+STU1106,Sanya Pillai,Computer Science,4,MA201,Discrete Mathematics,31,47,78,2026-11-18,Pass,A
+STU1107,Nandini Nair,Data Science & AI,3,CS201,Data Structures & Algorithms,20,34,54,2026-11-10,Pass,C
+STU1107,Nandini Nair,Data Science & AI,3,DS204,Python & Statistical Analytics,20,35,55,2026-11-16,Pass,C
+STU1107,Nandini Nair,Data Science & AI,3,MA201,Discrete Mathematics,24,34,58,2026-11-18,Pass,C
+STU1108,Rohan Saxena,Information Technology,4,CS202,Database Management Systems,31,48,79,2026-11-12,Pass,A
+STU1108,Rohan Saxena,Information Technology,4,CS203,Operating Systems,33,48,81,2026-11-14,Pass,A+
+STU1108,Rohan Saxena,Information Technology,4,DS204,Python & Statistical Analytics,30,47,77,2026-11-16,Pass,A
+STU1109,Farhan Desai,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,35,57,92,2026-11-20,Pass,A+
+STU1109,Farhan Desai,Electronics & Comm.,3,MA201,Discrete Mathematics,34,56,90,2026-11-18,Pass,A+
+STU1109,Farhan Desai,Electronics & Comm.,3,CS201,Data Structures & Algorithms,40,58,98,2026-11-10,Pass,A+
+STU1110,Rohan Choudhary,Mechanical Eng.,4,MA201,Discrete Mathematics,37,52,89,2026-11-18,Pass,A+
+STU1110,Rohan Choudhary,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,40,55,95,2026-11-20,Pass,A+
+STU1110,Rohan Choudhary,Mechanical Eng.,4,DS204,Python & Statistical Analytics,37,51,88,2026-11-16,Pass,A+
+STU1111,Siddharth Gupta,Computer Science,3,CS201,Data Structures & Algorithms,29,46,75,2026-11-10,Pass,A
+STU1111,Siddharth Gupta,Computer Science,3,CS202,Database Management Systems,28,44,72,2026-11-12,Pass,A
+STU1111,Siddharth Gupta,Computer Science,3,MA201,Discrete Mathematics,29,48,77,2026-11-18,Pass,A
+STU1112,Chirag Agarwal,Data Science & AI,4,CS201,Data Structures & Algorithms,29,46,75,2026-11-10,Pass,A
+STU1112,Chirag Agarwal,Data Science & AI,4,DS204,Python & Statistical Analytics,30,45,75,2026-11-16,Pass,A
+STU1112,Chirag Agarwal,Data Science & AI,4,MA201,Discrete Mathematics,31,43,74,2026-11-18,Pass,A
+STU1113,Chirag Rao,Information Technology,3,CS202,Database Management Systems,29,41,70,2026-11-12,Pass,A
+STU1113,Chirag Rao,Information Technology,3,CS203,Operating Systems,24,37,61,2026-11-14,Pass,B
+STU1113,Chirag Rao,Information Technology,3,DS204,Python & Statistical Analytics,25,40,65,2026-11-16,Pass,B
+STU1114,Sneha Desai,Electronics & Comm.,4,EC205,Digital Logic & Microprocessors,32,46,78,2026-11-20,Pass,A
+STU1114,Sneha Desai,Electronics & Comm.,4,MA201,Discrete Mathematics,33,49,82,2026-11-18,Pass,A+
+STU1114,Sneha Desai,Electronics & Comm.,4,CS201,Data Structures & Algorithms,31,44,75,2026-11-10,Pass,A
+STU1115,Arjun Bose,Mechanical Eng.,3,MA201,Discrete Mathematics,24,36,60,2026-11-18,Pass,B
+STU1115,Arjun Bose,Mechanical Eng.,3,EC205,Digital Logic & Microprocessors,22,34,56,2026-11-20,Pass,C
+STU1115,Arjun Bose,Mechanical Eng.,3,DS204,Python & Statistical Analytics,27,36,63,2026-11-16,Pass,B
+STU1116,Aditi Bhat,Computer Science,4,CS201,Data Structures & Algorithms,32,47,79,2026-11-10,Pass,A
+STU1116,Aditi Bhat,Computer Science,4,CS202,Database Management Systems,31,43,74,2026-11-12,Pass,A
+STU1116,Aditi Bhat,Computer Science,4,MA201,Discrete Mathematics,30,44,74,2026-11-18,Pass,A
+STU1117,Ishita Gupta,Data Science & AI,3,CS201,Data Structures & Algorithms,33,48,81,2026-11-10,Pass,A+
+STU1117,Ishita Gupta,Data Science & AI,3,DS204,Python & Statistical Analytics,33,51,84,2026-11-16,Pass,A+
+STU1117,Ishita Gupta,Data Science & AI,3,MA201,Discrete Mathematics,32,45,77,2026-11-18,Pass,A
+STU1118,Nandini Kulkarni,Information Technology,4,CS202,Database Management Systems,23,34,57,2026-11-12,Pass,C
+STU1118,Nandini Kulkarni,Information Technology,4,CS203,Operating Systems,20,31,51,2026-11-14,Pass,C
+STU1118,Nandini Kulkarni,Information Technology,4,DS204,Python & Statistical Analytics,21,30,51,2026-11-16,Pass,C
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,EC205,Digital Logic & Microprocessors,26,36,62,2026-11-20,Pass,B
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,MA201,Discrete Mathematics,25,41,66,2026-11-18,Pass,B
+STU1119,Omkar Kulkarni,Electronics & Comm.,3,CS201,Data Structures & Algorithms,27,37,64,2026-11-10,Pass,B
+STU1120,Gaurav Bose,Mechanical Eng.,4,MA201,Discrete Mathematics,27,42,69,2026-11-18,Pass,B
+STU1120,Gaurav Bose,Mechanical Eng.,4,EC205,Digital Logic & Microprocessors,31,44,75,2026-11-20,Pass,A
+STU1120,Gaurav Bose,Mechanical Eng.,4,DS204,Python & Statistical Analytics,24,41,65,2026-11-16,Pass,B
+STU1050,Jatin Agarwal,Computer Science,4,SUB999,Unknown Elective,30,45,75,2026-11-22,Pass,A
+STU1002,Kavya Bhat,Data Science & AI,4,CS201,Data Structures & Algorithms,38,56,94,2026-11-10,Pass,A+
+STU1016,Deepika Sharma,Computer Science,4,CS201,Data Structures & Algorithms,22,33,55,2026-11-10,Pass,C
+STU1037,Ishita Iyer,Data Science & AI,3,MA201,Discrete Mathematics,22,37,59,2026-11-18,Pass,C
+STU1059,Jatin Sharma,Electronics & Comm.,3,MA201,Discrete Mathematics,34,46,80,2026-11-18,Pass,A+
+STU1077,Chirag Malhotra,Data Science & AI,3,MA201,Discrete Mathematics,22,29,51,2026-11-18,Pass,C

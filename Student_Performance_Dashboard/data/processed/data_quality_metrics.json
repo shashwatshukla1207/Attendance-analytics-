@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-11-27 08:37:50",
+  "engine": "python-stdlib-csv",
+  "raw_marks_rows": 366,
+  "raw_attendance_rows": 364,
+  "marks_duplicates_removed": 5,
+  "attendance_duplicates_removed": 4,
+  "inconsistent_student_ids_normalized": 3,
+  "missing_student_names_recovered": 2,
+  "missing_marks_rows": 3,
+  "absent_exam_rows": 8,
+  "invalid_subject_rows_excluded": 1,
+  "invalid_marks_rows_excluded": 2,
+  "missing_attendance_rows": 1,
+  "invalid_attendance_rows_corrected_or_flagged": 2,
+  "attendance_pct_recalculated": 1,
+  "excluded_records_log": [
+    "Attendance row 73 (STU1025, MA201): Flagged invalid Total=40.0, Attended=48.0.",
+    "Attendance row 122 (STU1041, CS202): Flagged invalid Total=0.0, Attended=0.0.",
+    "Marks row 89 (STU1030, EC205): Excluded out-of-range marks (Internal=46.0, External=22.0).",
+    "Marks row 141 (STU1047, MA201): Excluded out-of-range marks (Internal=27.0, External=-4.0).",
+    "Marks row 361 (STU1050, SUB999): Excluded invalid Subject_ID."
+  ],
+  "cleaned_rows": 358,
+  "validation_status": "PASSED \u2014 Ready for SQL & Power BI Ingestion"
+}

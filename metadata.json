@@ -1,0 +1,6 @@
+{
+  "name": "StudentIQ Analytics",
+  "description": "Academic Intelligence Platform for student performance, attendance analytics, and cohort insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #09090b;
+    --bg-secondary: #101114;
+    --bg-sidebar: #0b0c0f;
+    --bg-card: #141519;
+    --bg-elevated: #1c1e24;
+    --text-primary: #f8fafc;
+    --text-secondary: #a1a1aa;
+    --text-muted: #71717a;
+    --accent-blue: #3b82f6;
+    --accent-cyan: #22d3ee;
+    --accent-purple: #a78bfa;
+    --accent-emerald: #34d399;
+    --accent-amber: #f59e0b;
+    --accent-red: #f87171;
+  }
+
+  html {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #09090b;
+    color: #f8fafc;
+    color-scheme: dark;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-family: "Manrope", "Inter", sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural grid and deep obsidian black-grey ambient lighting */
+.studentiq-backdrop {
+  background-color: #09090b;
+  background-image:
+    radial-gradient(ellipse 68% 45% at 16% -6%, rgba(255, 255, 255, 0.045) 0%, transparent 66%),
+    radial-gradient(ellipse 55% 42% at 86% 6%, rgba(161, 161, 170, 0.04) 0%, transparent 64%),
+    radial-gradient(ellipse 52% 45% at 50% 100%, rgba(24, 24, 27, 0.92) 0%, transparent 78%),
+    linear-gradient(180deg, #09090b 0%, #111216 100%);
+}
+
+.studentiq-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 20%, #000 35%, transparent 100%);
+}
+
+/* Premium black-grey glassmorphism surface */
+.glass-card {
+  background: linear-gradient(180deg, rgba(22, 23, 28, 0.84) 0%, rgba(15, 16, 20, 0.90) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow:
+    0 12px 32px -14px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.045);
+  transition:
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-interactive:hover {
+  border-color: rgba(255, 255, 255, 0.14);
+  background: linear-gradient(180deg, rgba(29, 31, 38, 0.9) 0%, rgba(20, 21, 26, 0.94) 100%);
+  box-shadow:
+    0 18px 38px -14px rgba(0, 0, 0, 0.92),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.075);
+  transform: translateY(-2px);
+}
+
+.glass-elevated {
+  background: rgba(26, 28, 34, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 22px 48px -12px rgba(0, 0, 0, 0.9);
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glass-card,
+  .glass-card-interactive:hover {
+    transition: none;
+    transform: none;
+  }
+}

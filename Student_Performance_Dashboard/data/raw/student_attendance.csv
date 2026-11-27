@@ -1,0 +1,365 @@
+Student_ID,Subject_ID,Subject_Name,Total_Classes,Attended_Classes,Attendance_Percentage
+STU1001,CS201,Data Structures & Algorithms,40,28,70.00
+STU1001,CS202,Database Management Systems,40,28,70.00
+STU1001,MA201,Discrete Mathematics,40,28,70.00
+STU1002,CS201,Data Structures & Algorithms,44,31,70.45
+STU1002,DS204,Python & Statistical Analytics,44,31,70.45
+STU1002,MA201,Discrete Mathematics,44,31,70.45
+STU1003,CS202,Database Management Systems,40,28,70.00
+STU1003,CS203,Operating Systems,40,28,70.00
+STU1003,DS204,Python & Statistical Analytics,40,28,70.00
+STU1004,EC205,Digital Logic & Microprocessors,44,31,70.45
+STU1004,MA201,Discrete Mathematics,44,31,70.45
+STU1004,CS201,Data Structures & Algorithms,44,31,70.45
+STU1005,MA201,Discrete Mathematics,40,28,70.00
+STU1005,EC205,Digital Logic & Microprocessors,40,28,70.00
+STU1005,DS204,Python & Statistical Analytics,40,28,70.00
+STU1006,CS201,Data Structures & Algorithms,44,31,70.45
+STU1006,CS202,Database Management Systems,44,31,70.45
+STU1006,MA201,Discrete Mathematics,44,31,70.45
+STU1007,CS201,Data Structures & Algorithms,40,25,62.50
+STU1007,DS204,Python & Statistical Analytics,40,26,65.00
+ stu1007 ,MA201,Discrete Mathematics,40,24,60.00
+STU1008,CS202,Database Management Systems,44,30,68.18
+STU1008,CS203,Operating Systems,44,33,75.00
+STU1008,DS204,Python & Statistical Analytics,44,32,72.73
+STU1009,EC205,Digital Logic & Microprocessors,40,25,62.50
+STU1009,MA201,Discrete Mathematics,40,25,62.50
+STU1009,CS201,Data Structures & Algorithms,40,24,60.00
+STU1010,MA201,Discrete Mathematics,44,25,56.82
+STU1010,EC205,Digital Logic & Microprocessors,44,24,54.55
+STU1010,DS204,Python & Statistical Analytics,44,25,56.82
+STU1011,CS201,Data Structures & Algorithms,40,29,72.50
+STU1011,CS202,Database Management Systems,40,26,65.00
+STU1011,MA201,Discrete Mathematics,40,28,70.00
+STU1012,CS201,Data Structures & Algorithms,44,29,65.91
+STU1012,DS204,Python & Statistical Analytics,44,28,63.64
+STU1012,MA201,Discrete Mathematics,44,,65.91
+STU1013,CS202,Database Management Systems,40,26,65.00
+STU1013,CS203,Operating Systems,40,27,67.50
+STU1013,DS204,Python & Statistical Analytics,40,27,67.50
+STU1014,EC205,Digital Logic & Microprocessors,44,28,63.64
+STU1014,MA201,Discrete Mathematics,44,30,68.18
+STU1014,CS201,Data Structures & Algorithms,44,29,65.91
+STU1015,MA201,Discrete Mathematics,40,23,57.50
+STU1015,EC205,Digital Logic & Microprocessors,40,25,62.50
+STU1015,DS204,Python & Statistical Analytics,40,23,57.50
+STU1016,CS201,Data Structures & Algorithms,44,26,59.09
+STU1016,CS202,Database Management Systems,44,24,54.55
+STU1016,MA201,Discrete Mathematics,44,25,56.82
+STU1017,CS201,Data Structures & Algorithms,40,27,67.50
+STU1017,DS204,Python & Statistical Analytics,40,28,70.00
+STU1017,MA201,Discrete Mathematics,40,28,70.00
+STU1018,CS202,Database Management Systems,44,32,72.73
+STU1018,CS203,Operating Systems,44,31,70.45
+STU1018,DS204,Python & Statistical Analytics,44,31,70.45
+STU1019,EC205,Digital Logic & Microprocessors,40,26,65.00
+STU1019,MA201,Discrete Mathematics,40,25,62.50
+STU1019,CS201,Data Structures & Algorithms,40,26,65.00
+STU1020,MA201,Discrete Mathematics,44,24,54.55
+STU1020,EC205,Digital Logic & Microprocessors,44,23,52.27
+STU1020,DS204,Python & Statistical Analytics,44,25,56.82
+STU1021,CS201,Data Structures & Algorithms,40,26,65.00
+STU1021,CS202,Database Management Systems,40,25,62.50
+STU1021,MA201,Discrete Mathematics,40,27,67.50
+STU1022,CS201,Data Structures & Algorithms,44,28,63.64
+STU1022,DS204,Python & Statistical Analytics,44,28,63.64
+STU1022,MA201,Discrete Mathematics,44,29,65.91
+STU1023,CS202,Database Management Systems,40,32,80.00
+STU1023,CS203,Operating Systems,40,33,82.50
+STU1023,DS204,Python & Statistical Analytics,40,32,80.00
+STU1024,EC205,Digital Logic & Microprocessors,44,35,79.55
+STU1024,MA201,Discrete Mathematics,44,36,81.82
+STU1024,CS201,Data Structures & Algorithms,44,37,84.09
+STU1025,MA201,Discrete Mathematics,40,48,65.00
+STU1025,EC205,Digital Logic & Microprocessors,40,29,72.50
+STU1025,DS204,Python & Statistical Analytics,40,28,70.00
+STU1026,CS201,Data Structures & Algorithms,44,37,84.09
+STU1026,CS202,Database Management Systems,44,36,81.82
+STU1026,MA201,Discrete Mathematics,44,37,84.09
+STU1027,CS201,Data Structures & Algorithms,40,33,82.50
+STU1027,DS204,Python & Statistical Analytics,40,33,82.50
+STU1027,MA201,Discrete Mathematics,40,33,82.50
+STU1028,CS202,Database Management Systems,44,31,70.45
+STU1028,CS203,Operating Systems,44,33,75.00
+STU1028,DS204,Python & Statistical Analytics,44,32,72.73
+STU1029,EC205,Digital Logic & Microprocessors,40,32,80.00
+STU1029,MA201,Discrete Mathematics,40,31,77.50
+STU1029,CS201,Data Structures & Algorithms,40,31,77.50
+STU1030,MA201,Discrete Mathematics,44,35,79.55
+STU1030,EC205,Digital Logic & Microprocessors,44,36,81.82
+STU1030,DS204,Python & Statistical Analytics,44,35,79.55
+STU1031,CS201,Data Structures & Algorithms,40,29,72.50
+STU1031,CS202,Database Management Systems,40,28,70.00
+STU1031,MA201,Discrete Mathematics,40,29,72.50
+STU1032,CS201,Data Structures & Algorithms,44,31,70.45
+STU1032,DS204,Python & Statistical Analytics,44,32,72.73
+STU1032,MA201,Discrete Mathematics,44,33,75.00
+STU1033,CS202,Database Management Systems,40,29,72.50
+STU1033,CS203,Operating Systems,40,29,72.50
+STU1033,DS204,Python & Statistical Analytics,40,29,72.50
+STU1034,EC205,Digital Logic & Microprocessors,44,38,86.36
+STU1034,MA201,Discrete Mathematics,44,38,86.36
+STU1034,CS201,Data Structures & Algorithms,44,36,81.82
+STU1035,MA201,Discrete Mathematics,40,36,90.00
+STU1035,EC205,Digital Logic & Microprocessors,40,37,92.50
+STU1035,DS204,Python & Statistical Analytics,40,35,87.50
+STU1036,CS201,Data Structures & Algorithms,44,35,79.55
+STU1036,CS202,Database Management Systems,44,37,84.09
+STU1036,MA201,Discrete Mathematics,44,37,84.09
+STU1037,CS201,Data Structures & Algorithms,40,39,97.50
+STU1037,DS204,Python & Statistical Analytics,40,39,97.50
+STU1037,MA201,Discrete Mathematics,40,38,95.00
+STU1038,CS202,Database Management Systems,44,37,84.09
+STU1038,CS203,Operating Systems,44,37,84.09
+STU1038,DS204,Python & Statistical Analytics,44,38,86.36
+STU1039,EC205,Digital Logic & Microprocessors,40,33,82.50
+STU1039,MA201,Discrete Mathematics,40,32,80.00
+STU1039,CS201,Data Structures & Algorithms,40,35,87.50
+STU1040,MA201,Discrete Mathematics,44,37,84.09
+STU1040,EC205,Digital Logic & Microprocessors,44,38,86.36
+STU1040,DS204,Python & Statistical Analytics,44,38,86.36
+STU1041,CS201,Data Structures & Algorithms,40,40,100.00
+STU1041,CS202,Database Management Systems,0,0,0.00
+STU1041,MA201,Discrete Mathematics,40,40,100.00
+STU1042,CS201,Data Structures & Algorithms,44,36,81.82
+STU1042,DS204,Python & Statistical Analytics,44,34,77.27
+STU1042,MA201,Discrete Mathematics,44,35,79.55
+STU1043,CS202,Database Management Systems,40,34,85.00
+STU1043,CS203,Operating Systems,40,35,87.50
+STU1043,DS204,Python & Statistical Analytics,40,37,92.50
+STU1044,EC205,Digital Logic & Microprocessors,44,37,84.09
+STU1044,MA201,Discrete Mathematics,44,38,86.36
+STU1044,CS201,Data Structures & Algorithms,44,35,79.55
+STU1045,MA201,Discrete Mathematics,40,35,87.50
+STU1045,EC205,Digital Logic & Microprocessors,40,35,87.50
+STU1045,DS204,Python & Statistical Analytics,40,34,85.00
+STU1046,CS201,Data Structures & Algorithms,44,40,90.91
+STU1046,CS202,Database Management Systems,44,38,86.36
+STU1046,MA201,Discrete Mathematics,44,38,86.36
+STU1047,CS201,Data Structures & Algorithms,40,34,85.00
+STU1047,DS204,Python & Statistical Analytics,40,36,90.00
+STU1047,MA201,Discrete Mathematics,40,37,92.50
+STU1048,CS202,Database Management Systems,44,36,81.82
+STU1048,CS203,Operating Systems,44,38,86.36
+STU1048,DS204,Python & Statistical Analytics,44,38,86.36
+STU1049,EC205,Digital Logic & Microprocessors,40,32,80.00
+STU1049,MA201,Discrete Mathematics,40,34,85.00
+STU1049,CS201,Data Structures & Algorithms,40,32,80.00
+STU1050,MA201,Discrete Mathematics,44,37,84.09
+STU1050,EC205,Digital Logic & Microprocessors,44,36,81.82
+STU1050,DS204,Python & Statistical Analytics,44,37,84.09
+STU1051,CS201,Data Structures & Algorithms,40,36,90.00
+STU1051,CS202,Database Management Systems,40,38,95.00
+STU1051,MA201,Discrete Mathematics,40,37,92.50
+STU1052,CS201,Data Structures & Algorithms,44,40,90.91
+STU1052,DS204,Python & Statistical Analytics,44,39,88.64
+STU1052,MA201,Discrete Mathematics,44,41,93.18
+STU1053,CS202,Database Management Systems,40,34,85.00
+STU1053,CS203,Operating Systems,40,37,92.50
+STU1053,DS204,Python & Statistical Analytics,40,35,87.50
+STU1054,EC205,Digital Logic & Microprocessors,44,41,93.18
+STU1054,MA201,Discrete Mathematics,44,42,99.90
+STU1054,CS201,Data Structures & Algorithms,44,42,95.45
+STU1055,MA201,Discrete Mathematics,40,37,92.50
+STU1055,EC205,Digital Logic & Microprocessors,40,35,87.50
+STU1055,DS204,Python & Statistical Analytics,40,37,92.50
+STU1056,CS201,Data Structures & Algorithms,44,42,95.45
+STU1056,CS202,Database Management Systems,44,42,95.45
+STU1056,MA201,Discrete Mathematics,44,40,90.91
+STU1057,CS201,Data Structures & Algorithms,40,34,85.00
+STU1057,DS204,Python & Statistical Analytics,40,33,82.50
+STU1057,MA201,Discrete Mathematics,40,32,80.00
+STU1058,CS202,Database Management Systems,44,40,90.91
+STU1058,CS203,Operating Systems,44,39,88.64
+STU1058,DS204,Python & Statistical Analytics,44,41,93.18
+STU1059,EC205,Digital Logic & Microprocessors,40,32,80.00
+STU1059,MA201,Discrete Mathematics,40,31,77.50
+STU1059,CS201,Data Structures & Algorithms,40,31,77.50
+STU1060,MA201,Discrete Mathematics,44,40,90.91
+STU1060,EC205,Digital Logic & Microprocessors,44,42,95.45
+STU1060,DS204,Python & Statistical Analytics,44,40,90.91
+STU1061,CS201,Data Structures & Algorithms,40,32,80.00
+STU1061,CS202,Database Management Systems,40,33,82.50
+STU1061,MA201,Discrete Mathematics,40,32,80.00
+STU1062,CS201,Data Structures & Algorithms,44,36,81.82
+STU1062,DS204,Python & Statistical Analytics,44,34,77.27
+STU1062,MA201,Discrete Mathematics,44,35,79.55
+STU1063,CS202,Database Management Systems,40,33,82.50
+STU1063,CS203,Operating Systems,40,33,82.50
+STU1063,DS204,Python & Statistical Analytics,40,34,85.00
+STU1064,EC205,Digital Logic & Microprocessors,44,35,79.55
+STU1064,MA201,Discrete Mathematics,44,36,81.82
+STU1064,CS201,Data Structures & Algorithms,44,36,81.82
+STU1065,MA201,Discrete Mathematics,40,32,80.00
+STU1065,EC205,Digital Logic & Microprocessors,40,32,80.00
+STU1065,DS204,Python & Statistical Analytics,40,34,85.00
+STU1066,CS201,Data Structures & Algorithms,44,38,86.36
+STU1066,CS202,Database Management Systems,44,38,86.36
+STU1066,MA201,Discrete Mathematics,44,37,84.09
+STU1067,CS201,Data Structures & Algorithms,40,38,95.00
+STU1067,DS204,Python & Statistical Analytics,40,36,90.00
+STU1067,MA201,Discrete Mathematics,40,36,90.00
+STU1068,CS202,Database Management Systems,44,39,88.64
+STU1068,CS203,Operating Systems,44,37,84.09
+STU1068,DS204,Python & Statistical Analytics,44,40,90.91
+STU1069,EC205,Digital Logic & Microprocessors,40,27,67.50
+STU1069,MA201,Discrete Mathematics,40,27,67.50
+STU1069,CS201,Data Structures & Algorithms,40,29,72.50
+STU1070,MA201,Discrete Mathematics,44,44,100.00
+STU1070,EC205,Digital Logic & Microprocessors,44,43,97.73
+STU1070,DS204,Python & Statistical Analytics,44,43,97.73
+STU1071,CS201,Data Structures & Algorithms,40,34,85.00
+STU1071,CS202,Database Management Systems,40,34,85.00
+STU1071,MA201,Discrete Mathematics,40,33,82.50
+STU1072,CS201,Data Structures & Algorithms,44,37,84.09
+STU1072,DS204,Python & Statistical Analytics,44,39,88.64
+STU1072,MA201,Discrete Mathematics,44,38,86.36
+STU1073,CS202,Database Management Systems,40,37,92.50
+STU1073,CS203,Operating Systems,40,36,90.00
+STU1073,DS204,Python & Statistical Analytics,40,36,90.00
+STU1074,EC205,Digital Logic & Microprocessors,44,42,95.45
+STU1074,MA201,Discrete Mathematics,44,40,90.91
+STU1074,CS201,Data Structures & Algorithms,44,42,95.45
+STU1075,MA201,Discrete Mathematics,40,34,85.00
+STU1075,EC205,Digital Logic & Microprocessors,40,34,85.00
+STU1075,DS204,Python & Statistical Analytics,40,33,82.50
+STU1076,CS201,Data Structures & Algorithms,44,41,93.18
+STU1076,CS202,Database Management Systems,44,39,88.64
+STU1076,MA201,Discrete Mathematics,44,39,88.64
+STU1077,CS201,Data Structures & Algorithms,40,34,85.00
+STU1077,DS204,Python & Statistical Analytics,40,34,85.00
+STU1077,MA201,Discrete Mathematics,40,34,85.00
+STU1078,CS202,Database Management Systems,44,34,77.27
+STU1078,CS203,Operating Systems,44,32,72.73
+STU1078,DS204,Python & Statistical Analytics,44,32,72.73
+STU1079,EC205,Digital Logic & Microprocessors,40,33,82.50
+STU1079,MA201,Discrete Mathematics,40,32,80.00
+STU1079,CS201,Data Structures & Algorithms,40,33,82.50
+STU1080,MA201,Discrete Mathematics,44,40,90.91
+STU1080,EC205,Digital Logic & Microprocessors,44,39,88.64
+STU1080,DS204,Python & Statistical Analytics,44,41,93.18
+STU1081,CS201,Data Structures & Algorithms,40,34,85.00
+STU1081,CS202,Database Management Systems,40,34,85.00
+STU1081,MA201,Discrete Mathematics,40,32,80.00
+STU1082,CS201,Data Structures & Algorithms,44,42,95.45
+STU1082,DS204,Python & Statistical Analytics,44,41,93.18
+STU1082,MA201,Discrete Mathematics,44,42,95.45
+STU1083,CS202,Database Management Systems,40,30,75.00
+STU1083,CS203,Operating Systems,40,32,80.00
+STU1083,DS204,Python & Statistical Analytics,40,32,80.00
+STU1084,EC205,Digital Logic & Microprocessors,44,34,77.27
+STU1084,MA201,Discrete Mathematics,44,36,81.82
+STU1084,CS201,Data Structures & Algorithms,44,36,81.82
+STU1085,MA201,Discrete Mathematics,40,38,95.00
+STU1085,EC205,Digital Logic & Microprocessors,40,38,95.00
+STU1085,DS204,Python & Statistical Analytics,40,39,97.50
+STU1086,CS201,Data Structures & Algorithms,44,38,86.36
+STU1086,CS202,Database Management Systems,44,37,84.09
+STU1086,MA201,Discrete Mathematics,44,37,84.09
+STU1087,CS201,Data Structures & Algorithms,40,35,87.50
+STU1087,DS204,Python & Statistical Analytics,40,36,90.00
+STU1087,MA201,Discrete Mathematics,40,34,85.00
+STU1088,CS202,Database Management Systems,44,38,86.36
+STU1088,CS203,Operating Systems,44,40,90.91
+STU1088,DS204,Python & Statistical Analytics,44,39,88.64
+STU1089,EC205,Digital Logic & Microprocessors,40,30,75.00
+STU1089,MA201,Discrete Mathematics,40,29,72.50
+STU1089,CS201,Data Structures & Algorithms,40,31,77.50
+STU1090,MA201,Discrete Mathematics,44,35,79.55
+STU1090,EC205,Digital Logic & Microprocessors,44,36,81.82
+STU1090,DS204,Python & Statistical Analytics,44,35,79.55
+STU1091,CS201,Data Structures & Algorithms,40,35,87.50
+STU1091,CS202,Database Management Systems,40,34,85.00
+STU1091,MA201,Discrete Mathematics,40,33,82.50
+STU1092,CS201,Data Structures & Algorithms,44,32,72.73
+STU1092,DS204,Python & Statistical Analytics,44,33,75.00
+STU1092,MA201,Discrete Mathematics,44,33,75.00
+STU1093,CS202,Database Management Systems,40,31,77.50
+STU1093,CS203,Operating Systems,40,32,80.00
+STU1093,DS204,Python & Statistical Analytics,40,31,77.50
+STU1094,EC205,Digital Logic & Microprocessors,44,37,84.09
+STU1094,MA201,Discrete Mathematics,44,39,88.64
+STU1094,CS201,Data Structures & Algorithms,44,40,90.91
+STU1095,MA201,Discrete Mathematics,40,35,87.50
+STU1095,EC205,Digital Logic & Microprocessors,40,37,92.50
+STU1095,DS204,Python & Statistical Analytics,40,36,90.00
+STU1096,CS201,Data Structures & Algorithms,44,38,86.36
+STU1096,CS202,Database Management Systems,44,37,84.09
+STU1096,MA201,Discrete Mathematics,44,38,86.36
+STU1097,CS201,Data Structures & Algorithms,40,33,82.50
+STU1097,DS204,Python & Statistical Analytics,40,34,85.00
+STU1097,MA201,Discrete Mathematics,40,34,85.00
+STU1098,CS202,Database Management Systems,44,37,84.09
+STU1098,CS203,Operating Systems,44,40,90.91
+STU1098,DS204,Python & Statistical Analytics,44,40,90.91
+STU1099,EC205,Digital Logic & Microprocessors,40,36,90.00
+STU1099,MA201,Discrete Mathematics,40,36,90.00
+STU1099,CS201,Data Structures & Algorithms,40,37,92.50
+STU1100,MA201,Discrete Mathematics,44,43,97.73
+STU1100,EC205,Digital Logic & Microprocessors,44,42,95.45
+STU1100,DS204,Python & Statistical Analytics,44,42,95.45
+STU1101,CS201,Data Structures & Algorithms,40,31,77.50
+STU1101,CS202,Database Management Systems,40,32,80.00
+STU1101,MA201,Discrete Mathematics,40,33,82.50
+STU1102,CS201,Data Structures & Algorithms,44,33,75.00
+STU1102,DS204,Python & Statistical Analytics,44,32,72.73
+STU1102,MA201,Discrete Mathematics,44,33,75.00
+STU1103,CS202,Database Management Systems,40,32,80.00
+STU1103,CS203,Operating Systems,40,34,85.00
+STU1103,DS204,Python & Statistical Analytics,40,31,77.50
+STU1104,EC205,Digital Logic & Microprocessors,44,44,100.00
+STU1104,MA201,Discrete Mathematics,44,41,93.18
+STU1104,CS201,Data Structures & Algorithms,44,42,95.45
+STU1105,MA201,Discrete Mathematics,40,31,77.50
+STU1105,EC205,Digital Logic & Microprocessors,40,31,77.50
+STU1105,DS204,Python & Statistical Analytics,40,31,77.50
+STU1106,CS201,Data Structures & Algorithms,44,35,79.55
+STU1106,CS202,Database Management Systems,44,34,77.27
+STU1106,MA201,Discrete Mathematics,44,37,84.09
+STU1107,CS201,Data Structures & Algorithms,40,38,95.00
+STU1107,DS204,Python & Statistical Analytics,40,37,92.50
+STU1107,MA201,Discrete Mathematics,40,38,95.00
+STU1108,CS202,Database Management Systems,44,39,88.64
+STU1108,CS203,Operating Systems,44,37,84.09
+STU1108,DS204,Python & Statistical Analytics,44,39,88.64
+STU1109,EC205,Digital Logic & Microprocessors,40,37,92.50
+STU1109,MA201,Discrete Mathematics,40,35,87.50
+STU1109,CS201,Data Structures & Algorithms,40,37,92.50
+STU1110,MA201,Discrete Mathematics,44,40,90.91
+STU1110,EC205,Digital Logic & Microprocessors,44,41,93.18
+STU1110,DS204,Python & Statistical Analytics,44,40,90.91
+STU1111,CS201,Data Structures & Algorithms,40,36,90.00
+STU1111,CS202,Database Management Systems,40,34,85.00
+STU1111,MA201,Discrete Mathematics,40,36,90.00
+STU1112,CS201,Data Structures & Algorithms,44,40,90.91
+STU1112,DS204,Python & Statistical Analytics,44,40,90.91
+STU1112,MA201,Discrete Mathematics,44,37,84.09
+STU1113,CS202,Database Management Systems,40,31,77.50
+STU1113,CS203,Operating Systems,40,30,75.00
+STU1113,DS204,Python & Statistical Analytics,40,32,80.00
+STU1114,EC205,Digital Logic & Microprocessors,44,40,90.91
+STU1114,MA201,Discrete Mathematics,44,41,93.18
+STU1114,CS201,Data Structures & Algorithms,44,41,93.18
+STU1115,MA201,Discrete Mathematics,40,34,85.00
+STU1115,EC205,Digital Logic & Microprocessors,40,37,92.50
+STU1115,DS204,Python & Statistical Analytics,40,37,92.50
+STU1116,CS201,Data Structures & Algorithms,44,38,86.36
+STU1116,CS202,Database Management Systems,44,41,93.18
+STU1116,MA201,Discrete Mathematics,44,38,86.36
+STU1117,CS201,Data Structures & Algorithms,40,39,97.50
+STU1117,DS204,Python & Statistical Analytics,40,40,100.00
+STU1117,MA201,Discrete Mathematics,40,37,92.50
+STU1118,CS202,Database Management Systems,44,39,88.64
+STU1118,CS203,Operating Systems,44,37,84.09
+STU1118,DS204,Python & Statistical Analytics,44,39,88.64
+STU1119,EC205,Digital Logic & Microprocessors,40,39,97.50
+STU1119,MA201,Discrete Mathematics,40,39,97.50
+STU1119,CS201,Data Structures & Algorithms,40,38,95.00
+STU1120,MA201,Discrete Mathematics,44,38,86.36
+STU1120,EC205,Digital Logic & Microprocessors,44,39,88.64
+STU1120,DS204,Python & Statistical Analytics,44,39,88.64
+STU1004,MA201,Discrete Mathematics,44,31,70.45
+STU1021,MA201,Discrete Mathematics,40,27,67.50
+STU1043,DS204,Python & Statistical Analytics,40,37,92.50
+STU1071,CS201,Data Structures & Algorithms,40,34,85.00
